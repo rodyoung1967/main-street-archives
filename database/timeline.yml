@@ -751,7 +751,7 @@ timeline:
 
   - id: T-071
     date: 13 May 1921
-    summary: Dr. Freeze advertisement prints 505 Main St.; the 20 May advertisement returns to 505 1/2 Main.
+    summary: Dr. Freeze advertisement prints 505 Main St. The April 8 and April 29 advertisements print 505 1/2 Main, as does the May 20 advertisement.
     confidence: Very High for visually verified printed address; physical room/floor/layout implication unresolved and not inferred.
     related_evidence: [E-028]
     related_sources: [S-035]

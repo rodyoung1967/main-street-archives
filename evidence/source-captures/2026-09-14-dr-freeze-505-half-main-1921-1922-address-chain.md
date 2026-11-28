@@ -73,3 +73,7 @@ The 8 Apr 1921 → 30 Jun 1922 run establishes sustained use of the **505/505½ 
 - `businesses/dr-freeze.md`
 - `people/profiles/dr-freeze.md`
 - `timelines/505-main.md`
+
+## November 28, 2026 supplement
+
+April 29, 1921 p5 adds a visually verified **505½ Main Street** anchor between the April 8 half-number and the May 13 printed 505. See the [through-April checkpoint](2026-11-28-1921-enterprise-second-pass-through-april.md) and `E-028` / `S-035`.

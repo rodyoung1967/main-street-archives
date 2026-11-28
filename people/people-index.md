@@ -268,3 +268,9 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 | P-411 | Arthur Soesbe | Tailor and presser at Price Brothers | August 6 Enterprise p3, `E-372` / `S-407`; `BUS-028`. |
 
 | P-412 | [Frank Beck](profiles/frank-beck.md) | Portland House co-lessee in 1916 and reported lot purchaser in January 1917 | `E-318`, `E-378`, `BUS-118`, `B-021` |
+
+## 1921 Enterprise — Main Street pool hall
+
+| ID | Person | Role | Evidence |
+| --- | --- | --- | --- |
+| P-413 | [Sven Olson](profiles/sven-olson.md) | Reported interest in an unnamed Main Street pool hall in March 1921 | `E-379` / `S-411`. Number, role and disposition unresolved. |

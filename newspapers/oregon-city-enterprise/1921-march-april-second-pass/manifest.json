@@ -1,0 +1,598 @@
+{
+  "publication": "Oregon City Enterprise",
+  "lccn": "sn00063700",
+  "edition": 1,
+  "review": "Targeted second visual pass",
+  "review_dates": [
+    "2026-11-26",
+    "2026-11-28"
+  ],
+  "verified_page_images": 64,
+  "issues": [
+    {
+      "date": "1921-03-11",
+      "issue_number": 10,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-1.pdf",
+          "sha256": "1c76c42d2038f3317b024f1d6fd612f6262f64138e3036176938dc2b1197f5ed",
+          "bytes": 864135,
+          "scan_note": "OHS label crosses portions of the road-convention text. The JP2 repeats it.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-1.jp2"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-2.pdf",
+          "sha256": "599e48a4601f3d83f4598c54e870758df82ffafff98ce7bb76d64b1645211fc4",
+          "bytes": 807035
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-3.pdf",
+          "sha256": "3d1b3c3f939e3adc0e0c9d60a24732e6668aeb83bad683c61e5328079ce35f09",
+          "bytes": 813866
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-4.pdf",
+          "sha256": "58c7bb6f5de3c3b4d36d093a775ada938be39fa45a7d572ad4ee83ca2d004768",
+          "bytes": 872777
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-5.pdf",
+          "sha256": "e145b1c571c9482112881c38f4ce503c305b95c6e769f882e9eac0ff1ec0e86e",
+          "bytes": 915661
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-6.pdf",
+          "sha256": "ba3cf486a6e53b8223af9b085476e4c03c9e3f4a9b4a0679043feb19a31eaec9",
+          "bytes": 894984
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-7.pdf",
+          "sha256": "3af2707675d77be7be27c3af22fd55329fc9e8f0caefeada4c9dcf05324bac7c",
+          "bytes": 878245
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-8.pdf",
+          "sha256": "58c84ea5632645405a4729367a3f250466461be63165227c4de5db177d54f640",
+          "bytes": 876811,
+          "repository_file": "newspapers/oregon-city-enterprise/1921-03-11-page-8-sven-olson-pool-hall.pdf"
+        }
+      ]
+    },
+    {
+      "date": "1921-03-18",
+      "issue_number": 11,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-1.pdf",
+          "sha256": "ab52b58babd148e17588ab5d607fc9e24b394a326cacd9c314a71ece3ac4639e",
+          "bytes": 836145,
+          "scan_note": "Top-edge tear in margin and OHS label partly over the Estacada obituary. The JP2 repeats them.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-1.jp2"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-2.pdf",
+          "sha256": "4c85bcd34779828d5f4d42ae1d4f355de48be9255c5ad557132a6d54d0dcc680",
+          "bytes": 927299
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-3.pdf",
+          "sha256": "767ecc512cbfc636f755cdd1c6c6d97debdc54ddb22d0b726ac67cb7db45182d",
+          "bytes": 880122
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-4.pdf",
+          "sha256": "32319a2900478a1fb1a071ed751ae4d353bd1d145843912ee48a8128b2697e5e",
+          "bytes": 890348
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-5.pdf",
+          "sha256": "f77ab149d62a8655d0f29da025b5be451fd1b26000ae95a43126ce01ed5c2115",
+          "bytes": 891602
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-6.pdf",
+          "sha256": "4633fe9b8f217a2c8ca50195122202402b87f28bf38cb18c92430c565d092ac9",
+          "bytes": 941203
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-7.pdf",
+          "sha256": "5fe003bf42a6cbab320c63e24ae97568968e04fd4394707e91bd9eb35e761fc7",
+          "bytes": 917260
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-18/ed-1/seq-8.pdf",
+          "sha256": "15d7c8eaeeaca05aef270ea81c9462ebf7f8048119a2194afdd0277eaed2bd3c",
+          "bytes": 790766
+        }
+      ]
+    },
+    {
+      "date": "1921-03-25",
+      "issue_number": 12,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-1.pdf",
+          "sha256": "7a20f3271d1d66fee0d67ba3f85adf9967cff5ee2df15192aba8c81ce551baa7",
+          "bytes": 853378,
+          "scan_note": "OHS label obscures part of the Frost trial report. The JP2 repeats it.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-1.jp2"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-2.pdf",
+          "sha256": "97420662dccbb37b65dbebdcc5717bf209df22ca21ea083742bbd74f3cb83bae",
+          "bytes": 880904
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-3.pdf",
+          "sha256": "154a2caa5f7acda9540ce837518fe7654975df1fb13b2366d212161099ec90a7",
+          "bytes": 841678
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-4.pdf",
+          "sha256": "9f5a7a692a2e2dc907bf0392e5ce89cfd0c895598027d577a8187f3bbead189e",
+          "bytes": 876763
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-5.pdf",
+          "sha256": "36e242f5645e15cddce258cfe51d2eaafcbd9fb4a3ddce08ab04b0542232a8ac",
+          "bytes": 934777
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-6.pdf",
+          "sha256": "a9c0c76786dd1a12fb017f79c2ad2c3ab65c1fdac240c662063bea415ba5abd6",
+          "bytes": 929373
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-7.pdf",
+          "sha256": "0bd557befbd73d9c2a01287efaaa5031429a2946af54c706b56137a103cc1b27",
+          "bytes": 891202
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-25/ed-1/seq-8.pdf",
+          "sha256": "f4b83179e077b54dd697f9a137626af014d7e7f97643d0b2be10971f8e2c74e1",
+          "bytes": 884769
+        }
+      ]
+    },
+    {
+      "date": "1921-04-01",
+      "issue_number": 13,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-1.pdf",
+          "sha256": "ec2f1c3b032600d4f169cfb7176ac350126aa2ce1db43bcabc210bbee9a63ba6",
+          "bytes": 858881,
+          "scan_note": "OHS label crosses part of the Canemah park story. The JP2 repeats it.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-1.jp2"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-2.pdf",
+          "sha256": "38dfcb5d72c0584fedb32ade5bfae490ee7910c6560731ffeea86f64a80648d5",
+          "bytes": 860780
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-3.pdf",
+          "sha256": "52e60f813f036ff9e3b6f8ee9eb76f30f72343c7e3942e1c0fcf098cd2b7cba2",
+          "bytes": 829653
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-4.pdf",
+          "sha256": "eee4bbad7023d457b3ba247980197e5592404e36eea8a05dba5ae58e825e8a64",
+          "bytes": 916234
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-5.pdf",
+          "sha256": "4360e9a1d4645d9e6a3a51949d16a12383edd08bd0e76815e1986e0ec5ff4f17",
+          "bytes": 913550
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-6.pdf",
+          "sha256": "9a61c08d9d436bfb792d910e51a148463e5e73c087982ecd7fb0eac55bcbea9e",
+          "bytes": 916735
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-7.pdf",
+          "sha256": "26e05360f9e8484e79464efb6c78a0906f44aba90dc314006ab985f5d0d0856a",
+          "bytes": 892255
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-01/ed-1/seq-8.pdf",
+          "sha256": "8aa9d5afb239b45ed1039a57de7f5156ee4e31af233a1384b0215d16c7a1fead",
+          "bytes": 924820
+        }
+      ]
+    },
+    {
+      "date": "1921-04-08",
+      "issue_number": 14,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-1.pdf",
+          "sha256": "08f69ff144594c2a2a9d56861836fe885f8c1cf2796e5b2dd931cd4bf40e28fc",
+          "bytes": 851662
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-2.pdf",
+          "sha256": "cd0846d6a706eab5b3558fd22e5fa0124bfd076a05eb5a2a868fc50453eba74a",
+          "bytes": 906930
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-3.pdf",
+          "sha256": "f86f0ca8d7f503db4fd5b67b812d97e058f323b9623560a4c25a52341734f11f",
+          "bytes": 781471,
+          "repository_file": "newspapers/oregon-city-enterprise/1921-04-08-page-3-dr-freeze-505-half-main.pdf"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-4.pdf",
+          "sha256": "e46f57873b2cf8e6e8ce564aaa21df148a6fdc13909891a973b06eab65c1dbf5",
+          "bytes": 878360
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-5.pdf",
+          "sha256": "6e6bab1283494d88417f5d4f6ec2292280133cbe4212ab9b32bed294ab15414c",
+          "bytes": 906385
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-6.pdf",
+          "sha256": "2502d4118f4e347f973f0d4054fc806df93aa600dfe26a69e791147c24668e32",
+          "bytes": 898828
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-7.pdf",
+          "sha256": "833b6539abd5f8d770fe335734ce225f88bc48f8af3ac23c7d7c4b00dcdef508",
+          "bytes": 895582,
+          "scan_note": "Upper edge trims part of the running header. Printed folio and issue are legible. The JP2 repeats it.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-7.jp2"
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-08/ed-1/seq-8.pdf",
+          "sha256": "a0d144dfaf887e4a8cc899c7959a6abdae413eb0dc3bcd0d991ebe04beb7ab32",
+          "bytes": 839272
+        }
+      ]
+    },
+    {
+      "date": "1921-04-15",
+      "issue_number": 15,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1/seq-1.pdf",
+          "sha256": "aebdcb54a2dff42ed1a7fe0c1cdd1848d75368953f11163138855936b7f11709",
+          "bytes": 873945
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1/seq-2.pdf",
+          "sha256": "76bfefeeaeab6f4e0b76c1f1dd8e576af2362fd40044cbae2d9997749516e216",
+          "bytes": 964079
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1/seq-3.pdf",
+          "sha256": "7aa31736e19404f5debc191b342814b7733665d79c3a05cdd04e533518316e35",
+          "bytes": 905521
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1/seq-4.pdf",
+          "sha256": "227ff9d49529a1b594e617b650d0808ed1eebe6d0b86c79202d3d7f74cbbc47d",
+          "bytes": 917841
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1/seq-5.pdf",
+          "sha256": "f3e0960b552312e84140ed1e60528d9328a5194d3e5db62cb24c8fc4c16c520a",
+          "bytes": 964363
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1/seq-6.pdf",
+          "sha256": "26fa49cd9a6fbc691c5512e19ecb1036ea9bb03e05efb03bc5cc63d99274f32e",
+          "bytes": 956601
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1/seq-7.pdf",
+          "sha256": "6acf14ba9c3943c022a0e944f6fe3ebb4577bf81ed8157f08534c63fbe4e4346",
+          "bytes": 973062
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-15/ed-1/seq-8.pdf",
+          "sha256": "d785b185f540989f02712a9a79aa09357d004d69f91283f3baf9ba219e4233b2",
+          "bytes": 887379
+        }
+      ]
+    },
+    {
+      "date": "1921-04-22",
+      "issue_number": 16,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-1.pdf",
+          "sha256": "7d66e7879081a0e7015e6a9128d5f150808b63929448c2841c62b02ce1dc83df",
+          "bytes": 881180
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-2.pdf",
+          "sha256": "c2776de1845f225955b33bff7ca1086aa491dbad28892ac55ca6721df3c8aece",
+          "bytes": 911015
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-3.pdf",
+          "sha256": "60b1be24d6330517e3bcddcb351ae9d67e9c2a4aceb136c9a9084d32330e6c28",
+          "bytes": 842557
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-4.pdf",
+          "sha256": "9950b7fa943f76b4ea0311a4d38ee9a2bc502dc3c948507d253be51fdb01a3e8",
+          "bytes": 869481
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-5.pdf",
+          "sha256": "8884542ecb86398544398b0435724254eb97696b4a958311368ac5c17631cc88",
+          "bytes": 960527
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-6.pdf",
+          "sha256": "08a268f64df28f4bafd52304f7ca2d7935f91f368da36a46160d89bb46436fa6",
+          "bytes": 915963
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-7.pdf",
+          "sha256": "7fcd64222c7c32d5356f36f3cc3d3ec11bbb44d2d3f487838b0425e5373f84a9",
+          "bytes": 924746,
+          "scan_note": "Right-edge tear clips text in the George S. Taylor and George Mather notices. The JP2 repeats it.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-7.jp2"
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-22/ed-1/seq-8.pdf",
+          "sha256": "92e9dfbd130cc69da2a129b800486485a5cb48606d9e60b2a0d9c884f15f8235",
+          "bytes": 894842
+        }
+      ]
+    },
+    {
+      "date": "1921-04-29",
+      "issue_number": 17,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-1.pdf",
+          "sha256": "7c297b36a528b9a6a6228f9737dfac330970cfb1ac7f8a8eceba2e0e483c981d",
+          "bytes": 823208
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-2.pdf",
+          "sha256": "4c03cb0b176e251815b1e37cd35e19dfa7cfdeace0a6761c014c978e87272e0a",
+          "bytes": 928088
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-3.pdf",
+          "sha256": "9da50c5834c3e75b9a9b26f146104e5eafe2d198ea29174a3572da3e91995515",
+          "bytes": 920775,
+          "scan_note": "Upper margin clips part of the running header. Printed folio and issue are identifiable. The JP2 repeats it.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-3.jp2"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-4.pdf",
+          "sha256": "3480917723b6c3c0fe6f50549389ca685f2cdd8a189d87110fcb4a73510f7869",
+          "bytes": 892679
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-5.pdf",
+          "sha256": "0e5b94d72ef343c332ad3d7f8f62171e43d3a12e5d1a293adab4237874bdf47f",
+          "bytes": 936994,
+          "repository_file": "newspapers/oregon-city-enterprise/1921-04-29-page-5-dr-freeze-505-half-main.pdf"
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-6.pdf",
+          "sha256": "97741ce7ef06d31ec33d1ecb5b7c299acde828be0afc22a1299e73f027607154",
+          "bytes": 871873
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-7.pdf",
+          "sha256": "83b094a3c218ce81745085913921079ee670ecab9328b0751156baafb894c688",
+          "bytes": 990922
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-8.pdf",
+          "sha256": "e4d9ec3440c9d902a2c13b905be02ff1155d3296de6f341b24921fa52959cbea",
+          "bytes": 806630
+        }
+      ]
+    }
+  ]
+}

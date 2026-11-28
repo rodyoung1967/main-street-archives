@@ -37,3 +37,7 @@ Weekly Enterprise now visually verified from 7 January through 29 April 1921:
 **17 issues / 136 page images.**
 
 April itself: **5 issues / 40 of 40 pages visually verified.**
+
+## November 28, 2026 targeted reread
+
+See the [through-April second pass](2026-11-28-1921-enterprise-second-pass-through-april.md). All 40 April scans were reread for small ads and address variants. Dr. Freeze's exact **507½** on April 1 and **505½** on April 8 and 29 supersede the earlier April no-hit summary for address-specific advertising.

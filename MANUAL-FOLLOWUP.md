@@ -630,9 +630,9 @@ Rodney Young
 
 | ID | Audited disposition | Still needed? | Audit decision |
 | --- | --- | --- | --- |
-| **MF-073** | **ACTIVE MANUAL — LIBRARY SCAN REQUEST DRAFT READY / NOT SENT / NO FEE AUTHORIZED** | **Yes** | Request full-page legible scans of all eight pages of the **11, 18 and 25 March 1921 Oregon City Enterprise** issues (24 pages total) from Oregon City Public Library's microfilm or a referral to another holding. Public digital PDF/JP2 retrieval has failed repeatedly. These are required for the stricter targeted second-pass visual audit, focusing on 501/503/505/505½ Main, Fifth/Main, small ads, occupants, building/property changes, and neighboring anchors. Once received, verify page identities, inspect every page, update `evidence/source-captures/2026-10-03-1921-enterprise-march-targeted-second-pass.md`, then resume April (five issues/40 pages). Current second-pass total remains **72/416**; do not mark pages complete until actually viewed. Coordinate with existing Oregon City Public Library outreach MF-031, MF-038 and MF-071 where useful; avoid duplicate requests. |
+| **MF-073** | **RESOLVED ONLINE — 24/24 SCANS RECOVERED AND REVIEWED** | **No** | November 28, 2026. All March 11, 18 and 25 weekly Enterprise PDFs rendered and were visually reviewed. See the [through-April checkpoint](evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-april.md). The archived draft below preserves the original microfilm request scope. No request was sent. |
 
-**Ready-to-send email (draft only)**
+**Superseded email draft, retained for provenance**
 
 **To:** Oregon City Public Library — Reference Department (use current official contact route)
 

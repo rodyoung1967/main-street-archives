@@ -1502,3 +1502,7 @@ Checked the exact OHS abstract, county deed indexes, historical assessment rolls
 ## 2026-11-26 — 1915 ONLINE COMPLETE
 
 The weekly Enterprise review added 76 original images and reached **428/428**. The Courier supplied **468/468** exposed scans already visually reviewed. The refreshed issue inventory confirms **105 issues / 896 exposed images**. The [annual closeout](../evidence/source-captures/1915-annual-online-closeout.md) reconciles other source classes and lists nine manual callouts. `E-376` and `E-377` capture the year-end results, including the January 8 W. S. Eddy transcription correction. The original 503 and 505 occupancy questions remain open. The photo compilation's page 49 card #39 is undated.
+
+## November 28, 2026 — 1921 weekly Enterprise targeted review through April
+
+Recovered and visually inspected the 24 March scans previously listed in MF-073 and reread all 40 April pages. The targeted second-pass total is **136/416**, with **136/136** from January through April. April 29 p5 adds another exact **505½ Main** Dr. Freeze advertisement. March 11 p8 reports Sven Olson's interest in an unnamed, unnumbered Main Street pool hall. Resume May 6 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-april.md).

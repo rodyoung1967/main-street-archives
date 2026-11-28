@@ -1103,3 +1103,8 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 | `E-377` / `S-410`, `S-123`, `S-122` | `B-003`, `B-004`, `BUS-027`, `BUS-028`, `BUS-030`, `BUS-103`, `P-042`, `P-045`, `P-396`, `T-120` | Independent year-end business locators and corrected January 8 initials. |
 
 | `E-378` / `S-247` | `B-021`, `BUS-118`, `P-410`, `P-412`, `T-121` | Reported January 1917 purchase corroborates the 1915 Foster ownership record. |
+
+### November 28, 2026 — 1921 weekly Enterprise visual review
+
+- `S-035` / `E-028` / `P-027` / `BUS-021` / `B-002` — April 29 p5 adds the explicit 505½ Main form.
+- `S-411` / `E-379` / `P-413` / `RL-054` — March 11 p8 reports Sven Olson's interest in an unnumbered Main Street pool hall.

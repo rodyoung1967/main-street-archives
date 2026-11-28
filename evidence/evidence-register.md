@@ -165,7 +165,7 @@ Confidence: Very High for occupant/address.
 ## E-028 — Dr. Freeze, Eye Specialist, 505 / 505 1/2 Main, 1921-1922
 Type: Primary newspaper advertisements; supplied pages **VISUALLY VERIFIED**  
 Sources: `S-035`  
-Claims: The 8 April and 20 May 1921 *Oregon City Enterprise* advertisements print **Dr. Freeze, Eye Specialist, 505½ Main**. The 28 October 1921 advertisement instead prints **505 Main St., Opposite Postoffice** without the half-number. The 30 June 1922 advertisement returns to **505½ Main St.** and says that **after July 1** Freeze will be at **207 Masonic Bldg.** This provides a direct end-of-June move marker. The 505-versus-505½ wording is preserved as a source-level address variation and is not converted into a claim about floor, room, storefront, ownership, or physical relocation within the building.  
+Claims: The 8 April, 29 April and 20 May 1921 *Oregon City Enterprise* advertisements print **Dr. Freeze, Eye Specialist, 505½ Main**. The 28 October 1921 advertisement instead prints **505 Main St., Opposite Postoffice** without the half-number. The 30 June 1922 advertisement returns to **505½ Main St.** and says that **after July 1** Freeze will be at **207 Masonic Bldg.** This provides a direct end-of-June move marker. The 505-versus-505½ wording is preserved as a source-level address variation and is not converted into a claim about floor, room, storefront, ownership, or physical relocation within the building.
 Confidence: Very High for the printed dates, address forms, professional title, and move notice; physical room arrangement unresolved.
 
 ### 13 May 1921 printed-address update
@@ -3888,3 +3888,10 @@ Capture: `evidence/source-captures/1917-courier-january-11-25-visual-review-2026
 Claims:
 - January 11, 1917 Courier p1 reports Frank Beck's purchase of the 34-by-105-foot Portland House lot at Fifth/Main for about $8,500. It names Minnie L. Foster as former owner and Dillman & Howland as transfer intermediary.
 - This corroborates Foster's historical real-property role, distinct from the June 1916 Frank and Mark Beck lease. It leaves the legal conveyance and later ownership interest open.
+
+## E-379 — Sven Olson reported interested in a Main Street pool hall, March 1921
+
+Type: Primary newspaper report, **VISUALLY VERIFIED**.
+Source: `S-411`. Person: `P-413`. Lead: `RL-054`.
+Claims: The March 11 p8 story gives a reported Main Street pool-hall interest in Oregon City. The summarized civil complaint separately refers to a hall Olson allegedly owned and a possible sale.
+Confidence: Direct for the printed report. Both reports lack a premises number and trade name. The identity of the hall, Olson's exact role, whether both passages refer to the same hall and any sale disposition remain unresolved.

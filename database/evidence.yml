@@ -503,8 +503,8 @@ evidence:
     name: "Dr. Freeze, Eye Specialist, 505 / 505 1/2 Main, 1921-1922"
     type: Primary newspaper advertisements; supplied pages visually verified
     claims:
-      - 8 April and 20 May 1921 Enterprise advertisements print Dr. Freeze, Eye Specialist, at 505 1/2 Main.
-      - A visually verified 13 May 1921 Enterprise advertisement between those dates prints 505 Main without the half-number; this one-week alternation is source-level address variation, not proof of a physical room or floor move.
+      - 8 April, 29 April and 20 May 1921 Enterprise advertisements print Dr. Freeze, Eye Specialist, at 505 1/2 Main.
+      - A visually verified 13 May 1921 Enterprise advertisement before the 20 May ad prints 505 Main without the half-number; this one-week alternation is source-level address variation, not proof of a physical room or floor move.
       - 28 October 1921 Enterprise advertisement prints 505 Main St., Opposite Postoffice, without the half-number.
       - 30 June 1922 Enterprise advertisement prints 505 1/2 Main and says that after July 1 Freeze will be at 207 Masonic Bldg.
       - The 505 versus 505 1/2 wording is preserved as source-level address variation and does not prove a floor, room, storefront, ownership, or within-building move.
@@ -5857,3 +5857,14 @@ evidence:
     related_businesses: [BUS-118]
     related_people: [P-410, P-412]
     repository_file: evidence/source-captures/1917-courier-january-11-25-visual-review-2026-09-05.md
+
+  - id: E-379
+    name: Sven Olson reported interested in a Main Street pool hall, March 1921
+    type: Primary newspaper visual evidence
+    claims:
+    - The March 11 p8 story reports that Sven Olson had an interest in a pool hall on Main Street in Oregon City.
+    - The civil complaint summary separately refers to a hall allegedly owned by Olson. Its location and its relationship to the Main Street hall are unresolved.
+    confidence: Direct for the printed report. Address, business identity, role and sale remain unverified.
+    related_sources: [S-411]
+    related_people: [P-413]
+    repository_file: evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-april.md

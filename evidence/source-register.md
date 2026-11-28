@@ -192,6 +192,9 @@ Notes: All four supplied Enterprise page scans were visually verified. The Octob
 ### 13 May 1921 steward-page preservation — 2 September 2026
 The exact visually inspected page is now preserved at `newspapers/oregon-city-enterprise/1921-05-13-page-8-dr-freeze-505-main.pdf`. Original uploaded filename: `505 & half Main (Dr Freeze) Oregon City enterprise., May 13, 1921, Page Page 8, Image 8.pdf`. SHA-256 `58b02eaa1db84acdc61b86492170d7bc4af5ebe447bb2c17a6fd83324ffbd8d9` (836158 bytes). The advertisement itself prints **505 Main St.**, not 505½. Existing `E-028` retains this as printed address variation; no physical room/floor/layout inference is made.
 
+### April 29, 1921 targeted reread
+The original [April 29 p5 scan](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-5/) prints **505½ Main Street**. Preserved at `newspapers/oregon-city-enterprise/1921-04-29-page-5-dr-freeze-505-half-main.pdf`. SHA-256 `0e5b94d72ef343c332ad3d7f8f62171e43d3a12e5d1a293adab4237874bdf47f`.
+
 ## S-036 — City of Oregon City, 401 3rd Street inventory
 Source/location: https://www.orcity.org/2014/401-3rd-Street
 Related evidence: `E-033`
@@ -3644,3 +3647,11 @@ Coverage: November 5–December 31, 76 images from nine issues.
 URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1915-11-05/ed-1/
 Repository: `newspapers/oregon-city-enterprise/1915-pages-353-428/`. Capture: `evidence/source-captures/1915-enterprise-pages-353-428.md`.
 Evidence: `E-376`, `E-377`. Media: `IMG-0906–IMG-0981`.
+
+## S-411 — March 11, 1921 Oregon City Enterprise, page 8, Sven Olson pool-hall report
+
+Type: Primary contemporary newspaper report. **VISUALLY VERIFIED**.
+URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-8/
+Repository file: `newspapers/oregon-city-enterprise/1921-03-11-page-8-sven-olson-pool-hall.pdf`.
+SHA-256: `58c84ea5632645405a4729367a3f250466461be63165227c4de5db177d54f640`.
+Evidence: `E-379`. Capture: `evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-april.md`.

@@ -729,3 +729,11 @@ The City photograph compilation (`IMG-0767`) p49 card #39 supplies a separate el
 ### Portland House deed control
 
 The January 11, 1917 Courier p1 gives a reported purchase by Frank Beck, prior Minnie L. Foster ownership, a 34-by-105-foot lot and Dillman & Howland as intermediary (`E-378`). Search the January 1917 grantor/grantee index and instrument for **original Block 27**. This property is separate from the original Block 4 target parcels.
+
+## RL-054 — Locate Sven Olson's reported Oregon City pool hall
+
+March 11, 1921 Enterprise p8 (`S-411` / `E-379`) reports an interest in a Main Street pool hall. Trace Sven/Swen and Olson/Olsen variants in licensing, classified advertising, directories, and the March 1921 Clackamas Circuit Court case index under Sven and Madga/Magda Olson. Cross-check the license transfer, exact address and reported sale before comparing to the independent Dollar, Leland and Timms leads. The [visual checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-april.md) preserves the existing Polk control.
+
+### May 1921 Water Street carnival photograph lead
+
+The April 29 carnival notice also supplies a location/date lead for photos of Water Street between Fifth and Sixth during May 2–7, 1921.

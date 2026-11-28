@@ -305,7 +305,7 @@ people:
     repository_file: people/profiles/dr-freeze.md
     role: Eye specialist
     notes: >-
-      Harvey Freeze moved his practice from Portland to Oregon City in March 1921. Visually verified ads place him at 507½ Main on Mar 25 and Apr 1; 505½ Main on Apr 8 and May 20; printed 505 Main opposite Postoffice on Oct 28; and 505½ Main on Jan 13, Feb 3, Feb 9 and Jun 30 1922. The Jun 30 notice announces an after-July-1 move to 207 Masonic Bldg. Address-form variation does not prove physical room/floor movement.
+      Harvey Freeze moved his practice from Portland to Oregon City in March 1921. Visually verified ads place him at 507½ Main on Mar 25 and Apr 1; 505½ Main on Apr 8, Apr 29 and May 20; printed 505 Main opposite Postoffice on Oct 28; and 505½ Main on Jan 13, Feb 3, Feb 9 and Jun 30 1922. The Jun 30 notice announces an after-July-1 move to 207 Masonic Bldg. Address-form variation does not prove physical room/floor movement.
     related_buildings:
       - B-002
       - B-003
@@ -1471,3 +1471,10 @@ people:
     related_buildings: [B-021]
     related_evidence: [E-318, E-378]
     related_sources: [S-345, S-247]
+
+  - id: P-413
+    name: Sven Olson
+    role: Reported Main Street pool-hall interest in March 1921
+    repository_file: people/profiles/sven-olson.md
+    related_evidence: [E-379]
+    related_sources: [S-411]
