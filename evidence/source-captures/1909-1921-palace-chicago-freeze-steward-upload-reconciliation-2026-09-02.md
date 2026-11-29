@@ -1,5 +1,7 @@
 # 1909–1921 Palace / Chicago / Freeze steward-upload reconciliation
 
+**November 28, 2026 correction.** The May 13 and October 28, 1921 originals both print **505½ Main**. The earlier readings below are superseded. [Magnified reread](2026-11-28-1921-enterprise-second-pass-through-may.md).
+
 Review date: **2 September 2026**.
 
 Status: **FOUR PROJECT-STEWARD NEWSPAPER PDF UPLOADS VISUALLY REVIEWED AND RECONCILED BY SHA-256.** Page-level integration does not change any annual research status.

@@ -503,11 +503,10 @@ evidence:
     name: "Dr. Freeze, Eye Specialist, 505 / 505 1/2 Main, 1921-1922"
     type: Primary newspaper advertisements; supplied pages visually verified
     claims:
-      - 8 April, 29 April and 20 May 1921 Enterprise advertisements print Dr. Freeze, Eye Specialist, at 505 1/2 Main.
-      - A visually verified 13 May 1921 Enterprise advertisement before the 20 May ad prints 505 Main without the half-number; this one-week alternation is source-level address variation, not proof of a physical room or floor move.
-      - 28 October 1921 Enterprise advertisement prints 505 Main St., Opposite Postoffice, without the half-number.
+      - The 8 and 29 April and 6, 13, 20 and 27 May 1921 Enterprise advertisements print Dr. Freeze, Eye Specialist, at 505 1/2 Main.
+      - May 27 and October 28, 1921 advertisements print 505 1/2 Main St., Opposite Postoffice.
       - 30 June 1922 Enterprise advertisement prints 505 1/2 Main and says that after July 1 Freeze will be at 207 Masonic Bldg.
-      - The 505 versus 505 1/2 wording is preserved as source-level address variation and does not prove a floor, room, storefront, ownership, or within-building move.
+      - Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. The office layout remains unresolved.
     confidence: Very High for printed dates, address forms, professional title, and move notice; physical arrangement unresolved.
     related_sources:
       - S-035

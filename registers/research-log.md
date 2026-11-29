@@ -1506,3 +1506,7 @@ The weekly Enterprise review added 76 original images and reached **428/428**. T
 ## November 28, 2026 — 1921 weekly Enterprise targeted review through April
 
 Recovered and visually inspected the 24 March scans previously listed in MF-073 and reread all 40 April pages. The targeted second-pass total is **136/416**, with **136/136** from January through April. April 29 p5 adds another exact **505½ Main** Dr. Freeze advertisement. March 11 p8 reports Sven Olson's interest in an unnamed, unnumbered Main Street pool hall. Resume May 6 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-april.md).
+
+## November 28, 2026 — 1921 weekly Enterprise targeted review through May
+
+Visually reviewed **32/32** original May page images, reaching **168/416** on the systematic second pass. All four May issues carry a Freeze advertisement at **505½ Main**. Magnification corrected the May 13 and October 28 address transcriptions. May 6 and May 27 originals are newly preserved. The May 20 page reconfirms the 514 Main Witham–Munden furniture-store reference. Resume June 3 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-may.md).

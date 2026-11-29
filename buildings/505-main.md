@@ -18,7 +18,7 @@ Do not describe Alin Guria, Thirsty Duck, Skyline Property Management, or the op
 
 Early exact-address/business anchors include Young's Secondhand Store (photo visibly showing 505), Chicago Store (1911–1913), and **Wolf & Miller at 505 Main in 1918**. Wolf & Miller sold clothing, shoes and shoe-repair services. Contemporary 1918 wording indicates one partner was leaving and the other would restock/continue; the later hypothesis that **L. Wolf of Red Front was the Wolf partner** is reasonable but remains **PROBABLE / WORKING HYPOTHESIS**, especially because July 1922 sources conflict between **S. Wolf** and **L. Wolf**.
 
-A visually verified June 1920 report says **A. Leland** received permission to operate a pool hall at **505½ Main**. Dr. Harvey Freeze advertised at **505½ Main** on April 8 and 29, 1921 (`E-028` / `S-035`), used the 505/505½ address forms through June 1922, and announced his move to the Masonic Building after July 1.
+A visually verified June 1920 report says **A. Leland** received permission to operate a pool hall at **505½ Main**. Dr. Harvey Freeze advertised at **505½ Main** on April 8 and 29 and each of the four May 1921 Fridays (E-028 / S-035). He advertised there through June 1922 and announced his move to the Masonic Building after July 1.
 
 ## July 1922 fire — current conclusion
 

@@ -1,5 +1,7 @@
 # 8 April 1921 — Dr. Freeze at 505½ Main Street
 
+**November 28, 2026 correction.** The May 13 and October 28, 1921 originals both print **505½ Main**. The earlier readings below are superseded. [Magnified reread](2026-11-28-1921-enterprise-second-pass-through-may.md).
+
 Status: **VISUALLY VERIFIED AT PAGE LEVEL**. This verifies the advertisements cited below only; it does not certify the entire issues as page-by-page reviewed.
 
 ## Source — 8 April 1921

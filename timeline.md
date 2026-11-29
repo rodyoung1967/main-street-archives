@@ -266,7 +266,7 @@ These are citywide licensing rules, not a 505 tenancy. None of the inspected pag
 A primary advertisement shows **Holman & Pace** still operating as undertakers/funeral directors in Oregon City (`E-055` / `S-068`), but it does not provide a street address.
 
 ## 1921-1922 — 505 Main
-Exact newspaper scans now preserve Dr. Freeze's advertised address as **505½ Main** on 8 April, 29 April and 20 May 1921, **505 Main St., Opposite Postoffice** on 28 October 1921, and **505½ Main** on 13 January, 3 February, 9 February and 30 June 1922. The 30 June ad says that **after July 1** he will be at **207 Masonic Bldg.** (`E-028`, `E-137`, `E-345`; `S-035`, `S-153`, `S-370`, `S-371`). The 505/505½ variation is retained as printed and does not by itself prove a physical floor/room/storefront move.
+Original newspaper pages place Dr. Freeze at **505½ Main** on April 8 and 29 and all four May 1921 Fridays. The May 27 and October 28 originals add **Opposite Postoffice**. The half-number also appears on January 13, February 3 and 9, and June 30, 1922. The June 30 ad announces a move after July 1 to **207 Masonic Bldg.** (E-028, E-137, E-345; S-035, S-153, S-370, S-371).
 
 ## 20 May 1921 — 514 Main furniture-store succession evidence
 The *Oregon City Enterprise* states that W. O. Witham had come from Salem about two and one-half years earlier and purchased **A. A. Munden's furniture store at 514 Main street**, later adding stock and purchasing Terk Brothers' stock (`E-170`, `S-191`). The visually verified 10 October 1918 *Courier* independently prints **A. A. Mundin, 514 Main** (`S-034`). This strengthens 514 as the intended address and preserves the Mundin/Munden spelling variation, but it does not erase the separate unresolved 24 October 1918 `614 Main` directory reading or supply an exact transfer date.
@@ -495,8 +495,8 @@ A visually verified *Courier* notice has **Ralph O. Smith** applying for a **six
 ## 17 June 1910 — E. R. Case / Palace Saloon / printed 510 Main
 A visually verified *Courier* notice directly prints **E. R. Case** applying at **the Palace Saloon, 510 Main street** (`S-199` / `E-178`, `P-105`, `T-070`). The separate 1 June Council record places Case's saloon at Fifth/Main. Preserve 510 literally: its relationship to later Palace 501 and Pacific Telephone at 510 later in 1910 is unresolved.
 
-## 13 May 1921 — Dr. Freeze advertisement prints 505 Main
-A visually verified *Enterprise* advertisement prints **Dr. Freeze, Eye Specialist, 505 Main St.** (`S-035` / `E-028`, `T-071`). The 20 May ad returns to **505½ Main**. This alternation strengthens the source-level address-variation interpretation and does not prove a physical move or floor arrangement.
+## 13 May 1921 — Dr. Freeze advertises at 505½ Main
+The magnified weekly Enterprise original prints **505½ Main St.** The May 6, 20 and 27 ads also print the half-number. May 27 adds **Opposite Postoffice** (S-035 / E-028 / T-071).
 
 ## 2 September 2026 — Palace repeat-notice controls
 A newly preserved **2 July 1909** *Courier* page republishes Ralph O. Smith's three-month liquor-license application at **Palace Saloon, Fifth and Main streets**, first preserved from 25 June (`S-178` / `E-158`). It is not treated as a second application or grant.

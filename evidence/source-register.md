@@ -185,15 +185,19 @@ Related evidence: `E-028`
 Exact steward-upload page PDFs now preserved:
 - 8 Apr. 1921 p. 3 — `newspapers/oregon-city-enterprise/1921-04-08-page-3-dr-freeze-505-half-main.pdf` — **505½ Main Street** — SHA-256 `f86f0ca8d7f503db4fd5b67b812d97e058f323b9623560a4c25a52341734f11f`
 - 20 May 1921 p. 3 — `newspapers/oregon-city-enterprise/1921-05-20-page-3-dr-freeze-505-half-witham-munden-514-main.pdf` — **505½ Main St.** — SHA-256 `02eb3a4676826d0feff19c3b59b61ce648466034bddc927d4173bd3b8455d875`
-- 28 Oct. 1921 p. 5 — `newspapers/oregon-city-enterprise/1921-10-28-page-5-dr-freeze-505-main.pdf` — **505 Main St., Opposite Postoffice** — SHA-256 `ac865f8074f809383b5dd1277ac9a522ba1ddd5a50a60f2c5790de4cc064e8c0`
+- 28 Oct. 1921 p. 5 — `newspapers/oregon-city-enterprise/1921-10-28-page-5-dr-freeze-505-main.pdf` — **505½ Main St., Opposite Postoffice** — SHA-256 `ac865f8074f809383b5dd1277ac9a522ba1ddd5a50a60f2c5790de4cc064e8c0`
 - 30 Jun. 1922 p. 3 — `newspapers/oregon-city-enterprise/1922-06-30-page-3-dr-freeze-505-half-masonic-move.pdf` — **505½ Main St.** plus `After July 1 will be at my new location 207 Masonic Bldg.` — SHA-256 `0d9dc181d387e55cef7c6631e9b848d7aa89374268edf2b1ce5bfddcafe4b013`
-Notes: All four supplied Enterprise page scans were visually verified. The October 1921 omission of the half-number is preserved as printed address variation; it does **not** by itself prove a physical move between an upstairs/half-numbered office and a ground-floor 505 storefront. The 30 June 1922 Enterprise ad independently repeats the move notice documented one day earlier in the Banner-Courier.
+Notes: All four supplied Enterprise page scans were visually verified. The June 30, 1922 ad repeats the move notice published one day earlier by the Banner-Courier.
 
 ### 13 May 1921 steward-page preservation — 2 September 2026
-The exact visually inspected page is now preserved at `newspapers/oregon-city-enterprise/1921-05-13-page-8-dr-freeze-505-main.pdf`. Original uploaded filename: `505 & half Main (Dr Freeze) Oregon City enterprise., May 13, 1921, Page Page 8, Image 8.pdf`. SHA-256 `58b02eaa1db84acdc61b86492170d7bc4af5ebe447bb2c17a6fd83324ffbd8d9` (836158 bytes). The advertisement itself prints **505 Main St.**, not 505½. Existing `E-028` retains this as printed address variation; no physical room/floor/layout inference is made.
+The exact visually inspected page is now preserved at `newspapers/oregon-city-enterprise/1921-05-13-page-8-dr-freeze-505-main.pdf`. Original uploaded filename: `505 & half Main (Dr Freeze) Oregon City enterprise., May 13, 1921, Page Page 8, Image 8.pdf`. SHA-256 `58b02eaa1db84acdc61b86492170d7bc4af5ebe447bb2c17a6fd83324ffbd8d9` (836158 bytes). Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. The two legacy PDF filenames remain provenance pointers.
 
 ### April 29, 1921 targeted reread
 The original [April 29 p5 scan](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-04-29/ed-1/seq-5/) prints **505½ Main Street**. Preserved at `newspapers/oregon-city-enterprise/1921-04-29-page-5-dr-freeze-505-half-main.pdf`. SHA-256 `0e5b94d72ef343c332ad3d7f8f62171e43d3a12e5d1a293adab4237874bdf47f`.
+
+### May 6 and 27, 1921 visual anchors
+- [05-06 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-3.pdf) — newspapers/oregon-city-enterprise/1921-05-06-page-3-dr-freeze-505-half-main.pdf — **505½ Main St.** — SHA-256 c58d1ff9569f7cfc89b217c9c5951347643fc5565fc579353ae0e6ee28802377
+- [05-27 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-3.pdf) — newspapers/oregon-city-enterprise/1921-05-27-page-3-dr-freeze-505-half-main.pdf — **505½ Main St., Opposite Postoffice** — SHA-256 415c2cbb353857cd1433522dcf04bcea219e2f4371f7916e703a35d1afc271da
 
 ## S-036 — City of Oregon City, 401 3rd Street inventory
 Source/location: https://www.orcity.org/2014/401-3rd-Street

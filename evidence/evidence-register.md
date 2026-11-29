@@ -165,11 +165,11 @@ Confidence: Very High for occupant/address.
 ## E-028 — Dr. Freeze, Eye Specialist, 505 / 505 1/2 Main, 1921-1922
 Type: Primary newspaper advertisements; supplied pages **VISUALLY VERIFIED**  
 Sources: `S-035`  
-Claims: The 8 April, 29 April and 20 May 1921 *Oregon City Enterprise* advertisements print **Dr. Freeze, Eye Specialist, 505½ Main**. The 28 October 1921 advertisement instead prints **505 Main St., Opposite Postoffice** without the half-number. The 30 June 1922 advertisement returns to **505½ Main St.** and says that **after July 1** Freeze will be at **207 Masonic Bldg.** This provides a direct end-of-June move marker. The 505-versus-505½ wording is preserved as a source-level address variation and is not converted into a claim about floor, room, storefront, ownership, or physical relocation within the building.
-Confidence: Very High for the printed dates, address forms, professional title, and move notice; physical room arrangement unresolved.
+Claims: The 8 and 29 April and 6, 13, 20 and 27 May 1921 Enterprise advertisements print **Dr. Freeze, Eye Specialist, 505½ Main**. The May 27 and October 28, 1921 advertisements add **Opposite Postoffice**. The June 30, 1922 advertisement prints **505½ Main St.** and announces a move after July 1 to **207 Masonic Bldg.**
+Confidence: Very High for the dates, address, professional title, and move notice. Exact physical move date and office configuration remain unresolved.
 
-### 13 May 1921 printed-address update
-A visually verified 13 May 1921 *Enterprise* advertisement prints **505 Main St.** without the half-number; the 20 May page returns to **505½ Main**. The one-week alternation makes the source-level `505`/`505½` variation especially clear and further cautions against inferring a floor, room, storefront section, or physical move from the number form alone.
+Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. [May checkpoint](source-captures/2026-11-28-1921-enterprise-second-pass-through-may.md).
+
 
 ## E-029 — 505 Tavern Liquor Renewals, 1965 and 1972
 Type: Primary municipal records  

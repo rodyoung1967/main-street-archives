@@ -94,7 +94,7 @@ It says the property was sold to **S. Wolf and C. Gates, both of Portland**. **G
 
 ## Freeze / half-address control
 
-- Harvey Freeze at 507½ through at least early May 1921.
+- Harvey Freeze advertised at 507½ through April 1, 1921 and at 505½ by April 8.
 - At 505/505½ by May 1921; explicit 505½ occurrences in 1922.
 - June 29, 1922 ad says after July 1 he will be at 207 Masonic Building; July 13 p.2 verifies 207–8 Masonic Bldg.
 - Thus Freeze vacated 505½ before the July 18 fire. Do not equate Freeze's former room with the Schiermann fire-origin portion without evidence.

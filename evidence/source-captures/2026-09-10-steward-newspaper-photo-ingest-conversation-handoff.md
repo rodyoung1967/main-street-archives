@@ -1,5 +1,7 @@
 # 2026-09-10 — steward newspaper/photo-ingest conversation handoff
 
+**November 28, 2026 correction.** The May 13 and October 28, 1921 originals both print **505½ Main**. The earlier readings below are superseded. [Magnified reread](2026-11-28-1921-enterprise-second-pass-through-may.md).
+
 Status: **conversation knowledge saved / photo-ingest continuation pending**
 
 Repository: `rodyoung1967/main-street-archives`  

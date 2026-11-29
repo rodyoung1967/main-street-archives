@@ -30,3 +30,7 @@ May: **4 issues / 32 of 32 page images visually verified.**
 
 Cumulative weekly Oregon City Enterprise coverage, 7 January through 27 May 1921:
 **21 issues / 168 page images visually verified.**
+
+## November 28, 2026 second pass
+
+The first-pass results above are superseded by the [May second-pass checkpoint](2026-11-28-1921-enterprise-second-pass-through-may.md). All four May issues carry Freeze ads at **505½ Main**, and May 20 p3 also documents the Witham–Munden **514 Main** furniture-store reference.

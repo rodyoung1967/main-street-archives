@@ -162,7 +162,7 @@ It reports George A. Harding's Main Street property group included Fifth Street 
 
 ### Freeze control
 
-Harvey Freeze was at 507½ through early May 1921, then 505/505½ by May 1921. June 29 1922 ad says after July 1 he would be at 207 Masonic Building; July 13 p2 verifies 207–8 Masonic Bldg. Therefore Freeze had vacated 505½ before the July 18 fire. Do not equate Freeze's former room with Schiermann's origin portion.
+Harvey Freeze advertised at 507½ through April 1, 1921 and at 505½ by April 8. June 29 1922 ad says after July 1 he would be at 207 Masonic Building; July 13 p2 verifies 207–8 Masonic Bldg. Therefore Freeze had vacated 505½ before the July 18 fire. Do not equate Freeze's former room with Schiermann's origin portion.
 
 ## Highest-value next research targets
 

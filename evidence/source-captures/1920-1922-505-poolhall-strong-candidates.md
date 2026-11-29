@@ -1,5 +1,7 @@
 # 1920–1922 Enterprise 505/505½ pool-hall strong candidate index
 
+**November 28, 2026 correction.** The May 13 and October 28, 1921 originals both print **505½ Main**. The earlier readings below are superseded. [Magnified reread](2026-11-28-1921-enterprise-second-pass-through-may.md).
+
 Status: **OCR DISCOVERY TRIAGE ONLY — direct scan review required before any historical claim**
 
 Broad inventory candidates: **281**.

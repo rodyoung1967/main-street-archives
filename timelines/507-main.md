@@ -12,7 +12,7 @@ Dated 1915 records place **W. W. Bradley's furniture business at 507 Main** (`BU
 
 ## Spring 1921 — Dr. Harvey Freeze at 507½
 
-Dr. Harvey Freeze advertised at **507½ Main** through at least early May 1921 before moving to 505/505½ Main. The half-address demonstrates internal/sub-premises numbering in this frontage and should not be treated as a separate fee parcel without additional evidence.
+Dr. Harvey Freeze advertised at **507½ Main** on March 25 and April 1, 1921 and at **505½ Main** by April 8. The half-address demonstrates internal/sub-premises numbering in this frontage and should not be treated as a separate fee parcel without additional evidence.
 
 ## 22 September 1921 — Red Front Clothing Store at 507 Main
 

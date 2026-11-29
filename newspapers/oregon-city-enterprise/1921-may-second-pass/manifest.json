@@ -1,0 +1,307 @@
+{
+  "publication": "Oregon City Enterprise",
+  "lccn": "sn00063700",
+  "edition": 1,
+  "review": "Targeted second visual pass",
+  "review_dates": [
+    "2026-11-28"
+  ],
+  "verified_page_images": 32,
+  "issues": [
+    {
+      "date": "1921-05-06",
+      "issue_number": 18,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-1.pdf",
+          "sha256": "1d60fb52dc7da3d5d8aeb627f3d3b6ec51b919dfc2e1454bdfffdbf81349b268",
+          "bytes": 871316
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-2.pdf",
+          "sha256": "ad193347c4d562b44d01f8102872b9575961a69844e585988a4d114f0752677a",
+          "bytes": 906227
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-3.pdf",
+          "sha256": "c58d1ff9569f7cfc89b217c9c5951347643fc5565fc579353ae0e6ee28802377",
+          "bytes": 954265,
+          "scan_note": "Freeze at 505½ Main. The Palace of Sweets is unnumbered. Seventh/Main identifies McAnulty’s cigar store.",
+          "repository_file": "newspapers/oregon-city-enterprise/1921-05-06-page-3-dr-freeze-505-half-main.pdf"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-4.pdf",
+          "sha256": "f7401ecfefccfb0788452b444445cff4aaa14f1a8b7a56526ced649a024190ba",
+          "bytes": 888752
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-5.pdf",
+          "sha256": "d7fddad82e49de7265d35a9a579957aa0f26cb9cd391ecda2468e2fdd5d21c2d",
+          "bytes": 897127
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-6.pdf",
+          "sha256": "6eec499aeebfdd7ba4eacc8b4ac2d397506b9ab103e7df69bb46a5e902f953f6",
+          "bytes": 913797
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-7.pdf",
+          "sha256": "049dc449769fb0c952ce512d66c1c9910a0c9e67f31aae95617eb34565ef0dbd",
+          "bytes": 888189
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-8.pdf",
+          "sha256": "bcc2ec23a0d64782ab8b69781984b1e289baffd871c0ccbba45415e4f9326a7a",
+          "bytes": 904011
+        }
+      ]
+    },
+    {
+      "date": "1921-05-13",
+      "issue_number": 19,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1/seq-1.pdf",
+          "sha256": "948d7eca989636afa5fb43c32f56bfe9fe265e45a1faab48c6b51a2c766f2975",
+          "bytes": 770718,
+          "scan_note": "OHS label overlaps part of the road repair discussion."
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1/seq-2.pdf",
+          "sha256": "81c2e38aaa44fd73d8e24644b46a96d83b153435b135530b03efb19a64a00494",
+          "bytes": 906586
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1/seq-3.pdf",
+          "sha256": "1d224bf50b7be4a4b5f6594a2f3fb2ea12cc2d51c3ded2977520abe90ed30a05",
+          "bytes": 873197
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1/seq-4.pdf",
+          "sha256": "7bf9cb79875af2dd37907d95e3ad6ceb266e58ab66edd34469f8f8ecfb7eff86",
+          "bytes": 836955
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1/seq-5.pdf",
+          "sha256": "4cd7d7f79c9877988c6923d5efb34b743ee220eab42e3d91b29d8cd1ee3fdc58",
+          "bytes": 868800
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1/seq-6.pdf",
+          "sha256": "80cf183df4eb101883eff1ea09474ef62c1dce41b74ca0d6a7fc4a583d7a9560",
+          "bytes": 895830
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1/seq-7.pdf",
+          "sha256": "baea35aaa8e24ba28aa7c82666f0df6244269da8357fd7419347ebb2f786a1e4",
+          "bytes": 903358
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-13/ed-1/seq-8.pdf",
+          "sha256": "58b02eaa1db84acdc61b86492170d7bc4af5ebe447bb2c17a6fd83324ffbd8d9",
+          "bytes": 836158,
+          "scan_note": "Magnification resolves the printed half-number. Legacy filename retained.",
+          "repository_file": "newspapers/oregon-city-enterprise/1921-05-13-page-8-dr-freeze-505-main.pdf"
+        }
+      ]
+    },
+    {
+      "date": "1921-05-20",
+      "issue_number": 20,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1/seq-1.pdf",
+          "sha256": "c6b06127181f8e940baca871b46aef6fd8d769236672b6686f5210d2f5a374f0",
+          "bytes": 776354
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1/seq-2.pdf",
+          "sha256": "2bafef5bf91ab8234a0a1efc2208b38c48838b00cfaa131cd4022501d0170834",
+          "bytes": 883807
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1/seq-3.pdf",
+          "sha256": "02eb3a4676826d0feff19c3b59b61ce648466034bddc927d4173bd3b8455d875",
+          "bytes": 917426,
+          "scan_note": "Both the Freeze ad and the Witham–Munden 514 Main article are legible.",
+          "repository_file": "newspapers/oregon-city-enterprise/1921-05-20-page-3-dr-freeze-505-half-witham-munden-514-main.pdf"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1/seq-4.pdf",
+          "sha256": "b2df061ae7e3262f296168e84f50bb4462772d1317a5793e5dc57c996e1bad3f",
+          "bytes": 900074
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1/seq-5.pdf",
+          "sha256": "929bcd0d32b5d64b4c810775f3a5219c22833c203000abee59919c34829400d6",
+          "bytes": 924240
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1/seq-6.pdf",
+          "sha256": "7a896adb6ba006320b286a5c03d567fae101073d660060223ce34ead0ed259fb",
+          "bytes": 868647
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1/seq-7.pdf",
+          "sha256": "b8874087287cefb622e15587d7050b3481a958803579bba96703764c527dd18d",
+          "bytes": 900290
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-20/ed-1/seq-8.pdf",
+          "sha256": "8445b2d8a4c511fbfebce01d973fd1aae5a2b973c3d102f705b3d8461441b9be",
+          "bytes": 926145
+        }
+      ]
+    },
+    {
+      "date": "1921-05-27",
+      "issue_number": 21,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-1.pdf",
+          "sha256": "6e4129215417c53a5317c76380870f937cee3e192f6d1c0638b7f3569c792efa",
+          "bytes": 859212
+        },
+        {
+          "sequence": 2,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-2.pdf",
+          "sha256": "6bc8537b199b40a98c8543b7faea1061923e6586926725c49a193e423ce446ff",
+          "bytes": 877536,
+          "scan_note": "Date and folio outside image. Sequence verified against archive inventory and regular page layout."
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-3.pdf",
+          "sha256": "415c2cbb353857cd1433522dcf04bcea219e2f4371f7916e703a35d1afc271da",
+          "bytes": 686729,
+          "scan_note": "Freeze at 505½ Main, Opposite Postoffice.",
+          "repository_file": "newspapers/oregon-city-enterprise/1921-05-27-page-3-dr-freeze-505-half-main.pdf"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-4.pdf",
+          "sha256": "6acb81e3fc1a00b57c7ead64ed2dc6af3e8924faeb81fe8df251818ee048aad4",
+          "bytes": 905482
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-5.pdf",
+          "sha256": "4e87a88784e827ddd1c652c809dd1ea27092169b5370dbd15e538e3b5a05934b",
+          "bytes": 977345
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-6.pdf",
+          "sha256": "b48f824f2ecd5a43739c7316a0d76548fb97ade1c3041a9f9fa30e4c7f30b2a0",
+          "bytes": 859551
+        },
+        {
+          "sequence": 7,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-7.pdf",
+          "sha256": "b9af2ffd6ca4218c37462828ec729cc51ac1b7133c761c041475f74eba4f8aa0",
+          "bytes": 904193,
+          "scan_note": "Date and readable folio outside image. Sandy continuation from p6 confirms sequence."
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-8.pdf",
+          "sha256": "ef59674e26e5afeb935f71226d884da22219a8e1e771661551097aba3630ada3",
+          "bytes": 948594
+        }
+      ]
+    }
+  ]
+}

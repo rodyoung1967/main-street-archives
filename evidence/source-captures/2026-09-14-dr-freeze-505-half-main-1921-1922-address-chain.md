@@ -6,7 +6,7 @@ Date recorded: 14 September 2026
 
 **DOCUMENTED / DIRECT for the published professional addresses below.** Original newspaper scans are visually verified where stated in the canonical evidence/source records and in project-steward review.
 
-This note supersedes the earlier shorthand that treated **13 May 1921** as the earliest 505½ occurrence. The preserved 13 May page actually prints **505 Main St.** without the half-number. The repo's earlier canonical evidence (`E-137`, `S-153`, `E-028`, `S-035`) establishes Dr. Freeze at **505½ Main by 8 April 1921**.
+The verified address changes from **507½ Main** on April 1 to **505½ Main** by April 8, 1921. See the [May checkpoint](2026-11-28-1921-enterprise-second-pass-through-may.md) for the enlarged ad readings and additional primary pages.
 
 ## Pre-505 office: 507½ Main
 
@@ -22,12 +22,12 @@ Therefore the advertised exact-address change from **507½ → 505½** occurred 
 Current repo-confirmed address anchors include:
 
 - **8 Apr 1921 — 505½ Main Street** — visually verified; canonical preserved page under `newspapers/` (`E-028`, `S-035`).
-- **13 May 1921 — 505 Main St.** — visually verified preserved page. **No half-number is printed on this page.**
+- **6 and 13 May 1921 — 505½ Main St.** — visually verified preserved pages. The May 13 fraction is legible at higher magnification.
 - **20 May 1921 — 505½ Main St.** — visually verified preserved page.
-- **27 May 1921 — 505½ Main Street** — project-steward visual verification; item includes a photograph of Dr. Freeze.
+- **27 May 1921 — 505½ Main St., Opposite Postoffice** — visually verified preserved page 3 with lens illustration.
 - **26 Aug 1921 — 505½ Main St.**
 - **7 Oct 1921, p.3 — 505½ Main Street** — project-steward visually verified.
-- **28 Oct 1921, p.5 — 505 Main St., Opposite Postoffice** — visually verified preserved page; no half-number printed.
+- **28 Oct 1921, p.5 — 505½ Main St., Opposite Postoffice** — visually verified preserved page, reread at higher magnification.
 - **9 Dec 1921 — 505½ Main St.**
 - **30 Dec 1921 — 505½ Main St.**
 - **5 Jan 1922 — 505½ Main St.**
@@ -40,7 +40,7 @@ Current repo-confirmed address anchors include:
 - **8 Jun 1922 — 505½ Main St.** — visually reviewed.
 - **30 Jun 1922 — 505½ Main St.** — visually verified preserved page; ad states: **after July 1** Freeze will be at **207 Masonic Bldg.**
 
-The newspaper sometimes prints **505** and sometimes **505½**. Preserve that source-level variation. It does not by itself prove a move between floors, storefront sections, front/rear spaces, or other internal arrangements.
+The advertisements establish the dated professional address. The office layout remains unresolved.
 
 ## Earliest / latest bounds currently documented in the repo
 
@@ -76,4 +76,4 @@ The 8 Apr 1921 → 30 Jun 1922 run establishes sustained use of the **505/505½ 
 
 ## November 28, 2026 supplement
 
-April 29, 1921 p5 adds a visually verified **505½ Main Street** anchor between the April 8 half-number and the May 13 printed 505. See the [through-April checkpoint](2026-11-28-1921-enterprise-second-pass-through-april.md) and `E-028` / `S-035`.
+April 29, 1921 p5 adds a visually verified **505½ Main Street** anchor between the April 8 and May 6 half-numbered advertisements. See the [through-April checkpoint](2026-11-28-1921-enterprise-second-pass-through-april.md) and `E-028` / `S-035`.
