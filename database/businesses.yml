@@ -345,7 +345,7 @@ businesses:
     name: Dr. Freeze, Eye Specialist
     address: 507 1/2 Main (Mar-Apr 1921); 505 / 505 1/2 Main (Apr 1921-Jun 1922)
     notes: >-
-      Harvey Freeze moved his practice from Portland to Oregon City in March 1921. Visually verified ads print 507½ Main on Mar 25 and Apr 1; 505½ Main on Apr 8 and 29, May 6, 13, 20 and 27, June 3, 10 and 17, July 1, 8, 15, 22 and 29, and August 19 and 26; the post-office locator at 505½ Main on May 27, Aug 19 and 26, and Oct 28; and 505½ Main on Jan 13, Feb 3, Feb 9 and Jun 30 1922. The Jun 30 notice says that after July 1 he would be at 207 Masonic Bldg. The physical office layout remains unresolved.
+      Harvey Freeze moved his practice from Portland to Oregon City in March 1921. Visually verified ads print 507½ Main on Mar 25 and Apr 1; 505½ Main on Apr 8 and 29, May 6, 13, 20 and 27, June 3, 10 and 17, July 1, 8, 15, 22 and 29, August 19 and 26, and September 2, 16 and 30; the post-office locator at 505½ Main on May 27, Aug 19 and 26, Sep 2, 16 and 30, and Oct 28; and 505½ Main on Jan 13, Feb 3, Feb 9 and Jun 30 1922. The Jun 30 notice says that after July 1 he would be at 207 Masonic Bldg. The physical office layout remains unresolved.
     related_buildings:
       - B-002
       - B-003
@@ -1047,10 +1047,10 @@ businesses:
   - id: BUS-074
     december1922: "Red Front Clothing Store advertises a two-week sacrifice sale to raise $10,000 for overdue bills, Main Street opposite the post office. No numbered address, actual closure, completed property sale or proprietor name is printed. This directly documents the advertised business in December; 507 remains the earlier exact address and July inference, not a new December numbered claim."
     name: Red Front Clothing Store
-    address: Harding Main Street property group; exact number unresolved
-    notes: Named in 13 July 1922 property-sale report and damaged in fire accounts; proprietor and Gates/Wolf allocation unresolved.
-    related_evidence: [E-096]
-    related_sources: [S-111]
+    address: 507 Main Street, Oregon City, September 22, 1921
+    notes: Original Aurora Observer ad verifies 507 Main opposite the post office. The business is named in the July 13, 1922 property-sale and fire reports. Its exact numbered location at the fire remains inferred. The Wolf initials and legal title remain unresolved.
+    related_evidence: [E-096, E-382]
+    related_sources: [S-111, S-414]
     repository_file: businesses/red-front-clothing-store.md
 
   - id: BUS-075

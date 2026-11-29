@@ -3,7 +3,7 @@
 ## Archive IDs
 
 - Building ID: `B-003`
-- Related businesses: `BUS-007`, `BUS-008`, `BUS-023`, `BUS-026`, `BUS-027`, `BUS-067`
+- Related businesses: `BUS-007`, `BUS-008`, `BUS-023`, `BUS-026`, `BUS-027`, `BUS-067`, `BUS-074`
 - Related people: `P-001`, `P-002`, `P-041`, `P-042`, `P-076`
 - Related evidence: `E-016`, `E-017`, `E-020`, `E-021`, `E-045`, `E-085`, `E-092`, `E-094`, `E-095`, `E-107`, `E-108`, `E-109`, `E-116`, `E-119`, `E-128`, `E-129`, `E-130`, `E-131`
 - Related sources: `S-010`, `S-012`, `S-021`, `S-023`, `S-052`, `S-063`, `S-107`, `S-108`, `S-109`, `S-110`, `S-120`, `S-121`, `S-130`, `S-143`, `S-144`, `S-145`, `S-146`
@@ -217,6 +217,10 @@ CCHS `P-1043` (`S-237` / `E-211` / `IMG-0758`), dated **1930–1939**, directly 
 
 `E-267` / `S-293` directly continues Ohio Dentists / Dr. J. G. Nash at **507½ Main, over Harding's Drug Store**, on **16 May 1919**. The half-number is a direct address designation; the source does not establish floor geometry or print Harding Drug Store's own exact number.
 
+
+### September 1921 Red Front address
+
+The September 22, 1921 *Aurora Observer* image 3 originally found by the steward is independently **VISUALLY VERIFIED** and preserved. The ad prints **Red Front Clothing Store, 507 Main St., Opp. Post Office, Oregon City** (`E-382` / `S-414`). The address is for the historic storefront. Its physical relationship to later 507–511 remains unresolved. [Original page](../newspapers/aurora-observer/1921-09-22-image-3-red-front-507-main.pdf).
 
 ### December 1922 Red Front control
 

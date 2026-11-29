@@ -506,6 +506,7 @@ evidence:
       - The 8 and 29 April and 6, 13, 20 and 27 May 1921 Enterprise advertisements print Dr. Freeze, Eye Specialist, at 505 1/2 Main.
       - Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator.
       - August 19 p6 and August 26 p3 print Dr. Freeze, Eye Specialist, at 505½ Main St., Opposite Post Office. Both original scans are preserved.
+      - September 2, 16 and 30 p3 signed ads print 505½ Main and the post-office locator.
       - May 27 and October 28, 1921 advertisements print 505 1/2 Main St., Opposite Postoffice.
       - 30 June 1922 Enterprise advertisement prints 505 1/2 Main and says that after July 1 Freeze will be at 207 Masonic Bldg.
       - Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. The office layout remains unresolved.
@@ -5893,3 +5894,25 @@ evidence:
     related_sources: [S-413]
     related_evidence: [E-081, E-116, E-123, E-221]
     repository_file: evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md
+
+  - id: E-382
+    name: Red Front Clothing Store advertises at 507 Main, September 1921
+    type: Primary newspaper advertisement, visually verified
+    claims:
+    - The September 22 Aurora Observer image 3 prints Red Front Clothing Store at 507 Main St., opposite the post office, Oregon City.
+    confidence: Direct for the dated published address. Proprietor, title, tenancy and physical continuity unresolved.
+    related_sources: [S-414]
+    related_businesses: [BUS-074]
+    related_buildings: [B-003]
+    repository_file: evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md
+
+  - id: E-383
+    name: Odd Fellows quarters on Main between Fifth and Sixth, September 1921
+    type: Primary newspaper report, visually verified
+    claims:
+    - The September 23 Enterprise p5 reports that the existing Odd Fellows lodge quarters were on Main between Fifth and Sixth.
+    - The proposed new building was at Seventh and Center, on the Welsh property then occupied by Hub grocery.
+    - The 1925 Sanborn sheet 6 separately marks a second-floor I.O.O.F. hall within the footprint fronting 513 Main.
+    confidence: Direct for the 1921 relative location and proposal. Number of the existing quarters and continuity to 1925 unresolved.
+    related_sources: [S-415]
+    repository_file: evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md

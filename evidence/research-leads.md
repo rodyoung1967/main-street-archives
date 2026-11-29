@@ -192,6 +192,9 @@ The Oak Lodge History Detectives directory overview states that its downloadable
 Until one of those primary sources resolves the question, retain the 1917 503/505 occupants as **unresolved**. The missing page, directory access failure, newspaper silence, and absence of a separate 505 water account are retrieval/account facts only and do not prove vacancy or non-use.
 
 ## RL-040 — Map the July 1922 Gates/Wolf Division to 501 / 503 / 505
+
+The September 22, 1921 original advertisement verifies Red Front at **507 Main** (`E-382` / `S-414`). Seek a 1922 number and a legal description that ties the July division to numbered storefronts.
+
 `E-096` / `S-111` proves the published sale allocation: C. Gates took the Fifth Street Restaurant location and S. Wolf took the remainder of Harding's named Main Street store group. `E-097` / `S-112`–`S-113` proves that C. E. Gates then owned the Fifth/Main corner site and built a two-story hollow-tile replacement with two ground-floor storerooms. The reports give no width, orientation, address, or legal description.
 
 Test two explicit models rather than choosing from the 1925 Sanborn use pattern:

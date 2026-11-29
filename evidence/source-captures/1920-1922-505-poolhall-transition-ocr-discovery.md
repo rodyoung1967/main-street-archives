@@ -811,6 +811,8 @@ Groups: cigar_tobacco, timms
 - OCR snippet: out of the state rooms and took a "squint" at the town and then to sleep again to wait for the next stopping" place, which was Skaguay. After reaching that city a number of the passengers, incuding Miss Galog ly and Mrs. Dilard boarded the White Pass Or. Yukon railway for a trip to Lake Bennett, one of the most pic a Try It Out Yourself says the Good Judge W-B GUT is a long fine-cut tobacco RIGHT GUT is a short-cut tobacco turesque trips. It was at Lake Ben nett In 1837 where 10,000 people set tied during the big rash for gold seekers to Alaska. Now it is nothing but a deserted village. Houses are closed and but a few people are now living there. After entering the Yn- kon territory the luggage of the tour ists was searched, but none were guilty of breaking the law. Glacier is Seen While making the return trip other places were visite
 
 ### 1921-09-02 — page sequence 3
+
+Visual review verifies the signed ad at **505½ Main St.** with the post-office locator. [September review](2026-11-28-1921-enterprise-second-pass-through-september.md).
 URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-02/ed-1/seq-3/ocr/
 Groups: freeze, timms
 
@@ -825,6 +827,8 @@ Groups: pool_hall, timms
 - OCR snippet: as teacher. The Sandridge school will be crowded this year. r.arl and Hazel Dixon will room st the home ot Mrs. Mitchell when pchooi opens and will take their meals out. The Cottrell school will open next Monday with Mrs. Van Fleet at the helm Cottrell is a member of our union high district. BUSINESS CHANGES SANDY, Sept, 7. The latest busi ness news in town is the sale of Frank Christiansen's refreshment parlors and billiard hall to Jesse B. Strall from over in Washington. Stroll toolflossesion at once and Christian sen ill probaly take up telephone work exclusively. Stroll will move his family here at once. George Beers made the deal. SANDY SCHOOL VOTES SANDY, Sept. 7. George Dodd, is back again from his summer's work on a farm ready to plunge into his studies at school. Clara Sitz of Sandyridge school will l.ar? n the past week. Eugen
 
 ### 1921-09-16 — page sequence 3
+
+Visual review verifies the signed ad at **505½ Main St.** with the post-office locator. [September review](2026-11-28-1921-enterprise-second-pass-through-september.md).
 URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-16/ed-1/seq-3/ocr/
 Groups: freeze, leland, timms
 
@@ -856,6 +860,8 @@ Groups: cigar_tobacco, timms
 - OCR snippet: October 3rd, when An chor Council has been invited to put on the work of the installation of officers. On the committee are Mrs. Jessie Allen, Anna Howell, Dossie Alldiedge, M. P. Chapman and W. C. Green. Mrs. Nan Chapman is the only of ficer re-elected, she having held the office of financier for six years pre "Just Between You and Me" says the Good Judge W-B GUT is a long fine-cut tobacco RIGHT GUT is a short-cut tobacco ARENA AT MILWAUKIE SOLO; DANCE HALL IS TO BE BUILT THERE Remodeling Not to Interfere With Regular Bi-monthly Boxing Bouts The Milwaukie boxing arena wa purchased Thursday from the Port land Railway, Light & Power com pany by E. E. Merges and W. W. Ely for $25,000. The new owners propose to spend $10,000 in repairs on the building and fit it np as a dance hal and motion picture theatre. Was Car Barn The property tran
 
 ### 1921-09-30 — page sequence 3
+
+Visual review verifies the signed ad at **505½ Main St.** with the post-office locator. [September review](2026-11-28-1921-enterprise-second-pass-through-september.md).
 URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-30/ed-1/seq-3/ocr/
 Groups: freeze
 

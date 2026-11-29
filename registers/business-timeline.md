@@ -372,6 +372,10 @@ CCHS MOT:P-370 (`S-210` / `E-190` / `IMG-0739`) visibly identifies Young's Curio
 | By30 November1922 report | Exact premises unresolved | Barry and McAnulty pool hall, former restaurant room | BUS-113 | E-362/S-397 | Newspaper reports license granted; no505 assignment or backdated714 Main. |
 
 
+### September 22, 1921 Red Front at 507 Main
+
+The *Aurora Observer* original verifies **Red Front Clothing Store, 507 Main St., Opp. Post Office** (`E-382` / `S-414` / `T-124`). The 1922 fire-time number remains inferred.
+
 ### December 1922 Red Front control
 
 Red Front Clothing Store advertises a two-week sacrifice sale to raise $10,000 for overdue bills, Main Street opposite the post office. No numbered address, actual closure, completed property sale or proprietor name is printed. This directly documents the advertised business in December; 507 remains the earlier exact address and July inference, not a new December numbered claim. E-363/S-399/T-113; BUS-074.
@@ -418,6 +422,6 @@ Banner-Courier December 28 p7 directly advertises D. M. Klemsen & Son, staple an
 | Through December 31 | W. S. Eddy / Fashion Stable, Main between Fourth and Fifth | Nine year-end ads. Earlier January 8 W. S. Eddy ad locates him on Fifth between Main and Water (`E-377`). |
 | December 31 | E. T. Mass / Mass' Hotel | Name corroboration. Exact number remains open (`E-377`). |
 
-## June–August 1921 at 505½ Main
+## June–September 1921 at 505½ Main
 
-Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [Dated review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md). Signed advertisements also print **505½ Main St., Opposite Post Office** on August 19 and 26, 1921. [August review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-august.md).
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [Dated review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md). Signed advertisements also print **505½ Main St., Opposite Post Office** on August 19 and 26, 1921. [August review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-august.md). Signed advertisements on September 2, 16 and 30, 1921, each on p3, print **505½ Main St.** with the post-office locator. [September review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md).

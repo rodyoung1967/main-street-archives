@@ -178,7 +178,7 @@ Working transcription from the Main frontage near 5th:
 - `503` — restaurant (`Rest.`), with concrete-floor note visible.
 - `505` — billiards and cigars.
 - `507` — dry goods / clothing / gents furnishing or similar commercial label; exact abbreviation needs careful confirmation.
-- `509` / `511` / `513` range — grocery, drugs, billiards/cigars, and I.O.O.F. Hall second floor appear in the same frontage sequence.
+- `509` / `511` / `513` range — grocery, drugs, and billiards/cigars respectively. The second-floor I.O.O.F. hall label lies within the footprint fronting 513. The September 23, 1921 *Enterprise* (`E-383` / `S-415`) gives only Main between Fifth and Sixth for the lodge at that date. Continuity into 1925 remains open.
 
 This should replace the earlier uncertainty that the archive only knew there was a 1925 reference to `501 / 503 / 505`. The map itself now supports that `501`, `503`, and `505` were all separately labeled in 1925.
 

@@ -164,7 +164,7 @@ sources:
     name: Dr. Freeze Eye Specialist advertisements, 1921-1922
     url: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-11/ed-1/seq-5/
     notes: >-
-      Exact visually verified supplied PDFs preserved for 8 Apr 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-04-08-page-3-dr-freeze-505-half-main.pdf), 13 May 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-05-13-page-8-dr-freeze-505-main.pdf), 20 May 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-05-20-page-3-dr-freeze-505-half-witham-munden-514-main.pdf), 28 Oct 1921 at 505½ Main opposite Postoffice (newspapers/oregon-city-enterprise/1921-10-28-page-5-dr-freeze-505-main.pdf), and 30 Jun 1922 at 505½ Main with after-July-1 move notice to 207 Masonic Bldg (newspapers/oregon-city-enterprise/1922-06-30-page-3-dr-freeze-505-half-masonic-move.pdf). April 29, 1921 p5 also prints 505½ Main Street (newspapers/oregon-city-enterprise/1921-04-29-page-5-dr-freeze-505-half-main.pdf). May 6 p3 and May 27 p3 also print 505½ Main; both original PDF scans are preserved. Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. Page-level URLs and provenance are recorded in newspapers/oregon-city-enterprise/1921-june-july-second-pass/manifest.json. August 19 p6 and August 26 p3 visually confirm 505½ Main St., Opposite Post Office. The original pages are preserved and listed in newspapers/oregon-city-enterprise/1921-august-second-pass/manifest.json. Related evidence E-028.
+      Exact visually verified supplied PDFs preserved for 8 Apr 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-04-08-page-3-dr-freeze-505-half-main.pdf), 13 May 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-05-13-page-8-dr-freeze-505-main.pdf), 20 May 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-05-20-page-3-dr-freeze-505-half-witham-munden-514-main.pdf), 28 Oct 1921 at 505½ Main opposite Postoffice (newspapers/oregon-city-enterprise/1921-10-28-page-5-dr-freeze-505-main.pdf), and 30 Jun 1922 at 505½ Main with after-July-1 move notice to 207 Masonic Bldg (newspapers/oregon-city-enterprise/1922-06-30-page-3-dr-freeze-505-half-masonic-move.pdf). April 29, 1921 p5 also prints 505½ Main Street (newspapers/oregon-city-enterprise/1921-04-29-page-5-dr-freeze-505-half-main.pdf). May 6 p3 and May 27 p3 also print 505½ Main; both original PDF scans are preserved. Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. Page-level URLs and provenance are recorded in newspapers/oregon-city-enterprise/1921-june-july-second-pass/manifest.json. August 19 p6 and August 26 p3 visually confirm 505½ Main St., Opposite Post Office. The original pages are preserved and listed in newspapers/oregon-city-enterprise/1921-august-second-pass/manifest.json. September 2, 16 and 30 p3 repeat 505½ Main and the post-office locator. Source URLs and preservation are recorded in newspapers/oregon-city-enterprise/1921-september-second-pass/manifest.json. Related evidence E-028.
 
   - id: S-036
     name: City of Oregon City, 401 3rd Street inventory
@@ -3252,3 +3252,17 @@ sources:
     repository_file: newspapers/oregon-city-enterprise/1921-06-03-page-5-henry-strebig-sixth-main.pdf
     notes: Contemporary report names Henry Strebig and locates both his current market improvements and his earlier first business building at Sixth and Main. The current market street number and corner quadrant are unprinted.
     related_evidence: [E-381]
+
+  - id: S-414
+    name: September 22, 1921 Aurora Observer, image 3, Red Front Clothing Store advertisement
+    url: https://oregonnews.uoregon.edu/lccn/sn96088478/1921-09-22/ed-1/seq-3.pdf
+    repository_file: newspapers/aurora-observer/1921-09-22-image-3-red-front-507-main.pdf
+    notes: Original page visually verifies the steward's prior reading of 507 Main St., opposite the post office.
+    related_evidence: [E-382]
+
+  - id: S-415
+    name: September 23, 1921 Oregon City Enterprise p5, Odd Fellows quarters and Van Dyke advertisement
+    url: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-23/ed-1/seq-5.pdf
+    repository_file: newspapers/oregon-city-enterprise/1921-09-23-page-5-odd-fellows-and-van-dyke.pdf
+    notes: Original page visually confirms the lodge between Fifth and Sixth on Main and also prints a Van Dyke Piano Co. ad at 612 Main.
+    related_evidence: [E-383]

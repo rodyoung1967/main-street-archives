@@ -152,6 +152,9 @@ Still open as separate questions: historic 501's exact Block 4 lot, the exact 19
 What source, if any, places Dr. Bailey's dental practice upstairs in the Harding Building in 1909? The statement existed in the archive without a linked source. The Museum of the Oregon Territory reference spreadsheet for `MOT:P-391` identifies a Dr. Bailey among the four men in the institutionally dated 1910 G. H. Young storefront photograph, now preserved as `IMG-0725`; that identification does not establish an office location or a 1909 Harding Building tenancy. Search 1908–1911 directories, dental/professional advertisements, and building tenant notices. Do not cite the Harding Building occupancy as established until directly supported.
 
 ## OQ-031 — July 1922 Gates / Wolf Frontage Division
+
+The September 22, 1921 Red Front original now independently verifies **507 Main** (`E-382` / `S-414`). A 1922 exact-address source and the Gates/Wolf boundary remain open.
+
 Status: **NARROWED BY `E-108`; exact dividing line remains unresolved.** Task 7 establishes a strong property-group bridge from original Block 4 and Harding Lots 3–4 into the July 1922 Harding → Gates/Wolf division and then to the Wolf-owned ignition building. It still does not locate the dividing wall.
 
 Two models remain live: **(A)** Gates principally at 501, with Wolf beginning at 503; or **(B)** Gates's two Main-facing storerooms became 501+503, with Wolf beginning near 505. The working 503-ignition / 505-adjoining-pool-hall model remains compatible with Model A but is not proved, and **501 remains a live alternative**.

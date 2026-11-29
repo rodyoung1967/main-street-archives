@@ -4,7 +4,7 @@ Status: **authoritative September 2026 synthesis for the July 1922 fire-frontage
 
 ## Before July 1922
 
-- **22 September 1921 — Red Front Clothing Store:** project-steward visual reading of an *Aurora Observer* p.3 advertisement directly prints **507 Main Street**. Evidence state: **DOCUMENTED / DIRECT — STEWARD VISUALLY VERIFIED**; archive independent scan preservation/review still desired.
+- **22 September 1921 — Red Front Clothing Store:** the steward-found [original ad](../newspapers/aurora-observer/1921-09-22-image-3-red-front-507-main.pdf) independently verifies **507 Main St. Opp. Post Office** (`E-382` / `S-414`).
 - **1921–1922 — Dr. Harvey Freeze:** 507½ Main in spring 1921, then 505/505½ Main by May 1921; moved to the Masonic Building around 1 July 1922. This establishes half-address/sub-premises use but does not by itself locate the fire-origin room.
 - **1918 Wolf & Miller:** directly documented at 505 Main selling men's clothing, shoes and shoe-repair services. October 1918 wording says one partner would go to Idaho and the other would restock/continue. A later connection to L. Wolf/Red Front is probable but unproved.
 
@@ -73,7 +73,7 @@ Do not merge business ownership, operation, tenancy and real-estate ownership. I
 
 ## Highest-value remaining questions
 
-1. Preserve and independently visually verify the 22 September 1921 *Aurora Observer* p.3 Red Front advertisement in the archive, and find a 1922 exact-address Red Front occurrence closer to the fire.
+1. The September 22, 1921 *Aurora Observer* ad is verified and preserved (`E-382` / `S-414`). Find a 1922 exact-address occurrence closer to the fire.
 2. Identify the barber shop adjoining Miller's shoe store and its exact number/sub-address.
 3. Resolve **S. Wolf vs. L. Wolf** and identify the Wolf & Miller partner by full name.
 4. Retrieve Harding→Wolf/Gates deeds (`MF-006`) and OHS title abstract (`MF-007`) to establish legal parcel/building boundaries and ownership interests.

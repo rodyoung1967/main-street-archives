@@ -1342,3 +1342,21 @@ timeline:
     confidence: Direct contemporary account published July 15. The date is calendar-derived from Wednesday and the number is unprinted.
     related_evidence: [E-380]
     related_sources: [S-412]
+
+  - id: T-124
+    date: "1921-09-22"
+    title: Red Front Clothing Store advertises at 507 Main
+    summary: The Aurora Observer advertisement prints 507 Main St., opposite the post office, in Oregon City.
+    confidence: Direct advertised address. July 1922 exact location, title and tenancy remain unresolved.
+    related_evidence: [E-382]
+    related_sources: [S-414]
+    related_businesses: [BUS-074]
+    related_buildings: [B-003]
+
+  - id: T-125
+    date: "1921-09-23"
+    title: Odd Fellows reported on Main between Fifth and Sixth
+    summary: The Enterprise locates the existing lodge and reports financing plans for a building at Seventh and Center.
+    confidence: Direct for the report. Existing quarters number and new project outcome remain open.
+    related_evidence: [E-383]
+    related_sources: [S-415]

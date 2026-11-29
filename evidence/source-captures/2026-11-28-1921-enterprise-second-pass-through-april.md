@@ -38,3 +38,7 @@ All 24 page images covered by the former whole-issue retrieval callout MF-073 re
 ## Integration
 
 The source and evidence registers, corresponding YAML, 505 building and timelines, Freeze business and person records and crosswalk carry the April 29 anchor. The Olson item is indexed with its source, person and address lead. Related building, business and timeline records were checked for the geographic controls. The unnumbered or outside-block controls are retained here pending evidence that changes a target frontage record.
+
+## September 1921 Van Dyke corroboration
+
+Clear Van Dyke Piano Co. display ads on September 16 and 23 p5 both print **612 Main Street, Oregon City**. They support the earlier April 22 p8 reading. See the [September review](2026-11-28-1921-enterprise-second-pass-through-september.md).

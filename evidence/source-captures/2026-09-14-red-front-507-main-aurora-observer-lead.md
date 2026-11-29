@@ -58,3 +58,7 @@ The existing working hypothesis that L. Wolf may be the Wolf of the earlier Wolf
 5. Keep real-estate ownership separate from business ownership.
 
 No institutional/manual request was sent and no fee was authorized.
+
+## November 28, 2026 — original verified and preserved
+
+The advertisement in image 3 prints **507 Main St. Opp. Post Office** beneath the Red Front Clothing Store name, with Oregon City at its head. The original [page PDF](../../newspapers/aurora-observer/1921-09-22-image-3-red-front-507-main.pdf) and [review](2026-11-28-1921-enterprise-second-pass-through-september.md) supersede the pending verification status above (`E-382` / `S-414`). The advertisement gives no proprietor or property owner. A numbered 1922 occurrence remains open.

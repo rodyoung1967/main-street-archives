@@ -1518,3 +1518,7 @@ Visually reviewed **72/72** June and July pages, reaching **240/416** on the tar
 ## November 28, 2026 — 1921 weekly Enterprise targeted review through August
 
 Completed the targeted second pass on **32/32** August scans, including the 31 pages remaining after the partial checkpoint. Cumulative coverage is **272/416**, with **272/272** from January through August. The August 19 p6 and August 26 p3 ads print **505½ Main St., Opposite Post Office** (E-028 / S-035). Both original scans are preserved. The August 26 p4 Fifth Street Restaurant report confirms prior evidence. The next issue is September 2, sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-august.md).
+
+## November 28, 2026 — 1921 weekly Enterprise targeted review through September
+
+Visually reread **40/40** September pages, reaching **312/416**. Freeze advertisements on September 2, 16 and 30 repeat **505½ Main**. September 23 places the Odd Fellows' quarters between Fifth and Sixth on Main (E-383). The September 22 *Aurora Observer* original independently confirms **Red Front Clothing Store at 507 Main**, opposite the post office (E-382). Resume October 7 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md).

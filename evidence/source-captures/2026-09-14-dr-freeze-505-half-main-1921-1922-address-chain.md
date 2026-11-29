@@ -80,3 +80,7 @@ April 29, 1921 p5 adds a visually verified **505½ Main Street** anchor between 
 ## June–July 1921 additions
 
 Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [June–July review](2026-11-28-1921-enterprise-second-pass-through-july.md).
+
+## September 1921 additions
+
+Signed advertisements on September 2, 16 and 30, 1921, each on p3, print **505½ Main St.** with the post-office locator. [September review](2026-11-28-1921-enterprise-second-pass-through-september.md).

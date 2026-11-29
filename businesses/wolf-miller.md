@@ -13,7 +13,7 @@ The project now carries a **PROBABLE / WORKING IDENTITY HYPOTHESIS** that **L. W
 - Wolf & Miller sold men's clothing, shoes and shoe-repair services at 505 Main in 1918.
 - The October 1918 notice explicitly anticipated one partner leaving and the other continuing/re-stocking the business.
 - By 1922, **Gilbert Miller** is operating a separately named shoe business, while **Red Front** is a separately named clothing business.
-- A steward-found **Aurora Observer, 22 September 1921, p.3** advertisement directly places **Red Front Clothing Store at 507 Main**.
+- The preserved [September 22, 1921 Aurora Observer advertisement](../newspapers/aurora-observer/1921-09-22-image-3-red-front-507-main.pdf) directly places **Red Front Clothing Store at 507 Main** (`E-382` / `S-414`).
 - The visually verified 13 July 1922 Banner-Courier sale article places Red Front and Miller's shoe store in George A. Harding's same Main Street property group and says **S. Wolf** took the remainder after C. Gates received the Fifth Street Restaurant location.
 - The 21 July 1922 Enterprise calls **L. Wolf** the owner of Red Front and also says Wolf had recently purchased the shoe-store building where the fire began.
 

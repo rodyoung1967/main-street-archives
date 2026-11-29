@@ -16,9 +16,7 @@ Dr. Harvey Freeze advertised at **507½ Main** on March 25 and April 1, 1921 and
 
 ## 22 September 1921 — Red Front Clothing Store at 507 Main
 
-The project steward located and visually read an advertisement in the **Aurora Observer, 22 September 1921, p.3** that explicitly places the **Red Front Clothing Store at 507 Main Street, Oregon City**.
-
-Evidence state: **DOCUMENTED / DIRECT — STEWARD VISUALLY VERIFIED** for the printed address. The archive still seeks its own preserved page/crop or independent scan review for ordinary repository visual-verification credit.
+The September 22, 1921 *Aurora Observer* image 3 originally found by the steward is independently **VISUALLY VERIFIED** and preserved. The ad prints **Red Front Clothing Store, 507 Main St., Opp. Post Office, Oregon City** (`E-382` / `S-414`). [Original page](../newspapers/aurora-observer/1921-09-22-image-3-red-front-507-main.pdf).
 
 This exact-address advertisement is the strongest current anchor for Red Front's location.
 
@@ -55,7 +53,7 @@ The 1 September 1967 Main Street fire affected the later 507–511 commercial gr
 
 ## Open questions
 
-- Recover/preserve and independently visually inspect the 22 September 1921 Aurora Observer page 3 advertisement.
+- Verified and preserved the September 22, 1921 *Aurora Observer* advertisement (`E-382` / `S-414`).
 - Find a Red Front exact-address advertisement or directory listing closer to July 1922.
 - Identify the barber shop adjoining Miller's shoe store in the 13 July 1922 Harding property-sale article and determine its number.
 - Reconcile **S. Wolf** in the 13 July property sale with **L. Wolf** in the 21 July fire report.

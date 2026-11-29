@@ -1113,3 +1113,10 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 - S-035 / E-028 → P-027, BUS-021, B-002. Eight named 505½ Main ads and one unsigned optical ad.
 - S-412 / E-380 → Anderson rooming-house barn fire, Main between Fourth and Fifth. Compare E-116 and the 1917 lower Main rooming-house report.
 - S-413 / E-381 → Henry Strebig, Sixth and Main market improvements. Compare E-116 and S-034 for neighboring address controls. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).
+
+### September 1921 newspaper review
+
+- `E-382` / `S-414` / `T-124` → `BUS-074` / `B-003` (historic address context). Red Front at 507 Main on September 22.
+- `E-383` / `S-415` / `T-125` → `SM-008` (later comparison). Odd Fellows reported on Main between Fifth and Sixth.
+- `E-028` / `S-035` → `BUS-021` / `P-027` / `B-002`. Three signed September 505½ Main ads.
+- [September checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md)

@@ -211,6 +211,11 @@ Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1
 - [August 19 p6](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-6.pdf) — `newspapers/oregon-city-enterprise/1921-08-19-page-6-dr-freeze-505-half-main.pdf` — **505½ Main St., Opposite Post Office** — SHA-256 `6f1c09fec1037787cc99d487a0ac34379977f6093494ae235d63bca8d110f64a`.
 - [August 26 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-3.pdf) — `newspapers/oregon-city-enterprise/1921-08-26-page-3-dr-freeze-505-half-main.pdf` — **505½ Main St., Opposite Post Office** — SHA-256 `370b679d0798a0d986fadf1f4c926dd3838b630cb9cfc1099db8665d02038755`.
 
+### September 1921 visual anchors
+- [September 2 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-02/ed-1/seq-3.pdf) — **505½ Main St., Opposite Post Office** — `newspapers/oregon-city-enterprise/1921-09-02-page-3-dr-freeze-505-half-main.pdf` — SHA-256 `489eea1441008b5975f433f3f22ec0e63750fa80ac70ccb5a49460a02d695648`.
+- [September 16 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-16/ed-1/seq-3.pdf) — **505½ Main St., Opposite Post Office**.
+- [September 30 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-30/ed-1/seq-3.pdf) — **505½ Main St., Opposite Postoffice** — `newspapers/oregon-city-enterprise/1921-09-30-page-3-dr-freeze-505-half-main.pdf` — SHA-256 `0cdba66736206475e1c9b2461b74a7ca027e0676112a18bff1c6e1299f7df19a`.
+
 ## S-036 — City of Oregon City, 401 3rd Street inventory
 Source/location: https://www.orcity.org/2014/401-3rd-Street
 Related evidence: `E-033`
@@ -3685,3 +3690,19 @@ Repository PDF: newspapers/oregon-city-enterprise/1921-06-03-page-5-henry-strebi
 SHA-256: e71882b93e047d8f644a09ed811479540cf1e3267a22b4347745ecdeffe93fc2 (925539 bytes).
 Related evidence: E-381.
 Notes: Contemporary report names Henry Strebig and locates both his current market improvements and his earlier first business building at Sixth and Main. The current market street number and corner quadrant are unprinted.
+
+## S-414 — September 22, 1921 Aurora Observer, image 3, Red Front Clothing Store advertisement
+
+Type: Contemporary newspaper advertisement. **VISUALLY VERIFIED**.
+URL: https://oregonnews.uoregon.edu/lccn/sn96088478/1921-09-22/ed-1/seq-3.pdf
+Repository file: `newspapers/aurora-observer/1921-09-22-image-3-red-front-507-main.pdf`.
+SHA-256: `9e5318897dc6d07030b2440d095195ec1be0a1090f78337b4aa8eccf3c44ae7b`.
+Evidence: `E-382`. Business: `BUS-074`. Capture: `evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md`.
+
+## S-415 — September 23, 1921 Oregon City Enterprise p5, Odd Fellows quarters and Van Dyke advertisement
+
+Type: Contemporary newspaper report and advertisement. **VISUALLY VERIFIED**.
+URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-23/ed-1/seq-5.pdf
+Repository file: `newspapers/oregon-city-enterprise/1921-09-23-page-5-odd-fellows-and-van-dyke.pdf`.
+SHA-256: `57f911091b7b24affddff4890f0f378c982da00dfecebc0c552ebd8f3982a69f`.
+Evidence: `E-383`. Capture: `evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md`. The page also carries a Van Dyke Piano Co. advertisement at 612 Main.

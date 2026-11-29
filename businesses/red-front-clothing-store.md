@@ -4,7 +4,7 @@ Business ID: `BUS-074`.
 
 ## 22 September 1921 — exact 507 Main address
 
-The project steward located an advertisement in the **Aurora Observer, 22 September 1921, p.3** that prints the **Red Front Clothing Store at 507 Main Street, Oregon City**. The steward visually read the original newspaper advertisement. Evidence state for the printed 1921 address: **DOCUMENTED / DIRECT — STEWARD VISUALLY VERIFIED**. The archive still needs its own preserved page/crop or independent scan review before assigning ordinary archive visual-verification credit to the source file itself.
+The September 22, 1921 *Aurora Observer* image 3 originally found by the steward is independently **VISUALLY VERIFIED** and preserved. The ad prints **Red Front Clothing Store, 507 Main St., Opp. Post Office, Oregon City** (`E-382` / `S-414`). [Original page](../newspapers/aurora-observer/1921-09-22-image-3-red-front-507-main.pdf).
 
 This exact-address record materially changes the earlier location problem. Red Front is no longer an unnumbered business in 1921: it is directly anchored at **507 Main**.
 
