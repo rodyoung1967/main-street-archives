@@ -29,3 +29,7 @@ This is a **bounded no-hit result only**. It is evidence of review coverage, not
 ## Propagation decision
 
 Because this reconciliation adds no new historical entity fact, no building/business/person/timeline event is manufactured. Its purpose is to make the already completed page-level visual coverage auditable under `RESEARCH-STANDARD.md`.
+
+## Targeted reread checkpoint
+
+The [November 28, 2026 partial review](2026-11-28-1921-enterprise-august-second-pass-checkpoint.md) documents one original-page reread and two optical-ad leads for visual follow-up.
