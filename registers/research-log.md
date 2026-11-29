@@ -1522,3 +1522,7 @@ Completed the targeted second pass on **32/32** August scans, including the 31 p
 ## November 28, 2026 — 1921 weekly Enterprise targeted review through September
 
 Visually reread **40/40** September pages, reaching **312/416**. Freeze advertisements on September 2, 16 and 30 repeat **505½ Main**. September 23 places the Odd Fellows' quarters between Fifth and Sixth on Main (E-383). The September 22 *Aurora Observer* original independently confirms **Red Front Clothing Store at 507 Main**, opposite the post office (E-382). Resume October 7 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md).
+
+## November 28, 2026 — 1921 weekly Enterprise targeted review through October 14
+
+Visually reviewed **16/16** original scans across October 7 and 14, reaching **328/416** on the targeted second pass. October 7 p3 independently verifies Dr. Freeze at **505½ Main St., Opposite Postoffice** (E-028 / S-035). October 14 p3 places the reported “red front confectionery and pool hall” in **Estacada** (E-384 / S-416). Both p3 originals are preserved. Resume October 21 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-october-14.md).

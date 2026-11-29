@@ -29,3 +29,7 @@ This is a **bounded no-hit result only**. It is evidence of review coverage, not
 ## Propagation decision
 
 Because this reconciliation adds no new historical entity fact, no building/business/person/timeline event is manufactured. Its purpose is to make the already completed page-level visual coverage auditable under `RESEARCH-STANDARD.md`.
+
+## November 28, 2026 targeted reread through October 14
+
+The [first two October issues](2026-11-28-1921-enterprise-second-pass-through-october-14.md) were reviewed again, **16/16 pages**. October 7 p3 independently verifies the steward's **505½ Main** reading for Dr. Freeze. October 14 p3 places the “red front confectionery and pool hall” reference in Estacada. Resume the targeted second pass at October 21 sequence 1.

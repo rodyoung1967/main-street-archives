@@ -216,6 +216,9 @@ Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1
 - [September 16 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-16/ed-1/seq-3.pdf) — **505½ Main St., Opposite Post Office**.
 - [September 30 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-30/ed-1/seq-3.pdf) — **505½ Main St., Opposite Postoffice** — `newspapers/oregon-city-enterprise/1921-09-30-page-3-dr-freeze-505-half-main.pdf` — SHA-256 `0cdba66736206475e1c9b2461b74a7ca027e0676112a18bff1c6e1299f7df19a`.
 
+### October 7, 1921 visual anchor
+- [October 7 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-07/ed-1/seq-3.pdf) — **505½ Main St., Opposite Postoffice** — `newspapers/oregon-city-enterprise/1921-10-07-page-3-dr-freeze-505-half-main.pdf` — SHA-256 `18960e005d64b9e83763dfac4852676425a965a61d62816bdcd28e631472bcf6`.
+
 ## S-036 — City of Oregon City, 401 3rd Street inventory
 Source/location: https://www.orcity.org/2014/401-3rd-Street
 Related evidence: `E-033`
@@ -3706,3 +3709,11 @@ URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-09-23/ed-1/seq-5.pdf
 Repository file: `newspapers/oregon-city-enterprise/1921-09-23-page-5-odd-fellows-and-van-dyke.pdf`.
 SHA-256: `57f911091b7b24affddff4890f0f378c982da00dfecebc0c552ebd8f3982a69f`.
 Evidence: `E-383`. Capture: `evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-september.md`. The page also carries a Van Dyke Piano Co. advertisement at 612 Main.
+
+## S-416 — October 14, 1921 Oregon City Enterprise p3, Estacada confectionery and pool hall
+
+Type: Contemporary newspaper report. **VISUALLY VERIFIED**.
+URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-14/ed-1/seq-3.pdf
+Repository file: `newspapers/oregon-city-enterprise/1921-10-14-page-3-estacada-red-front-pool-hall.pdf`.
+SHA-256: `e9c86ce845d73d4fc8c3e23f314a3f5fbcf7240e1c62260f3a3bf35e7c56b781`.
+Evidence: `E-384`. Capture: `evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-october-14.md`.

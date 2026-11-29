@@ -66,6 +66,8 @@ Broad groups: freeze, leland, timms
 - OCR context (Dr. Freeze + target address/transition in same snippet): nesday. Little Eye Troubles often grow into big ones rapidly when neglected. Because I spec ialize on CROSSEYES and other difficult cases of EYESTRAIN is a good reason why you should bring your eye troubles to me at the first sign of weakness. In knowledge there is safety and you are assured of conscientious Bervice no matter how little or bow big your case may be. 18 years practical experience.' Reasonable Charges. Dr. Freeze, Eye Specialist 605, Main St. Oregon City Opposite Post Office Lenses ground while you wait. THIRTY YEARS AGO TODAY Taken from the Oregon City Ente' prise Sept. 4, 1891. T. F. Clark is having his residence completly renovated and chsnged. A new basement has been placed under the building, and the house to be re modeled to conform with a modern style of architecture. C. O T. Williams has removed his real estate and i
 
 ### 8. 1921-10-07 — page 3
+
+The [visual reread](2026-11-28-1921-enterprise-second-pass-through-october-14.md) resolves the OCR 505 as **505½ Main**.
 OCR URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-07/ed-1/seq-3/ocr/
 Reasons: Dr. Freeze + target address/transition in same snippet; exact 505/Main proximity
 Broad groups: 505, freeze
@@ -195,7 +197,7 @@ Broad groups: freeze
 | 1921-09-16 | 6 | cigar_tobacco, freeze | page-wide target-name + target-use collision; no same-snippet proximity |
 | 1921-09-23 | 8 | cigar_tobacco, timms | page-wide target-name + target-use collision; no same-snippet proximity |
 | 1921-10-14 | 2 | cigar_tobacco, clem_dollar | page-wide target-name + target-use collision; no same-snippet proximity |
-| 1921-10-14 | 3 | freeze, pool_hall | page-wide target-name + target-use collision; no same-snippet proximity |
+| 1921-10-14 | 3 | freeze, pool_hall | Visually resolved. The pool hall is in Estacada and Edith Freeze appears in a separate local notice. `E-384` / `S-416`. |
 | 1921-11-18 | 3 | cigar_tobacco, freeze, timms | page-wide target-name + target-use collision; no same-snippet proximity |
 | 1921-12-30 | 3 | cigar_tobacco, freeze | page-wide target-name + target-use collision; no same-snippet proximity |
 | 1922-01-13 | 2 | clem_dollar, pool_hall | page-wide target-name + target-use collision; no same-snippet proximity |

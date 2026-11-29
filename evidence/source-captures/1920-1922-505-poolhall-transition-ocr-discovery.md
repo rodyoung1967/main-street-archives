@@ -868,6 +868,8 @@ Groups: freeze
 - OCR snippet: ved by several children. uiiiiiiniiiiimiiiiiiiiiiimimmiiiiiiiimu GOOD RESULTS Do you suffer from head- EE aches, eyeaches or other eye S troubles? . E Are your glasses giving comfort and satisfaction? s Are your children's eyes EE normal so that they will ac- EE complish their work at school E easily? EE 18 Years Practical Experi- EE ence are here at your service E and good results assured. E Reasonable changes. E 1 Dr. Freeze, Eye Specialist E 805 Main St., Oregon City. E E Opposite Postof fice E Lenses ground while you wait. EE HlllllllIIIIIIIIlIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIR University of Oregon Libraries 1501 Kincaid Street Eugene , OR 97403-1299 © University of Oregon . All Rights Reserved.
 
 ### 1921-10-07 — page sequence 3
+
+The [visual reread](2026-11-28-1921-enterprise-second-pass-through-october-14.md) resolves the OCR 505 as **505½ Main**.
 URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-07/ed-1/seq-3/ocr/
 Groups: 505, freeze
 
@@ -883,6 +885,8 @@ Groups: cigar_tobacco, clem_dollar
 - OCR snippet: satisfied! And, you can prove it! Why P. A.'s flavor and fragrance and coolness and its freedom from bite and parch (cut out by our exclusive pat ented process) are a reve lation to the man who never could get acquainted with a pipe! P. A. has made a pipe a thing of joy to four men where one was smoked before! Ever roll up a cigarette with Prince Albert? Man, man but you've got a party coming your way! Talk about a cigarette smoke; we tell you it's a peach! ' Prince Albert im sold in toppy reef bag, tidy red tinxm handsome pound and half pound tin humidors and in thm pound crystal glass humid or uri t h sponge wnoistener top. Copyright 1921 by R. J. Reynolds. Tobacco Co. Winston-Salem. N.C. the national Joy smoke University of Oregon Libraries 1501 Kincaid Street Eugene , OR 97403-1299 © University of Oregon . All Rights Reserved.
 
 ### 1921-10-14 — page sequence 3
+
+The [visual reread](2026-11-28-1921-enterprise-second-pass-through-october-14.md) locates the confectionery and pool-hall report in **Estacada**. Edith Freeze appears in a separate visit notice (`E-384` / `S-416`).
 URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-14/ed-1/seq-3/ocr/
 Groups: freeze, pool_hall
 

@@ -26,7 +26,7 @@ Current repo-confirmed address anchors include:
 - **20 May 1921 — 505½ Main St.** — visually verified preserved page.
 - **27 May 1921 — 505½ Main St., Opposite Postoffice** — visually verified preserved page 3 with lens illustration.
 - **19 Aug 1921 p6 and 26 Aug 1921 p3 — 505½ Main St., Opposite Post Office** — visually verified original scans under E-028 / S-035. [August review](2026-11-28-1921-enterprise-second-pass-through-august.md).
-- **7 Oct 1921, p.3 — 505½ Main Street** — project-steward visually verified.
+- **7 Oct 1921, p.3 — 505½ Main St., Opposite Postoffice** — the preserved [original scan](../../newspapers/oregon-city-enterprise/1921-10-07-page-3-dr-freeze-505-half-main.pdf) independently verifies the steward’s reading (`E-028` / `S-035`).
 - **28 Oct 1921, p.5 — 505½ Main St., Opposite Postoffice** — visually verified preserved page, reread at higher magnification.
 - **9 Dec 1921 — 505½ Main St.**
 - **30 Dec 1921 — 505½ Main St.**

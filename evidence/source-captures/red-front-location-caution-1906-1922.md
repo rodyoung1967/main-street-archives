@@ -85,3 +85,7 @@ The 1906 Main & Fifth Red Front address is historically important for the target
 2. Determine whether the Eugene wire account misnamed another clothing business damaged in the July fire.
 3. Trace occupancy of the former 1906 Fifth/Main Red Front premises after the Red Front moved/changed locations.
 4. Keep the Red Front evidence separate from the Red Front Livery/Barn at Sixth & Water.
+
+## October 14, 1921 — Estacada confectionery and pool hall
+
+The [Enterprise page 3](../../newspapers/oregon-city-enterprise/1921-10-14-page-3-estacada-red-front-pool-hall.pdf) places the “red front confectionery and pool hall” item in **Estacada** (`E-384` / `S-416`). The dated Oregon City clothing-store address remains **507 Main** from the September 22 *Aurora Observer* (`E-382` / `S-414`). The Estacada report supplies no proprietor or numbered address.

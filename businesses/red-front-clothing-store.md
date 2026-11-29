@@ -34,3 +34,7 @@ Evidence state: **PROBABLE / WORKING IDENTITY HYPOTHESIS** only. The Wolf & Mill
 ### December 1922 Red Front control
 
 Red Front Clothing Store advertises a two-week sacrifice sale to raise $10,000 for overdue bills, Main Street opposite the post office. No numbered address, actual closure, completed property sale or proprietor name is printed. This directly documents the advertised business in December; 507 remains the earlier exact address and July inference, not a new December numbered claim. E-363/S-399/T-113; BUS-074.
+
+### Estacada name reference
+
+The October 14, 1921 *Enterprise* “red front confectionery and pool hall” notice concerns Estacada (`E-384` / `S-416`). [Original page](../newspapers/oregon-city-enterprise/1921-10-14-page-3-estacada-red-front-pool-hall.pdf).
