@@ -168,6 +168,8 @@ Sources: `S-035`
 Claims: The 8 and 29 April and 6, 13, 20 and 27 May 1921 Enterprise advertisements print **Dr. Freeze, Eye Specialist, 505½ Main**. The May 27 and October 28, 1921 advertisements add **Opposite Postoffice**. The June 30, 1922 advertisement prints **505½ Main St.** and announces a move after July 1 to **207 Masonic Bldg.**
 Confidence: Very High for the dates, address, professional title, and move notice. Exact physical move date and office configuration remain unresolved.
 
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. Seven of the eight named ads include the post-office locator.
+
 Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. [May checkpoint](source-captures/2026-11-28-1921-enterprise-second-pass-through-may.md).
 
 
@@ -3895,3 +3897,23 @@ Type: Primary newspaper report, **VISUALLY VERIFIED**.
 Source: `S-411`. Person: `P-413`. Lead: `RL-054`.
 Claims: The March 11 p8 story gives a reported Main Street pool-hall interest in Oregon City. The summarized civil complaint separately refers to a hall Olson allegedly owned and a possible sale.
 Confidence: Direct for the printed report. Both reports lack a premises number and trade name. The identity of the hall, Olson's exact role, whether both passages refer to the same hall and any sale disposition remain unresolved.
+
+## E-380 — Anderson barn fire on Main between Fourth and Fifth, July 1921
+Type: Primary newspaper article, visually verified.
+Source: S-412.
+Claims:
+- The July 15 Enterprise p3 reports that a Wednesday evening fire practically destroyed a barn behind the Anderson rooming house on Main between Fourth and Fifth. July 13 is calendar-derived.
+- The report calls G. F. Anderson the owner in the barn story and names Mrs. S. R. Smith as the person in charge of the rooming house. The rooming-house number is unprinted.
+- The February 1, 1917 Courier p5 gives a probable same-property lead for Dr. G. F. Anderson and a lower Main rooming house. The 1916 G. F. and 1918 C. F. advertisements at 414 Main refer to a chiropractic practice. The premises relationship and initials discrepancy remain unresolved.
+Confidence: Direct for the printed geographic bounds, fire and named roles. Exact address, legal title and structure continuity are unresolved.
+[Checkpoint](source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).
+
+## E-381 — Henry Strebig market improvements at Sixth and Main, June 1921
+Type: Primary newspaper article, visually verified.
+Source: S-413.
+Claims:
+- The June 3 Enterprise p5 reports work begun on Henry Strebig’s market at Sixth and Main and plans for a new front, double window and fixtures.
+- The report also places his first Oregon City business building at Sixth and Main and says he moved to the current building several years earlier.
+- The 1918 Courier p4 prints H. W. Strebig at Sixth and Main, while the 1916 ads print 528 Main for H. W. Streibig. The 1921 report supplies neither a number nor corner quadrant. The Fifth and Main and 427 Main evidence is kept as a separate comparison.
+Confidence: Direct for the contemporary report of work and the two relative locations. Exact buildings, completion date, identity and title remain unresolved.
+[Checkpoint](source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).

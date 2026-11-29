@@ -417,3 +417,7 @@ Banner-Courier December 28 p7 directly advertises D. M. Klemsen & Son, staple an
 | December 17 | Price Bros., Sixth and Main | Direct relative Enterprise location. Courier gives 527 Main (`E-377`, `E-110`). |
 | Through December 31 | W. S. Eddy / Fashion Stable, Main between Fourth and Fifth | Nine year-end ads. Earlier January 8 W. S. Eddy ad locates him on Fifth between Main and Water (`E-377`). |
 | December 31 | E. T. Mass / Mass' Hotel | Name corroboration. Exact number remains open (`E-377`). |
+
+## June–July 1921 at 505½ Main
+
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [Dated review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).

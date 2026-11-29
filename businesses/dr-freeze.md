@@ -10,3 +10,7 @@ See the [505 Main unified timeline](../timelines/505-main.md).
 
 ## Visually verified 505½ Main advertisements
 The weekly Enterprise prints **505½ Main** on April 8 and 29 and May 6, 13, 20 and 27, 1921. The May 27 and October 28 ads at **505½ Main** both include **Opposite Postoffice**. The June 30, 1922 advertisement at **505½ Main** announces a move after July 1 to **207 Masonic Bldg.** (S-035 / E-028). The May 13 and October 28 transcriptions were corrected after magnifying the original scans.
+
+## June–July 1921 at 505½ Main
+
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [Dated review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).

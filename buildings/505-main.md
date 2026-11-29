@@ -110,3 +110,7 @@ The project steward explicitly identifies `IMG-0769` (CCHS 2008.008.009.016, cat
 ### 20 October 2026 — November 1922 new 501 and 505; apparent 503 gap
 
 The project steward now identifies **`IMG-0760` (CCHS P-9594, November 1922)** as showing the **new 501 building and new 505 building configuration**, with **503 apparently missing**. This supersedes the prior uncertainty/rejection of IMG-0760 as a 505-identification source. Treat the 503 gap as an **image-based interpretation**, not proven full demolition. The photo-based 505 configuration transition is now **after 1918 (`IMG-0769`, old) and by November 1922 (`IMG-0760`, new)**, subject to institutional photo dates and steward visual identification. The July 1922 fire reports documenting survival of the adjacent pool hall could provide an earlier endpoint only if its physical identity with the photographed new 505 is established. The August 1922 Gates/Junken 501 replacement is a distinct building project, not proof that 505 was constructed at the same time.
+
+## June–July 1921 at 505½ Main
+
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [Dated review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).

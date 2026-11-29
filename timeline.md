@@ -271,6 +271,12 @@ Original newspaper pages place Dr. Freeze at **505½ Main** on April 8 and 29 an
 ## 20 May 1921 — 514 Main furniture-store succession evidence
 The *Oregon City Enterprise* states that W. O. Witham had come from Salem about two and one-half years earlier and purchased **A. A. Munden's furniture store at 514 Main street**, later adding stock and purchasing Terk Brothers' stock (`E-170`, `S-191`). The visually verified 10 October 1918 *Courier* independently prints **A. A. Mundin, 514 Main** (`S-034`). This strengthens 514 as the intended address and preserves the Mundin/Munden spelling variation, but it does not erase the separate unresolved 24 October 1918 `614 Main` directory reading or supply an exact transfer date.
 
+## June–July 1921 — 505½ Main and nearby business premises
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator.
+
+On June 3 the Enterprise reported work on Henry Strebig’s market at Sixth and Main (E-381 / S-413). The July 15 issue reported fire damage to a barn behind the Anderson rooming house on Main between Fourth and Fifth (E-380 / S-412). The articles leave numbered premises and property title unresolved.
+
+
 ## February–September 1922 — Timms and Leland & Little remain distinct
 
 Leland & Little appears in an Oregon City cigar-dealer list on **25 February**. On **8 June**, Timms Pool Hall, Walter Little, and O. H. Leland appear as separate merchant-roster entries. On **17 August**, and again in visually verified **14 and 28 September** merchant lists, Leland and Little is directly described as **Billiards**, without an address (`E-126` / `S-141`).

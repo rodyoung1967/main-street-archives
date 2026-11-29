@@ -1326,3 +1326,19 @@ timeline:
     related_people: [P-410, P-412]
     related_evidence: [E-378, E-318, E-371]
     related_sources: [S-247]
+
+  - id: T-122
+    date: "1921-06-03"
+    title: Henry Strebig market improvements at Sixth and Main
+    summary: The Enterprise reports Henry Strebig's market improvements at Sixth and Main and describes an earlier market building at that intersection.
+    confidence: Direct contemporary account. Number, corner quadrant and completion remain unresolved.
+    related_evidence: [E-381]
+    related_sources: [S-413]
+
+  - id: T-123
+    date: "1921-07-13"
+    title: Anderson rooming-house barn fire
+    summary: A barn behind the Anderson rooming house on Main between Fourth and Fifth was practically destroyed by fire.
+    confidence: Direct contemporary account published July 15. The date is calendar-derived from Wednesday and the number is unprinted.
+    related_evidence: [E-380]
+    related_sources: [S-412]

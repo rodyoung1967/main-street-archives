@@ -1,0 +1,701 @@
+{
+  "publication": "Oregon City Enterprise",
+  "lccn": "sn00063700",
+  "edition": 1,
+  "review": "Targeted second visual pass",
+  "review_dates": [
+    "2026-11-28"
+  ],
+  "verified_page_images": 72,
+  "issues": [
+    {
+      "date": "1921-06-03",
+      "issue_number": 22,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-1.pdf",
+          "sha256": "a7eaeaad5cfc9fa05a89452320c61b8696eada2d96ea75c4d4d15498ada4700e",
+          "bytes": 858403,
+          "scan_note": "Library ownership slip partially overlays the highway headline."
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-2.pdf",
+          "sha256": "09b3720558449bdab38c66bf86b787beeafa096e158596ca45b5fd3d13efed63",
+          "bytes": 848381,
+          "scan_note": "Masthead date outside the upper edge. Printed folio two and archive sequence retained."
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-3.pdf",
+          "sha256": "f0e87ed820e18370a952f6f058cb574b3e5a00c43873ccfcb9fa7cd36912ebcd",
+          "bytes": 893252,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Dr. Freeze, Eye Specialist",
+          "printed_locator": "Opposite Postoffice",
+          "repository_file": "newspapers/oregon-city-enterprise/1921-06-03-page-3-dr-freeze-505-half-main.pdf"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-4.pdf",
+          "sha256": "d7ce3c1c30525f1254c347d08cc0cf893c60e094cb8568db77ed1159172e3b91",
+          "bytes": 872479
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-5.pdf",
+          "sha256": "e71882b93e047d8f644a09ed811479540cf1e3267a22b4347745ecdeffe93fc2",
+          "bytes": 925539,
+          "repository_file": "newspapers/oregon-city-enterprise/1921-06-03-page-5-henry-strebig-sixth-main.pdf"
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-6.pdf",
+          "sha256": "77f0b7121bde7f0abfeb81e192f80762c809215339e49bf8713a4f59020fd7f5",
+          "bytes": 786444
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-7.pdf",
+          "sha256": "3117f81749f8ad19a310aa4473c0e1e1ae0ce11468d058c46ef7a636b02feb63",
+          "bytes": 970869,
+          "scan_note": "Upper date line partially cut by the microfilm edge."
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-8.pdf",
+          "sha256": "bc19fb87ca42b92108743f9b5398351442ab5e88891877e866f6b5cb9e5b896b",
+          "bytes": 768941,
+          "scan_note": "Masthead line darkened and partially obscured."
+        }
+      ]
+    },
+    {
+      "date": "1921-06-10",
+      "issue_number": 23,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1/seq-1.pdf",
+          "sha256": "5a82b343dbc443475c3390c63ef5c0211b828940eafc5c0bb7a293d5ee51f95e",
+          "bytes": 860778
+        },
+        {
+          "sequence": 2,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1/seq-2.pdf",
+          "sha256": "d048e832ea7948a141727a9ba991de2f736fd35635ff537616c6637f083c520c",
+          "bytes": 829166,
+          "scan_note": "Upper date and folio outside the scanned margin."
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1/seq-3.pdf",
+          "sha256": "9e177b62bc7ffa4163ba11e9acf1a4c77588ecf66bf0be8b1798d2233fde8027",
+          "bytes": 832496,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Dr. Freeze, Eye Specialist",
+          "printed_locator": "Opposite Postoffice"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1/seq-4.pdf",
+          "sha256": "12b048c25de13424b7dcab0e5db8d93d0219b7e31384d100c56ab1b84573992e",
+          "bytes": 913654
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1/seq-5.pdf",
+          "sha256": "ca6561d84a3596b7dbf8835573a606aff7def0d6cdb1e47a1af56fc6748499ce",
+          "bytes": 825979
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1/seq-6.pdf",
+          "sha256": "11211fe3217177c136d7bc1964f4f9982693fd52592302d81b5203e0a4fdf8b2",
+          "bytes": 811945
+        },
+        {
+          "sequence": 7,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1/seq-7.pdf",
+          "sha256": "069d06d77d092cf591db6ec970074887242b9359b22fd745b7f258ff8a697034",
+          "bytes": 875683,
+          "scan_note": "Upper date and folio outside the scanned margin. Edge tear clips the right-hand legal column."
+        },
+        {
+          "sequence": 8,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-10/ed-1/seq-8.pdf",
+          "sha256": "58cec7cdfb6b55f63548bde76a984e1d49810671033dcbba8530dc384747d8a3",
+          "bytes": 763630,
+          "scan_note": "Upper date and folio outside the scanned margin."
+        }
+      ]
+    },
+    {
+      "date": "1921-06-17",
+      "issue_number": 24,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1/seq-1.pdf",
+          "sha256": "50aadb77a277b0fadcfd9b6d5f11e2c91e54220d72db69a1632a0fae6de2eebd",
+          "bytes": 861007,
+          "scan_note": "Library ownership slip overlaps the top of the highway column."
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1/seq-2.pdf",
+          "sha256": "f927706698e6dbb972f31a3f3502bad4f31e5210a2e5ecae386fcf24a55c675e",
+          "bytes": 832588,
+          "scan_note": "Upper date line partly obscured."
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1/seq-3.pdf",
+          "sha256": "af386e96a73afa3244b574397eb11f64e09645ffce9e36df46b1e215a1d68a9a",
+          "bytes": 889636,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Dr. Freeze, Eye Specialist",
+          "printed_locator": "Opposite Postoffice"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1/seq-4.pdf",
+          "sha256": "daf41db3497828557be84b741a5f6d7fd1113d342eea954791cd72206931f828",
+          "bytes": 853309
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1/seq-5.pdf",
+          "sha256": "b1fa366ffb58c60e6529360003b119c0981f114507be07653cf213f61fff5406",
+          "bytes": 934698
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1/seq-6.pdf",
+          "sha256": "bc42818dc4bbb0df9587b87b0116a89878b6a5a5c5661beeebd6851cdf5ca902",
+          "bytes": 886312
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1/seq-7.pdf",
+          "sha256": "5fb22602ef320796316c0a42abb5431bed1dc7a2f3e2410d665c60b137b82b4b",
+          "bytes": 899532
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-17/ed-1/seq-8.pdf",
+          "sha256": "3ffe2e4b8f9ce1c74e48c7f718ca9fb6c8537e2c3505c5c2a6ff7ff4bea84a56",
+          "bytes": 859046
+        }
+      ]
+    },
+    {
+      "date": "1921-06-24",
+      "issue_number": 25,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-1.pdf",
+          "sha256": "b1cdc31e2b25f2e5405f9df69889fc612cfc79dcf5a345f02ae9e51ab3540d28",
+          "bytes": 866011
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-2.pdf",
+          "sha256": "58f0ac2c4299bdbe1baa39af5e96d3eb3af8b0751c1edc06245b5a47ed83c0df",
+          "bytes": 860691
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-3.pdf",
+          "sha256": "fccd2dca79388eeae189ad2a190b1bb26e1dde5f5279a76eabbee34cb4153d5f",
+          "bytes": 899223,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Unsigned optical advertisement",
+          "printed_locator": "Opposite Postoffice",
+          "scan_note": "The optical advertisement prints the half-number and post-office locator. No proprietor name is visible in the framed advertisement.",
+          "repository_file": "newspapers/oregon-city-enterprise/1921-06-24-page-3-unsigned-optical-ad-505-half-main.pdf"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-4.pdf",
+          "sha256": "a9a72108c0a3b8cc1a6b0878992fc97b9d78040d6eb6b9e91268d2fa888ac45d",
+          "bytes": 992156
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-5.pdf",
+          "sha256": "0b73b4bb446d59649503663cbdf45c1ece7818b69bc9d3fd582aa780667262bf",
+          "bytes": 964855
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-6.pdf",
+          "sha256": "b8257ec1b24e5facedc0b5f1592d1a4e1190e3e69aa17f043a42894656b6608d",
+          "bytes": 897537
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-7.pdf",
+          "sha256": "4077f51a94582bfb11eb66474c392f7772c048c8a37e164905eb8f44bdf3ef01",
+          "bytes": 944198
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-8.pdf",
+          "sha256": "73defe556393d71788c02af41e4a8cdac62ecf1375f356a6ca2f4da87feff7fa",
+          "bytes": 958473
+        }
+      ]
+    },
+    {
+      "date": "1921-07-01",
+      "issue_number": 26,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1/seq-1.pdf",
+          "sha256": "1b19e2f330d0fb31f769cb14e300821109e4627afed50b30c496164182c75913",
+          "bytes": 824818,
+          "scan_note": "The masthead prints issue 26, also printed on July 8."
+        },
+        {
+          "sequence": 2,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1/seq-2.pdf",
+          "sha256": "610ff9ce8f68bb35d48b2ce2ba765616f58dc91763149e9ff082dca6e3c7e5c7",
+          "bytes": 837520,
+          "scan_note": "Printed date visible. Folio outside or unreadable at the upper edge."
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1/seq-3.pdf",
+          "sha256": "00a92fa108c2d1b5d50ee8545157f543e98adf1676b069f82f2414ac5fffd8de",
+          "bytes": 814047
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1/seq-4.pdf",
+          "sha256": "fc8022acfc92e5e02bb92db4bec71210f9b415b9604eccd6064ccbde68824e76",
+          "bytes": 919188
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1/seq-5.pdf",
+          "sha256": "6f9eb00cd6ffacd39b5108cec1e755c3cd89faa3a0285d9d739b17d23e904fb7",
+          "bytes": 879891,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Dr. Freeze, Eye Specialist",
+          "printed_locator": "Opposite Postoffice"
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1/seq-6.pdf",
+          "sha256": "73936431b4ccd6796bf0b78186b05de7af1628cdf98ddf421bf272dd089f8051",
+          "bytes": 831489
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1/seq-7.pdf",
+          "sha256": "91f2268a00e85a063af17c03b2a086aec9e4cb0003f2dccbf456382ee3c6770e",
+          "bytes": 918410,
+          "scan_note": "Edge tear clips parts of the rightmost legal column."
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-01/ed-1/seq-8.pdf",
+          "sha256": "959d99e0f9e24072bd4444cd51285f2fc8181f040dba8dc89cc0b19a9adc5f27",
+          "bytes": 857316
+        }
+      ]
+    },
+    {
+      "date": "1921-07-08",
+      "issue_number": 26,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1/seq-1.pdf",
+          "sha256": "c6b128629928137555c8f5e6d9601fddbd3ae19dca0801c849e4da0d7b8368c7",
+          "bytes": 787361,
+          "scan_note": "The masthead repeats issue 26. The calendar date and all pages in the issue inventory distinguish the issue."
+        },
+        {
+          "sequence": 2,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1/seq-2.pdf",
+          "sha256": "2433243f936030af504b1fce8a35f167264130a39b0167560459f137e296b1e6",
+          "bytes": 797708,
+          "scan_note": "Printed date visible. Folio outside or unreadable at the upper edge."
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1/seq-3.pdf",
+          "sha256": "d858543b5d68619d28da8d8cb0fff58a497880af6d6bf2bd9e9fde1175c4944a",
+          "bytes": 850786
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1/seq-4.pdf",
+          "sha256": "57540268c3a09bdac7ddfcd25cf02f70c3f031d6ffdc26713a9927106302f491",
+          "bytes": 770400
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1/seq-5.pdf",
+          "sha256": "582b954cda54bd8434cb06a84ccfbf228a87d7894f21ca515e0e51e181466497",
+          "bytes": 825609
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1/seq-6.pdf",
+          "sha256": "49fde9d0006864b875de120ec933d55cd6d6d0462245126e28f0f287e73d4e6d",
+          "bytes": 876047
+        },
+        {
+          "sequence": 7,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1/seq-7.pdf",
+          "sha256": "d6df676d2379980e466e4f524e13bda26039284edf69ea3730ff759b5f567155",
+          "bytes": 826529,
+          "scan_note": "Upper date and folio outside the scan. Sandy continuation matches sequence 6."
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-08/ed-1/seq-8.pdf",
+          "sha256": "49eb1a84994177f6ff108ae27efc5ff9014c1cf944886d05f17471a16b53f563",
+          "bytes": 793369,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Dr. Freeze, Eye Specialist",
+          "printed_locator": "Opposite Post Office"
+        }
+      ]
+    },
+    {
+      "date": "1921-07-15",
+      "issue_number": 27,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-1.pdf",
+          "sha256": "ec64bd2c537d6b490bac48c0e556fd5e6a543a32e2375e205dc58d77c4b062f4",
+          "bytes": 827157
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-2.pdf",
+          "sha256": "152d4840e53a750c22e1d6e69951fc3735c11b416e5473361716b8ee0e095514",
+          "bytes": 809444
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-3.pdf",
+          "sha256": "de60f036d188d5ec4af55048e88177287dfaea2bf47269f863d00bb10443b771",
+          "bytes": 856176,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Dr. Freeze, Eye Specialist",
+          "scan_note": "Named Freeze advertisement and geographically specific Anderson barn-fire story are legible.",
+          "repository_file": "newspapers/oregon-city-enterprise/1921-07-15-page-3-anderson-rooming-house-barn-fire-freeze-505-half.pdf"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-4.pdf",
+          "sha256": "17192d8a6b7286ce53949059d714720c2f782b759daf39c052899f5425adb14b",
+          "bytes": 871231
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-5.pdf",
+          "sha256": "0f022eda299efdd7e0b764bed5394340084fe151b856374d8ad57136263bbe8e",
+          "bytes": 895373
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-6.pdf",
+          "sha256": "a0d3f2767d1431913bdc13b222c5502a8507622c7fd405dfdfecee343f5493f6",
+          "bytes": 864662
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-7.pdf",
+          "sha256": "edef4ee39c93cd21af6247151d1091d61b7cf037e79dfd3af03a16176ed1a45f",
+          "bytes": 883682
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-8.pdf",
+          "sha256": "57f20cd0597b8f7c4899aeeb48192ff086a5c55306ba97f190c554d442cc3982",
+          "bytes": 865315
+        }
+      ]
+    },
+    {
+      "date": "1921-07-22",
+      "issue_number": 28,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1/seq-1.pdf",
+          "sha256": "cd09122a4bef658e4473af0560e293c061a05ad4cb7302362f14f4710a877b94",
+          "bytes": 819611,
+          "scan_note": "Light patch affects lower left columns. The visible heading and surrounding text identify the article context."
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1/seq-2.pdf",
+          "sha256": "f5c23af8239e8e86accd11ce1f8e6be27acd8428deeea08080732aa3c978363c",
+          "bytes": 785689,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Dr. Freeze, Eye Specialist",
+          "printed_locator": "Opposite Post Office"
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1/seq-3.pdf",
+          "sha256": "0c46da0d21fb51f45715df9a5b9edaf5b714c89e8ede3e2f1cd77c87bcb9f13e",
+          "bytes": 844940
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1/seq-4.pdf",
+          "sha256": "265a73ec44767a7820001a59d26dda5cdf9d7ad724925670962c452025fc9f92",
+          "bytes": 908020
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1/seq-5.pdf",
+          "sha256": "e8225db20c4f6705a0f6c5505a864a7687a29e6b05fbced3acdd4a4adfa8f03d",
+          "bytes": 929616
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1/seq-6.pdf",
+          "sha256": "40cab31251dccda5788e4299d3038bbf83e593e0c8e30ed1ceb42a3ddc6fab16",
+          "bytes": 861090
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1/seq-7.pdf",
+          "sha256": "96fdf78f8cfcbc6f6e6354e18b22153168fcbb032afc9d830a35e7af605f4f7a",
+          "bytes": 824945
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-22/ed-1/seq-8.pdf",
+          "sha256": "f142c20287a606dd41bc71377f43c49c5920c8186ea580c3fae79d9880d692bf",
+          "bytes": 881428
+        }
+      ]
+    },
+    {
+      "date": "1921-07-29",
+      "issue_number": 29,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-1.pdf",
+          "sha256": "7955152caec910893f77ec5e045531a8e47fb9e87303cc76ae86f0c61047abdf",
+          "bytes": 792448,
+          "scan_note": "Library ownership slip overlaps the traffic-officer headline."
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-2.pdf",
+          "sha256": "3dd925c7e6a8f638d4978f66845d02a252e09e55cc8f7fcb91b129902184e787",
+          "bytes": 841747
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-3.pdf",
+          "sha256": "fb4382b271c74454beed0a3c0ca65ca30a88dcc961d676a68e521e5f5bb15206",
+          "bytes": 886007
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-4.pdf",
+          "sha256": "dd45085664b6325bfde7076205563b150fd52ad2ca567b758959f36b488d506f",
+          "bytes": 881934
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-5.pdf",
+          "sha256": "fc550b6591347f444b98b80da9e66760f19562c24fd55d56560dfaa1fb63c202",
+          "bytes": 758450,
+          "address_reading": "505½ Main St.",
+          "advertiser": "Dr. Freeze, Eye Specialist",
+          "printed_locator": "Opposite Post Office",
+          "repository_file": "newspapers/oregon-city-enterprise/1921-07-29-page-5-dr-freeze-505-half-main.pdf"
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-6.pdf",
+          "sha256": "fe31dfcb60c7095e5865373887415bab53419bba79e9eeef5ea8b911ce1ba60c",
+          "bytes": 750570
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-7.pdf",
+          "sha256": "6c407395c8479b16d8df8a8ff80f1ca3e13985b66a2e3f86ed428bafa5fc0b71",
+          "bytes": 822922
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-8.pdf",
+          "sha256": "d5416bf417ff18e8feeef45dce760a24ec9ba7ba84b5f8960c7ab9a98c059bae",
+          "bytes": 910817
+        }
+      ]
+    }
+  ]
+}

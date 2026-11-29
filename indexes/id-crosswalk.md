@@ -1108,3 +1108,8 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 
 - `S-035` / `E-028` / `P-027` / `BUS-021` / `B-002` — April 29 p5 adds the explicit 505½ Main form.
 - `S-411` / `E-379` / `P-413` / `RL-054` — March 11 p8 reports Sven Olson's interest in an unnumbered Main Street pool hall.
+
+### June and July 1921 Enterprise
+- S-035 / E-028 → P-027, BUS-021, B-002. Eight named 505½ Main ads and one unsigned optical ad.
+- S-412 / E-380 → Anderson rooming-house barn fire, Main between Fourth and Fifth. Compare E-116 and the 1917 lower Main rooming-house report.
+- S-413 / E-381 → Henry Strebig, Sixth and Main market improvements. Compare E-116 and S-034 for neighboring address controls. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).

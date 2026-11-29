@@ -13,3 +13,7 @@ This proves a prior Strebig Meat Market association with the 427 corner building
 ## Separate from the 1907 Strebig record until bridged
 
 `BUS-047` is a separately documented **Strebig fresh-meat market** at **Albright's Old Stand, Fifth/Main** in October 1907. The matching surname/spelling, meat trade and Fifth/Main geography make identity a strong research target, but the archive does not merge `BUS-101` with `BUS-047` across the ten-year gap without an independent continuity/identity source.
+
+## 1921 Sixth and Main comparison
+
+The June 3, 1921 Enterprise names Henry Strebig and reports improvements to his market at Sixth and Main (S-413 / E-381). The article also places his earlier first Oregon City business building at Sixth and Main. The 1918 H. W. Strebig locator confirms the intersection at that date. The 1921 premises number and relationship to the earlier Fifth and Main and 427 Main attestations remain unresolved.

@@ -77,3 +77,7 @@ The 8 Apr 1921 → 30 Jun 1922 run establishes sustained use of the **505/505½ 
 ## November 28, 2026 supplement
 
 April 29, 1921 p5 adds a visually verified **505½ Main Street** anchor between the April 8 and May 6 half-numbered advertisements. See the [through-April checkpoint](2026-11-28-1921-enterprise-second-pass-through-april.md) and `E-028` / `S-035`.
+
+## June–July 1921 additions
+
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [June–July review](2026-11-28-1921-enterprise-second-pass-through-july.md).

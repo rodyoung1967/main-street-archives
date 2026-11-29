@@ -199,6 +199,14 @@ The original [April 29 p5 scan](https://oregonnews.uoregon.edu/lccn/sn00063700/1
 - [05-06 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-06/ed-1/seq-3.pdf) — newspapers/oregon-city-enterprise/1921-05-06-page-3-dr-freeze-505-half-main.pdf — **505½ Main St.** — SHA-256 c58d1ff9569f7cfc89b217c9c5951347643fc5565fc579353ae0e6ee28802377
 - [05-27 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-05-27/ed-1/seq-3.pdf) — newspapers/oregon-city-enterprise/1921-05-27-page-3-dr-freeze-505-half-main.pdf — **505½ Main St., Opposite Postoffice** — SHA-256 415c2cbb353857cd1433522dcf04bcea219e2f4371f7916e703a35d1afc271da
 
+### June and July 1921
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. See the [page inventory](../newspapers/oregon-city-enterprise/1921-june-july-second-pass/manifest.json).
+
+- [06-03 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-3.pdf) — newspapers/oregon-city-enterprise/1921-06-03-page-3-dr-freeze-505-half-main.pdf — SHA-256 f0e87ed820e18370a952f6f058cb574b3e5a00c43873ccfcb9fa7cd36912ebcd
+- [06-24 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-24/ed-1/seq-3.pdf) — newspapers/oregon-city-enterprise/1921-06-24-page-3-unsigned-optical-ad-505-half-main.pdf — SHA-256 fccd2dca79388eeae189ad2a190b1bb26e1dde5f5279a76eabbee34cb4153d5f
+- [07-15 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-3.pdf) — newspapers/oregon-city-enterprise/1921-07-15-page-3-anderson-rooming-house-barn-fire-freeze-505-half.pdf — SHA-256 de60f036d188d5ec4af55048e88177287dfaea2bf47269f863d00bb10443b771
+- [07-29 p5](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-5.pdf) — newspapers/oregon-city-enterprise/1921-07-29-page-5-dr-freeze-505-half-main.pdf — SHA-256 fc550b6591347f444b98b80da9e66760f19562c24fd55d56560dfaa1fb63c202
+
 ## S-036 — City of Oregon City, 401 3rd Street inventory
 Source/location: https://www.orcity.org/2014/401-3rd-Street
 Related evidence: `E-033`
@@ -3659,3 +3667,17 @@ URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-03-11/ed-1/seq-8/
 Repository file: `newspapers/oregon-city-enterprise/1921-03-11-page-8-sven-olson-pool-hall.pdf`.
 SHA-256: `58c84ea5632645405a4729367a3f250466461be63165227c4de5db177d54f640`.
 Evidence: `E-379`. Capture: `evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-april.md`.
+
+## S-412 — July 15, 1921 Enterprise p3, Anderson rooming-house barn fire
+Source/location: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-3.pdf
+Repository PDF: newspapers/oregon-city-enterprise/1921-07-15-page-3-anderson-rooming-house-barn-fire-freeze-505-half.pdf
+SHA-256: de60f036d188d5ec4af55048e88177287dfaea2bf47269f863d00bb10443b771 (856176 bytes).
+Related evidence: E-380.
+Notes: Contemporary report places a barn behind the Anderson rooming house on Main between Fourth and Fifth. G. F. Anderson is named as owner in the story and Mrs. S. R. Smith as the person in charge of the rooming house. The page also carries a signed Freeze advertisement at 505½ Main.
+
+## S-413 — June 3, 1921 Enterprise p5, Henry Strebig market improvements at Sixth and Main
+Source/location: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-5.pdf
+Repository PDF: newspapers/oregon-city-enterprise/1921-06-03-page-5-henry-strebig-sixth-main.pdf
+SHA-256: e71882b93e047d8f644a09ed811479540cf1e3267a22b4347745ecdeffe93fc2 (925539 bytes).
+Related evidence: E-381.
+Notes: Contemporary report names Henry Strebig and locates both his current market improvements and his earlier first business building at Sixth and Main. The current market street number and corner quadrant are unprinted.

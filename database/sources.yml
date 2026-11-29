@@ -164,7 +164,7 @@ sources:
     name: Dr. Freeze Eye Specialist advertisements, 1921-1922
     url: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-11/ed-1/seq-5/
     notes: >-
-      Exact visually verified supplied PDFs preserved for 8 Apr 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-04-08-page-3-dr-freeze-505-half-main.pdf), 13 May 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-05-13-page-8-dr-freeze-505-main.pdf), 20 May 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-05-20-page-3-dr-freeze-505-half-witham-munden-514-main.pdf), 28 Oct 1921 at 505½ Main opposite Postoffice (newspapers/oregon-city-enterprise/1921-10-28-page-5-dr-freeze-505-main.pdf), and 30 Jun 1922 at 505½ Main with after-July-1 move notice to 207 Masonic Bldg (newspapers/oregon-city-enterprise/1922-06-30-page-3-dr-freeze-505-half-masonic-move.pdf). April 29, 1921 p5 also prints 505½ Main Street (newspapers/oregon-city-enterprise/1921-04-29-page-5-dr-freeze-505-half-main.pdf). May 6 p3 and May 27 p3 also print 505½ Main; both original PDF scans are preserved. Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. Related evidence E-028.
+      Exact visually verified supplied PDFs preserved for 8 Apr 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-04-08-page-3-dr-freeze-505-half-main.pdf), 13 May 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-05-13-page-8-dr-freeze-505-main.pdf), 20 May 1921 at 505½ Main (newspapers/oregon-city-enterprise/1921-05-20-page-3-dr-freeze-505-half-witham-munden-514-main.pdf), 28 Oct 1921 at 505½ Main opposite Postoffice (newspapers/oregon-city-enterprise/1921-10-28-page-5-dr-freeze-505-main.pdf), and 30 Jun 1922 at 505½ Main with after-July-1 move notice to 207 Masonic Bldg (newspapers/oregon-city-enterprise/1922-06-30-page-3-dr-freeze-505-half-masonic-move.pdf). April 29, 1921 p5 also prints 505½ Main Street (newspapers/oregon-city-enterprise/1921-04-29-page-5-dr-freeze-505-half-main.pdf). May 6 p3 and May 27 p3 also print 505½ Main; both original PDF scans are preserved. Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. Page-level URLs and provenance are recorded in newspapers/oregon-city-enterprise/1921-june-july-second-pass/manifest.json. Related evidence E-028.
 
   - id: S-036
     name: City of Oregon City, 401 3rd Street inventory
@@ -3238,3 +3238,17 @@ sources:
     repository_file: newspapers/oregon-city-enterprise/1921-03-11-page-8-sven-olson-pool-hall.pdf
     related_evidence: [E-379]
     related_people: [P-413]
+
+  - id: S-412
+    name: July 15, 1921 Enterprise p3, Anderson rooming-house barn fire
+    url: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-3.pdf
+    repository_file: newspapers/oregon-city-enterprise/1921-07-15-page-3-anderson-rooming-house-barn-fire-freeze-505-half.pdf
+    notes: Contemporary report places a barn behind the Anderson rooming house on Main between Fourth and Fifth. G. F. Anderson is named as owner in the story and Mrs. S. R. Smith as the person in charge of the rooming house. The page also carries a signed Freeze advertisement at 505½ Main.
+    related_evidence: [E-380]
+
+  - id: S-413
+    name: June 3, 1921 Enterprise p5, Henry Strebig market improvements at Sixth and Main
+    url: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-06-03/ed-1/seq-5.pdf
+    repository_file: newspapers/oregon-city-enterprise/1921-06-03-page-5-henry-strebig-sixth-main.pdf
+    notes: Contemporary report names Henry Strebig and locates both his current market improvements and his earlier first business building at Sixth and Main. The current market street number and corner quadrant are unprinted.
+    related_evidence: [E-381]

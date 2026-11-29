@@ -737,3 +737,8 @@ March 11, 1921 Enterprise p8 (`S-411` / `E-379`) reports an interest in a Main S
 ### May 1921 Water Street carnival photograph lead
 
 The April 29 carnival notice also supplies a location/date lead for photos of Water Street between Fifth and Sixth during May 2–7, 1921.
+
+### Anderson rooming house address and Strebig market locations
+
+- Compare the July 1921 Anderson rooming-house barn fire report (E-380) with the 1917 lower Main article and numbered directory or ownership evidence. The 1916 G. F. and 1918 C. F. chiropractic references at 414 Main supply a premises lead with an initials discrepancy.
+- Compare the June 1921 Sixth and Main report (E-381) with the 1916 exact 528 Main ads and the 1918 Sixth and Main locator. A dated numbered inventory may distinguish Strebig’s reported original and later Sixth and Main market premises. [June–July review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).

@@ -17,3 +17,7 @@ These no-hit findings are coverage facts only, not evidence that no change occur
 
 Weekly Enterprise coverage through 29 July 1921: **30 issues / 240 page images visually verified.**
 July: **5 issues / 40 of 40 pages visually verified.**
+
+## November 28, 2026 targeted second pass
+
+The [June–July checkpoint](2026-11-28-1921-enterprise-second-pass-through-july.md) adds date-specific 505½ Main optical advertising and nearby geographic controls. See that checkpoint for the updated findings and page manifest.

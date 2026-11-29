@@ -1510,3 +1510,7 @@ Recovered and visually inspected the 24 March scans previously listed in MF-073 
 ## November 28, 2026 — 1921 weekly Enterprise targeted review through May
 
 Visually reviewed **32/32** original May page images, reaching **168/416** on the systematic second pass. All four May issues carry a Freeze advertisement at **505½ Main**. Magnification corrected the May 13 and October 28 address transcriptions. May 6 and May 27 originals are newly preserved. The May 20 page reconfirms the 514 Main Witham–Munden furniture-store reference. Resume June 3 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-may.md).
+
+## November 28, 2026 — 1921 weekly Enterprise targeted review through July
+
+Visually reviewed **72/72** June and July pages, reaching **240/416** on the targeted second pass. Eight signed Freeze ads and one unsigned optical ad print **505½ Main**. New controls document the Anderson barn fire between Fourth and Fifth (E-380) and Henry Strebig’s market improvements at Sixth and Main (E-381). The July 1 and 8 mastheads repeat issue 26. Resume August 5 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).
