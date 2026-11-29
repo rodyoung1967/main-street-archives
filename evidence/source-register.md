@@ -207,6 +207,10 @@ Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1
 - [07-15 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-15/ed-1/seq-3.pdf) — newspapers/oregon-city-enterprise/1921-07-15-page-3-anderson-rooming-house-barn-fire-freeze-505-half.pdf — SHA-256 de60f036d188d5ec4af55048e88177287dfaea2bf47269f863d00bb10443b771
 - [07-29 p5](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-07-29/ed-1/seq-5.pdf) — newspapers/oregon-city-enterprise/1921-07-29-page-5-dr-freeze-505-half-main.pdf — SHA-256 fc550b6591347f444b98b80da9e66760f19562c24fd55d56560dfaa1fb63c202
 
+### August 1921 visual anchors
+- [August 19 p6](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-6.pdf) — `newspapers/oregon-city-enterprise/1921-08-19-page-6-dr-freeze-505-half-main.pdf` — **505½ Main St., Opposite Post Office** — SHA-256 `6f1c09fec1037787cc99d487a0ac34379977f6093494ae235d63bca8d110f64a`.
+- [August 26 p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-3.pdf) — `newspapers/oregon-city-enterprise/1921-08-26-page-3-dr-freeze-505-half-main.pdf` — **505½ Main St., Opposite Post Office** — SHA-256 `370b679d0798a0d986fadf1f4c926dd3838b630cb9cfc1099db8665d02038755`.
+
 ## S-036 — City of Oregon City, 401 3rd Street inventory
 Source/location: https://www.orcity.org/2014/401-3rd-Street
 Related evidence: `E-033`

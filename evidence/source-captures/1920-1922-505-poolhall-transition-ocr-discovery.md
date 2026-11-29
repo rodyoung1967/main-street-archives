@@ -766,6 +766,8 @@ Groups: timms
 - OCR snippet: not yet completed its plans for improving its tracks, definite con struction of this portion of the road has been held up. Road Could Be- Built There is however, no engineering objection to the completion of the gap along the grade, and the build ing of an overhead crossing when the railroad finally decides to fmprove. i Due to the fact that the railroads are not contemplating .expansions or new improvements at this tim'e, it is be lieVed that it will be several years before the right of way on the west side is put ln:o use In the mean time the road, according to unofficial advices, could be improved in accord ance with the "paper location" made several years ago, and when needed, the overhead crossing tiould be con structed. This would only do "away with less than 1,000 feet of the improved road, and in the event that it is five or
 
 ### 1921-08-19 — page sequence 6
+
+Visual follow-up on November 28, 2026 confirms that the original ad prints **505½ Main St., Opposite Post Office**. [August review](2026-11-28-1921-enterprise-second-pass-through-august.md).
 URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-6/ocr/
 Groups: freeze
 
@@ -780,6 +782,8 @@ Groups: cigar_tobacco, timms
 - OCR snippet: Ml 111 .1 , i I Mil I I t i . p U'.! 'Mi M L 'i ; ; iN 1 1 , i A a, 1 . hli-'i MV11M! h ft I ' ; ' t : - . i tii'i iii i i i , i t i In! I'm through experimenting. K o more switching, more trying this and that. It's Camels for. me every time. They're so refreshing! So smooth! So mellow mild! Why? The answer is Camels exclusive expert blend of choice Turkish and Domestic tobaccos.. There's rc thing like it. No other cigarette you can buy gives you tho real sure-enough, all-day satisfaction that comes from the Camel blend. Camel is the quality cigarette. Give Camels a tryout. Buy a pack today. Get your information first hand. You'll tie to Camels, too. Work on the Mt. Hood Loop road is now humming in this vicinty. The new part of the road has been cut from the corner of Kelso through Mrs. Sindall's land. A now cut has . also been made
 
 ### 1921-08-26 — page sequence 3
+
+Visual follow-up on November 28, 2026 confirms that the original ad prints **505½ Main St., Opposite Post Office**. [August review](2026-11-28-1921-enterprise-second-pass-through-august.md).
 URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-3/ocr/
 Groups: freeze
 

@@ -13,4 +13,4 @@ The weekly Enterprise prints **505½ Main** on April 8 and 29 and May 6, 13, 20 
 
 ## June–July 1921 at 505½ Main
 
-Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [Dated review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. [Dated review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md). Signed advertisements also print **505½ Main St., Opposite Post Office** on August 19 and 26, 1921. [August review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-august.md).

@@ -1514,3 +1514,7 @@ Visually reviewed **32/32** original May page images, reaching **168/416** on th
 ## November 28, 2026 — 1921 weekly Enterprise targeted review through July
 
 Visually reviewed **72/72** June and July pages, reaching **240/416** on the targeted second pass. Eight signed Freeze ads and one unsigned optical ad print **505½ Main**. New controls document the Anderson barn fire between Fourth and Fifth (E-380) and Henry Strebig’s market improvements at Sixth and Main (E-381). The July 1 and 8 mastheads repeat issue 26. Resume August 5 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).
+
+## November 28, 2026 — 1921 weekly Enterprise targeted review through August
+
+Completed the targeted second pass on **32/32** August scans, including the 31 pages remaining after the partial checkpoint. Cumulative coverage is **272/416**, with **272/272** from January through August. The August 19 p6 and August 26 p3 ads print **505½ Main St., Opposite Post Office** (E-028 / S-035). Both original scans are preserved. The August 26 p4 Fifth Street Restaurant report confirms prior evidence. The next issue is September 2, sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-august.md).

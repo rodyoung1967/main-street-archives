@@ -32,4 +32,4 @@ Because this reconciliation adds no new historical entity fact, no building/busi
 
 ## Targeted reread checkpoint
 
-The [November 28, 2026 partial review](2026-11-28-1921-enterprise-august-second-pass-checkpoint.md) documents one original-page reread and two optical-ad leads for visual follow-up.
+The [November 28, 2026 targeted reread](2026-11-28-1921-enterprise-second-pass-through-august.md) covers all 32 original scans and adds two visually verified Freeze advertisements at **505½ Main St., Opposite Post Office**. The earlier result above describes the first pass.

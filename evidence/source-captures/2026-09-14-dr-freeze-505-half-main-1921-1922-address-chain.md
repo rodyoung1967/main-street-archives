@@ -25,7 +25,7 @@ Current repo-confirmed address anchors include:
 - **6 and 13 May 1921 — 505½ Main St.** — visually verified preserved pages. The May 13 fraction is legible at higher magnification.
 - **20 May 1921 — 505½ Main St.** — visually verified preserved page.
 - **27 May 1921 — 505½ Main St., Opposite Postoffice** — visually verified preserved page 3 with lens illustration.
-- **26 Aug 1921 — 505½ Main St.**
+- **19 Aug 1921 p6 and 26 Aug 1921 p3 — 505½ Main St., Opposite Post Office** — visually verified original scans under E-028 / S-035. [August review](2026-11-28-1921-enterprise-second-pass-through-august.md).
 - **7 Oct 1921, p.3 — 505½ Main Street** — project-steward visually verified.
 - **28 Oct 1921, p.5 — 505½ Main St., Opposite Postoffice** — visually verified preserved page, reread at higher magnification.
 - **9 Dec 1921 — 505½ Main St.**
@@ -53,9 +53,8 @@ The advertisements establish the dated professional address. The office layout r
 - Earliest exact half-numbered address currently documented: **8 Apr 1921**.
 - Latest exact half-numbered address currently documented: **30 Jun 1922**.
 
-### 505 Main without the half-number
-- Confirmed printed variants include **13 May 1921** and **28 Oct 1921**.
-- These are retained as printed variants within the same broader 505/505½ professional-location sequence, not proved physical relocations.
+### May 13 and October 28 transcription correction
+- The magnified original pages both show **505½ Main**. The legacy PDF filenames retain the earlier transcriptions for provenance. [May review](2026-11-28-1921-enterprise-second-pass-through-may.md).
 
 ### Masonic Building
 - The **30 Jun 1922** advertisement prospectively states that **after July 1** Freeze will be at **207 Masonic Bldg.**

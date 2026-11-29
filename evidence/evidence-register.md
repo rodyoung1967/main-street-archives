@@ -168,7 +168,7 @@ Sources: `S-035`
 Claims: The 8 and 29 April and 6, 13, 20 and 27 May 1921 Enterprise advertisements print **Dr. Freeze, Eye Specialist, 505½ Main**. The May 27 and October 28, 1921 advertisements add **Opposite Postoffice**. The June 30, 1922 advertisement prints **505½ Main St.** and announces a move after July 1 to **207 Masonic Bldg.**
 Confidence: Very High for the dates, address, professional title, and move notice. Exact physical move date and office configuration remain unresolved.
 
-Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. Seven of the eight named ads include the post-office locator.
+Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator. Seven of the eight named ads include the post-office locator. Signed ads on August 19 p6 and August 26 p3 print **505½ Main St., Opposite Post Office**.
 
 Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. [May checkpoint](source-captures/2026-11-28-1921-enterprise-second-pass-through-may.md).
 

@@ -1,0 +1,316 @@
+{
+  "publication": "Oregon City Enterprise",
+  "lccn": "sn00063700",
+  "edition": 1,
+  "review": "Targeted second visual pass",
+  "review_dates": [
+    "2026-11-28"
+  ],
+  "verified_page_images": 32,
+  "issues": [
+    {
+      "date": "1921-08-05",
+      "issue_number": 30,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-1.pdf",
+          "sha256": "39265df0f50aa4bbb5265d00704a1e19b2584b0bff262e064601a9c42dcad196",
+          "bytes": 862923,
+          "scan_note": "Oregon Historical Society stamp crosses the upper-right headline. The archive JP2 shows the same condition.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-1.jp2"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-2.pdf",
+          "sha256": "52e901138835c6ccff3427f9660c1bd63fb3d5d262a363e447cd974953bdaecc",
+          "bytes": 887485
+        },
+        {
+          "sequence": 3,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-3.pdf",
+          "sha256": "aa9a11a810bb28084aa2e30ad0bc46aafea05952ff4a8c2e3309471062bf3888",
+          "bytes": 836833,
+          "scan_note": "Handwritten page identifier at upper left. Running header and printed folio are outside the captured area. The archive JP2 shows the same condition.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-3.jp2"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-4.pdf",
+          "sha256": "4d5c000b84b152b5a02673e351c20e6e78af1d89ffa39b07c55451507b02ba4c",
+          "bytes": 908725
+        },
+        {
+          "sequence": 5,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-5.pdf",
+          "sha256": "bf21d4b8182502da6691937301b3d83cd6e430eb8671fb7ed5d646b24561cade",
+          "bytes": 923867,
+          "scan_note": "Handwritten page identifier at upper left. Printed folio is trimmed at the upper-right edge. The archive JP2 shows the same condition.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-5.jp2"
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-6.pdf",
+          "sha256": "4cf0bbdb7b7f08a167e48cfcc340d16af4905aa0bab78bd01e56526d37c169e7",
+          "bytes": 911976,
+          "scan_note": "Top edge trims the running header. Page 6 folio is legible. The archive JP2 shows the same condition.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-6.jp2"
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-7.pdf",
+          "sha256": "3e0afb50533410cd928650816ff441b745825a4b5091b67c695d8b54f324e13f",
+          "bytes": 850269
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-05/ed-1/seq-8.pdf",
+          "sha256": "bca3efee82f86a3d6e25f9c10afd20f14c8c9cb482729e9e29117982715d52b0",
+          "bytes": 910435
+        }
+      ]
+    },
+    {
+      "date": "1921-08-12",
+      "issue_number": 31,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-1.pdf",
+          "sha256": "586922b857a3f13356371ea7bd677c5a7a07acbd5bd87fc2d42beefcdb777e6c",
+          "bytes": 840726,
+          "scan_note": "Oregon Historical Society stamp crosses the upper-right headline. The archive JP2 shows the same condition.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-1.jp2"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-2.pdf",
+          "sha256": "d4334bcad9de84ce0fedce78f886e2ddaf561125d18381d3155709b025ea1fab",
+          "bytes": 864543
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-3.pdf",
+          "sha256": "b6fe301f9dda66c0002fce6cbd5388b8d7574d59ea18d87cd1fa9298c04bfec3",
+          "bytes": 881046
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-4.pdf",
+          "sha256": "cf1c4a859058d462bd353ee7516256310b6bf0dde2abe28cb1b4243e171e4042",
+          "bytes": 864119
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-5.pdf",
+          "sha256": "b8da5f39f9da36af1bee1c3a59ac6b9cef4d96643289002e22de9c3920d3f13c",
+          "bytes": 901279
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-6.pdf",
+          "sha256": "76b8c34e490be7e626123062396b266fc014322314054b78f9e8d3db708cf77b",
+          "bytes": 902304
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-7.pdf",
+          "sha256": "96689fe96a164b30ff29b71b91d3849aca96f16786d0759d264be4ee150a6387",
+          "bytes": 940419
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-12/ed-1/seq-8.pdf",
+          "sha256": "c5eccf0701934eae7573ff65a136fb596c81321e386eaddcdc091911e6ab96f0",
+          "bytes": 858435
+        }
+      ]
+    },
+    {
+      "date": "1921-08-19",
+      "issue_number": 32,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-1.pdf",
+          "sha256": "28cc9cfcecbebba55020095845a2d271612004ac2c033fa1f124e3c79b9bed87",
+          "bytes": 857345,
+          "scan_note": "Oregon Historical Society stamp crosses the upper-right headlines. The archive JP2 shows the same condition.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-1.jp2"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-2.pdf",
+          "sha256": "a135667a55fe812012168a5e1597876e182589c1d7a265f5e942a501f1db5c38",
+          "bytes": 844218
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-3.pdf",
+          "sha256": "21ab7e1bed1d898ffc0c1f59a0adb100aaf7408484f6fba0a8000760146513a5",
+          "bytes": 851749
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-4.pdf",
+          "sha256": "1b46f0c5144b17bae483f153d9f42aaab371440259655c015ecfc51a3299ac95",
+          "bytes": 867615
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-5.pdf",
+          "sha256": "8dbd2472ffc5ac56570ad0e397077bd2cab3ddc6707da213124b1f0f7bf62bb5",
+          "bytes": 892619
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-6.pdf",
+          "sha256": "6f1c09fec1037787cc99d487a0ac34379977f6093494ae235d63bca8d110f64a",
+          "bytes": 916193,
+          "repository_file": "newspapers/oregon-city-enterprise/1921-08-19-page-6-dr-freeze-505-half-main.pdf"
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-7.pdf",
+          "sha256": "41be4c27a6f73e99fadab50d06dd80df999366b06225c4e31cbf4da10996449a",
+          "bytes": 933553
+        },
+        {
+          "sequence": 8,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-8.pdf",
+          "sha256": "ba64a4efd1364641fa74ca33bc52bad5015c666c24f16e1022325920540b97fa",
+          "bytes": 893426,
+          "scan_note": "Upper running header and folio are outside the captured area. The issue sequence identifies the page. The archive JP2 shows the same condition.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-19/ed-1/seq-8.jp2"
+        }
+      ]
+    },
+    {
+      "date": "1921-08-26",
+      "issue_number": 33,
+      "issue_metadata_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1.json",
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-1.pdf",
+          "sha256": "d4b1ce599faf1f837938a886f7ef5fd080f873681af789b716b0424731cbebc5",
+          "bytes": 906591,
+          "scan_note": "Oregon Historical Society stamp crosses the upper-right headline. The archive JP2 shows the same condition.",
+          "alternate_jp2_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-1.jp2"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-2.pdf",
+          "sha256": "b7735b9ce1175d29c00271f85194f64943edda6b0a67c36fc4e3847074dede85",
+          "bytes": 868280
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-3.pdf",
+          "sha256": "370b679d0798a0d986fadf1f4c926dd3838b630cb9cfc1099db8665d02038755",
+          "bytes": 900150,
+          "repository_file": "newspapers/oregon-city-enterprise/1921-08-26-page-3-dr-freeze-505-half-main.pdf"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-4.pdf",
+          "sha256": "f54e7283381f069c6b9bc493d08e65b791fc8ef3fb4adb97a4f2268fd4bcc15b",
+          "bytes": 932751,
+          "repository_file": "newspapers/oregon-city-enterprise/1921-08-26-page-4-fifth-street-restaurant-fight.pdf",
+          "prior_verification": "Partial August checkpoint"
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-5.pdf",
+          "sha256": "d3cb83950dad2c1e4dbec9195598a428aede8d278aa21f3d76fe525fda248624",
+          "bytes": 917939
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-6.pdf",
+          "sha256": "c0e6bc2a4517985cc91cc71a9a54d6aae904913aaf0e8326132211094e845a85",
+          "bytes": 949206
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-7.pdf",
+          "sha256": "f56fb993733bd433dd85a4e618a3742f1d7eb2b0c825d3491897efb8118a2b3a",
+          "bytes": 954468
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-08-26/ed-1/seq-8.pdf",
+          "sha256": "2780b315a8243b13de3fa9f1960856e5fca97c44353d39cae402eb05fed41d47",
+          "bytes": 960852
+        }
+      ]
+    }
+  ]
+}
