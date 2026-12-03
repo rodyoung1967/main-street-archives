@@ -117,3 +117,6 @@ Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1
 
 
 November 4 p5 and November 18 p3, 1921, signed advertisements also confirm Dr. Freeze at **505½ Main opposite the post office** (E-028/S-035). [Capture](../evidence/source-captures/2026-12-03-1921-enterprise-november-review.md).
+
+
+December 2 p3 and December 9 p6, 1921, signed advertisements visually confirm Dr. Freeze at **505½ Main opposite the post office** (E-028/S-035). [Capture](../evidence/source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).

@@ -432,3 +432,6 @@ November 4 p5 and November 18 p3, 1921, signed advertisements also confirm Dr. F
 ## November 18, 1921 — Sixth and Main pool room control
 
 Ed Wheeler's pool room was reported at Sixth and Main, in the building containing the Grand Theatre. Charles Schram, theatre manager, resided in its theatre section. E-385/S-417; BUS-119/P-414/P-415. Exact number and ownership unresolved; no 505 association. [Capture](../evidence/source-captures/2026-12-03-1921-enterprise-november-review.md).
+
+
+December 2 p3 and December 9 p6, 1921, signed advertisements visually confirm Dr. Freeze at **505½ Main opposite the post office** (E-028/S-035). [Capture](../evidence/source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).
