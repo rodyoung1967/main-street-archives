@@ -1536,3 +1536,8 @@ Visually inspected October 21 **8/8** and November 11 p5, reaching **337/416** (
 ## December 2, 2026 — October 28 partial continuation
 
 Visually inspected six additional original pages (October 28 p1–2 and p5–8), reaching **343/416**. P3–4 are OCR/TEXT ONLY pending successful visual retrieval. P5 confirms the existing Freeze address; no new target historical fact promoted. [Checkpoint](../evidence/source-captures/2026-12-02-1921-enterprise-second-pass-october-28-partial.md).
+
+
+## December 3, 2026 — 1921 Enterprise November review
+
+29 additional original images inspected, **372/416** cumulative. November 4, 11 and 25 8/8 each; November 18 6/8. October 28 p3–4 and November 18 p7–8 need visual recovery. Freeze Nov 4 p5 and Nov 18 p3; Wheeler pool room Sixth/Main. [Checkpoint](../evidence/source-captures/2026-12-03-1921-enterprise-november-review.md).

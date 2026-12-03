@@ -750,3 +750,6 @@ The April 29 carnival notice also supplies a location/date lead for photos of Wa
 ### November 11, 1921 — Fourth and Main Tracy building context
 
 Original Enterprise p5 reports Park-Shepherd Motor Company in the Tracy building, reported Hawley Pulp & Paper ownership, and proposed renovation/rooming-house use. Exact side/number and completion unverified; not a target-block identification. [Capture](source-captures/2026-12-02-1921-enterprise-second-pass-october-21.md).
+
+
+November 18, 1921 p1: Ed Wheeler pool room at Sixth and Main, same building as Grand Theatre, manager Charles Schram. Original visually verified; exact number/ownership unresolved; no 505 association. November 25 p5 confirms daily Morning Enterprise activity. [Capture](source-captures/2026-12-03-1921-enterprise-november-review.md).
