@@ -1531,3 +1531,8 @@ Visually reviewed **16/16** original scans across October 7 and 14, reaching **3
 ## December 2, 2026 — 1921 Enterprise October 21 and partial November 11
 
 Visually inspected October 21 **8/8** and November 11 p5, reaching **337/416** (336 contiguous). October 21 p5 newly confirms Dr. Freeze at 505½ Main opposite the post office; November 11 p5 confirms the previously documented ad. Archive navigation recovered the scans after direct access failed; binary copies/hashes unavailable. Resume October 28 p1. [Checkpoint](../evidence/source-captures/2026-12-02-1921-enterprise-second-pass-october-21.md).
+
+
+## December 2, 2026 — October 28 partial continuation
+
+Visually inspected six additional original pages (October 28 p1–2 and p5–8), reaching **343/416**. P3–4 are OCR/TEXT ONLY pending successful visual retrieval. P5 confirms the existing Freeze address; no new target historical fact promoted. [Checkpoint](../evidence/source-captures/2026-12-02-1921-enterprise-second-pass-october-28-partial.md).
