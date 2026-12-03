@@ -855,3 +855,10 @@ December 7 p7, December 14 p2 and December 21 p11 Banner-Courier ads repeat Mill
 ### May 2000 503 Main historic-resource survey
 
 The original three-page May 2000 SHPO form for 503 was recovered and visually reviewed (S-406/E-369). The c.1919 estimate and Wolf chronology remain survey synthesis. The form supplies no exact 1926 newspaper citation. Its owner field names Richard and Sheila Wiitanen as of the survey, with no acquisition date. See `evidence/source-captures/2026-11-17-503-survey-form-and-1922-source-class-reconciliation.md`.
+
+
+November 4 p5 and November 18 p3, 1921, signed advertisements also confirm Dr. Freeze at **505½ Main opposite the post office** (E-028/S-035). [Capture](evidence/source-captures/2026-12-03-1921-enterprise-november-review.md).
+
+## November 18, 1921 — Sixth and Main pool room control
+
+Ed Wheeler's pool room was reported at Sixth and Main, in the building containing the Grand Theatre. Charles Schram, theatre manager, resided in its theatre section. E-385/S-417; BUS-119/P-414/P-415. Exact number and ownership unresolved; no 505 association. [Capture](evidence/source-captures/2026-12-03-1921-enterprise-november-review.md).
