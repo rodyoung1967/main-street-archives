@@ -274,3 +274,6 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 | ID | Person | Role | Evidence |
 | --- | --- | --- | --- |
 | P-413 | [Sven Olson](profiles/sven-olson.md) | Reported interest in an unnamed Main Street pool hall in March 1921 | `E-379` / `S-411`. Number, role and disposition unresolved. |
+
+| P-414 | [Ed Wheeler](profiles/ed-wheeler.md) | Reported pool-room associate at Sixth and Main | E-385/S-417/BUS-119 |
+| P-415 | [Charles Schram](profiles/charles-schram.md) | Grand Theatre manager | E-385/S-417; same building as BUS-119 |

@@ -507,7 +507,7 @@ evidence:
       - Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator.
       - August 19 p6 and August 26 p3 print Dr. Freeze, Eye Specialist, at 505½ Main St., Opposite Post Office. Both original scans are preserved.
       - September 2, 16 and 30 p3 signed ads print 505½ Main and the post-office locator.
-      - May 27, October 7, October 21, October 28 and November 11, 1921 advertisements print 505 1/2 Main with the post-office locator.
+      - May 27, October 7, October 21, October 28, November 4, 11 and 18, 1921 advertisements print 505 1/2 Main with the post-office locator.
       - 30 June 1922 Enterprise advertisement prints 505 1/2 Main and says that after July 1 Freeze will be at 207 Masonic Bldg.
       - Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. The office layout remains unresolved.
     confidence: Very High for printed dates, address forms, professional title, and move notice; physical arrangement unresolved.
@@ -5927,3 +5927,15 @@ evidence:
     related_sources: [S-416]
     related_evidence: [E-382]
     repository_file: evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-october-14.md
+
+  - id: E-385
+    name: Ed Wheeler pool room at Sixth and Main, November 1921
+    type: Primary newspaper report, visually verified
+    claims:
+    - November 18 p1 reports attempted burglary at Ed Wheeler's pool room at Sixth and Main.
+    - Grand Theatre manager Charles Schram lived in the theatre section of the same building.
+    confidence: Direct for printed relative location; number and ownership unresolved.
+    related_sources: [S-417]
+    related_businesses: [BUS-119]
+    related_people: [P-414, P-415]
+    repository_file: evidence/source-captures/2026-12-03-1921-enterprise-november-review.md

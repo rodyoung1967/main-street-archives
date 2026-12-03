@@ -305,7 +305,7 @@ people:
     repository_file: people/profiles/dr-freeze.md
     role: Eye specialist
     notes: >-
-      Harvey Freeze moved his practice from Portland to Oregon City in March 1921. Visually verified ads place him at 507½ Main on Mar 25 and Apr 1; 505½ Main on Apr 8 and 29, May 6, 13, 20 and 27, June 3, 10 and 17, July 1, 8, 15, 22 and 29, August 19 and 26, September 2, 16 and 30, and October 7 and 21, and November 11; 505½ Main with the post-office locator on May 27, Aug 19 and 26, Sep 2, 16 and 30, Oct 7, 21 and 28, and Nov 11; and 505½ Main on Jan 13, Feb 3, Feb 9 and Jun 30 1922. The Jun 30 notice announces an after-July-1 move to 207 Masonic Bldg. The published address does not prove physical room/floor movement.
+      Harvey Freeze moved his practice from Portland to Oregon City in March 1921. Visually verified ads place him at 507½ Main on Mar 25 and Apr 1; 505½ Main on Apr 8 and 29, May 6, 13, 20 and 27, June 3, 10 and 17, July 1, 8, 15, 22 and 29, August 19 and 26, September 2, 16 and 30, and October 7 and 21, and November 4, 11 and 18; 505½ Main with the post-office locator on May 27, Aug 19 and 26, Sep 2, 16 and 30, Oct 7, 21 and 28, and Nov 4, 11 and 18; and 505½ Main on Jan 13, Feb 3, Feb 9 and Jun 30 1922. The Jun 30 notice announces an after-July-1 move to 207 Masonic Bldg. The published address does not prove physical room/floor movement.
     related_buildings:
       - B-002
       - B-003
@@ -1478,3 +1478,18 @@ people:
     repository_file: people/profiles/sven-olson.md
     related_evidence: [E-379]
     related_sources: [S-411]
+
+  - id: P-414
+    name: Ed Wheeler
+    role: Reported pool room associate at Sixth and Main
+    repository_file: people/profiles/ed-wheeler.md
+    related_businesses: [BUS-119]
+    related_evidence: [E-385]
+    related_sources: [S-417]
+  - id: P-415
+    name: Charles Schram
+    role: Grand Theatre manager and resident of theatre section in November 1921
+    repository_file: people/profiles/charles-schram.md
+    related_businesses: [BUS-119]
+    related_evidence: [E-385]
+    related_sources: [S-417]

@@ -1126,3 +1126,9 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 - `E-028` / `S-035` → `BUS-021` / `P-027` / `B-002`. October 7 p3 prints **505½ Main St., Opposite Postoffice**.
 - `E-384` / `S-416` → Estacada pool-hall reference. Compare the Oregon City clothing-store address evidence in `E-382` / `S-414`.
 - [October 7 and 14 checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-october-14.md)
+
+
+### November 1921 newspaper review
+
+- E-028 / S-035 → BUS-021 / P-027 / B-002: November 4 p5 and November 18 p3.
+- E-385 / S-417 → BUS-119 / P-414 / P-415: Sixth and Main; no 505 association.

@@ -345,7 +345,7 @@ businesses:
     name: Dr. Freeze, Eye Specialist
     address: 507 1/2 Main (Mar-Apr 1921); 505 / 505 1/2 Main (Apr 1921-Jun 1922)
     notes: >-
-      Harvey Freeze moved his practice from Portland to Oregon City in March 1921. Visually verified ads print 507½ Main on Mar 25 and Apr 1; 505½ Main on Apr 8 and 29, May 6, 13, 20 and 27, June 3, 10 and 17, July 1, 8, 15, 22 and 29, August 19 and 26, September 2, 16 and 30, and October 7 and 21, and November 11; the post-office locator at 505½ Main on May 27, Aug 19 and 26, Sep 2, 16 and 30, Oct 7, 21 and 28, and Nov 11; and 505½ Main on Jan 13, Feb 3, Feb 9 and Jun 30 1922. The Jun 30 notice says that after July 1 he would be at 207 Masonic Bldg. The physical office layout remains unresolved.
+      Harvey Freeze moved his practice from Portland to Oregon City in March 1921. Visually verified ads print 507½ Main on Mar 25 and Apr 1; 505½ Main on Apr 8 and 29, May 6, 13, 20 and 27, June 3, 10 and 17, July 1, 8, 15, 22 and 29, August 19 and 26, September 2, 16 and 30, and October 7 and 21, and November 4, 11 and 18; the post-office locator at 505½ Main on May 27, Aug 19 and 26, Sep 2, 16 and 30, Oct 7, 21 and 28, and Nov 4, 11 and 18; and 505½ Main on Jan 13, Feb 3, Feb 9 and Jun 30 1922. The Jun 30 notice says that after July 1 he would be at 207 Masonic Bldg. The physical office layout remains unresolved.
     related_buildings:
       - B-002
       - B-003
@@ -1537,3 +1537,12 @@ businesses:
     - S-345
     - S-305
     - S-247
+
+  - id: BUS-119
+    name: Ed Wheeler pool room
+    address: Sixth and Main, number unresolved
+    repository_file: businesses/ed-wheeler-pool-room.md
+    notes: Reported November 18 1921 in building containing Grand Theatre; no 505 association.
+    related_people: [P-414, P-415]
+    related_evidence: [E-385]
+    related_sources: [S-417]

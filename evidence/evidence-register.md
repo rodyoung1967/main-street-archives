@@ -163,6 +163,7 @@ Claims: 10 October 1918 Oregon City Courier identifies Wolf & Miller, 505 Main, 
 Confidence: Very High for occupant/address.
 
 ## E-028 — Dr. Freeze, Eye Specialist, 505 / 505 1/2 Main, 1921-1922
+November 4 p5 and November 18 p3, 1921: signed ads visually confirm 505½ Main opposite the post office.
 Type: Primary newspaper advertisements; supplied pages **VISUALLY VERIFIED**  
 Sources: `S-035`  
 Claims: The 8 and 29 April and 6, 13, 20 and 27 May 1921 Enterprise advertisements print **Dr. Freeze, Eye Specialist, 505½ Main**. The May 27, October 7, October 21, October 28 and November 11, 1921 advertisements add the post-office locator. The October 7 ad prints **505½ Main St., Opposite Postoffice**. The June 30, 1922 advertisement prints **505½ Main St.** and announces a move after July 1 to **207 Masonic Bldg.**
@@ -3943,3 +3944,8 @@ Sources: `S-416`. Compare `E-382` for the Oregon City clothing-store advertiseme
 Claims: The October 14 *Enterprise* p3 Estacada coverage reports a new lunch counter at the local “red front confectionery and pool hall.” A separate visit notice names Edith Freeze of Oregon City.
 Confidence: Very High for the printed locality, business description and lunch-counter report. Whether “red front” was a formal trade name, its operator and precise address are unresolved.
 [Checkpoint](source-captures/2026-11-28-1921-enterprise-second-pass-through-october-14.md).
+
+
+## E-385 — Ed Wheeler pool room at Sixth and Main, November 1921
+
+**DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-417. November 18 p1 reports an attempted burglary at Ed Wheeler's pool room at Sixth and Main; Charles Schram, Grand Theatre manager, lived in the theatre section of the same building. Exact number, formal name and legal ownership unresolved. BUS-119/P-414/P-415. No 505 association. [Capture](source-captures/2026-12-03-1921-enterprise-november-review.md).

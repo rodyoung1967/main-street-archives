@@ -310,3 +310,5 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 | ID | Business | Location | Evidence |
 | --- | --- | --- | --- |
 | BUS-118 | [Portland House](portland-house.md) | 426 Main on 1911 Sanborn, southeast Fifth/Main in 1915 reporting | `E-371`, `E-318`, `E-279`; `B-021`, `P-410`. |
+
+| BUS-119 | [Ed Wheeler pool room](ed-wheeler-pool-room.md) | Sixth and Main, exact number unresolved | E-385/S-417; distinct from 505. |
