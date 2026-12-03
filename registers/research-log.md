@@ -1541,3 +1541,8 @@ Visually inspected six additional original pages (October 28 p1–2 and p5–8),
 ## December 3, 2026 — 1921 Enterprise November review
 
 29 additional original images inspected, **372/416** cumulative. November 4, 11 and 25 8/8 each; November 18 6/8. October 28 p3–4 and November 18 p7–8 need visual recovery. Freeze Nov 4 p5 and Nov 18 p3; Wheeler pool room Sixth/Main. [Checkpoint](../evidence/source-captures/2026-12-03-1921-enterprise-november-review.md).
+
+
+## December 3, 2026 — Enterprise December 2–9
+
+16 additional original scans visually reviewed, **388/416** cumulative. Freeze Dec 2 p3 and Dec 9 p6; Estacada Red Front business sales, distinct from 507 Main. Four earlier gaps persist. [Checkpoint](../evidence/source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).

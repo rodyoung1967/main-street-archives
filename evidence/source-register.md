@@ -180,6 +180,7 @@ Related evidence: `E-027`; cross-reference `E-166`, `E-167`, `E-170`
 Notes: The visually verified page directly prints **Wolf & Miller, 505 Main** in the shoe/clothing and shoe-repair feature. The same `Who's Who in Oregon City` page also directly prints **A. A. Mundin, 514 Main** in its new/second-hand furniture entry; that 514 reading is reused by `E-170` and independently corroborated by the 20 May 1921 `A. A. Munden` / Witham article. The separate 31 October 1918 answer key prints Wolf & Miller at 503 Main, and the separate 24 October business directory has an unresolved `MUNDEN, A. A., 614 Main` reading; neither conflict is silently corrected. Exact steward-upload PDF preserved, SHA-256 `bbed6092aa4743f7e86286c4c25f03544648bc1e523bf5d5da557d487af302c0`.
 
 ## S-035 — Dr. Freeze Eye Specialist advertisements, 1921-1922
+December 2 p3 and December 9 p6, 1921: signed ads confirm 505½ Main opposite post office.
 November 4 p5 and November 18 p3, 1921: signed ads visually confirm 505½ Main opposite the post office. [Capture](source-captures/2026-12-03-1921-enterprise-november-review.md).
 October 21 p5 and November 11 p5, 1921, visually reread from original archive PDFs; both give 505½ Main opposite post office. [Capture](source-captures/2026-12-02-1921-enterprise-second-pass-october-21.md). No new local binary copy claimed.
 Source/location: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-11/ed-1/seq-5/
@@ -3725,3 +3726,12 @@ Evidence: `E-384`. Capture: `evidence/source-captures/2026-11-28-1921-enterprise
 
 **VISUALLY VERIFIED.** URL: https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-18/ed-1/seq-1.pdf
 Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-november-review.md. Original render reviewed; local PDF bytes/hash unavailable.
+
+
+## S-418 — December 2, 1921 Enterprise p2, Estacada pool hall sale
+
+**VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-02/ed-1/seq-2.pdf. E-386. No local PDF hash.
+
+## S-419 — December 9, 1921 Enterprise p2, Estacada pool hall resale
+
+**VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-09/ed-1/seq-2.pdf. E-386. No local PDF hash. Surname needs better reading.

@@ -163,6 +163,7 @@ Claims: 10 October 1918 Oregon City Courier identifies Wolf & Miller, 505 Main, 
 Confidence: Very High for occupant/address.
 
 ## E-028 — Dr. Freeze, Eye Specialist, 505 / 505 1/2 Main, 1921-1922
+December 2 p3 and December 9 p6, 1921: signed ads confirm 505½ Main opposite post office.
 November 4 p5 and November 18 p3, 1921: signed ads visually confirm 505½ Main opposite the post office.
 Type: Primary newspaper advertisements; supplied pages **VISUALLY VERIFIED**  
 Sources: `S-035`  
@@ -3949,3 +3950,8 @@ Confidence: Very High for the printed locality, business description and lunch-c
 ## E-385 — Ed Wheeler pool room at Sixth and Main, November 1921
 
 **DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-417. November 18 p1 reports an attempted burglary at Ed Wheeler's pool room at Sixth and Main; Charles Schram, Grand Theatre manager, lived in the theatre section of the same building. Exact number, formal name and legal ownership unresolved. BUS-119/P-414/P-415. No 505 association. [Capture](source-captures/2026-12-03-1921-enterprise-november-review.md).
+
+
+## E-386 — Estacada Red Front pool hall business transfers, December 1921
+
+**DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-418, S-419; compare E-384. December 2 p2 and December 9 p2, 1921 report two successive business transfers of the Estacada Red Front pool hall: Charlie Willard to C. H. Cox, then Cox to James [surname unclear, printed/legible as owers] of Seattle. Cox's family occupied rooms upstairs. These are not Oregon City 507 or 505 business or building transfers. [Capture](source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).

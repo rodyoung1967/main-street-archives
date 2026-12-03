@@ -753,3 +753,6 @@ Original Enterprise p5 reports Park-Shepherd Motor Company in the Tracy building
 
 
 November 18, 1921 p1: Ed Wheeler pool room at Sixth and Main, same building as Grand Theatre, manager Charles Schram. Original visually verified; exact number/ownership unresolved; no 505 association. November 25 p5 confirms daily Morning Enterprise activity. [Capture](source-captures/2026-12-03-1921-enterprise-november-review.md).
+
+
+December 1921 Estacada Red Front control: December 2 p2 and December 9 p2, 1921 report two successive business transfers of the Estacada Red Front pool hall: Charlie Willard to C. H. Cox, then Cox to James [surname unclear, printed/legible as owers] of Seattle. Cox's family occupied rooms upstairs. These are not Oregon City 507 or 505 business or building transfers. [Capture](source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).
