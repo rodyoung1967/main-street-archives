@@ -1526,3 +1526,8 @@ Visually reread **40/40** September pages, reaching **312/416**. Freeze advertis
 ## November 28, 2026 — 1921 weekly Enterprise targeted review through October 14
 
 Visually reviewed **16/16** original scans across October 7 and 14, reaching **328/416** on the targeted second pass. October 7 p3 independently verifies Dr. Freeze at **505½ Main St., Opposite Postoffice** (E-028 / S-035). October 14 p3 places the reported “red front confectionery and pool hall” in **Estacada** (E-384 / S-416). Both p3 originals are preserved. Resume October 21 sequence 1. [Checkpoint](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-october-14.md).
+
+
+## December 2, 2026 — 1921 Enterprise October 21 and partial November 11
+
+Visually inspected October 21 **8/8** and November 11 p5, reaching **337/416** (336 contiguous). October 21 p5 newly confirms Dr. Freeze at 505½ Main opposite the post office; November 11 p5 confirms the previously documented ad. Archive navigation recovered the scans after direct access failed; binary copies/hashes unavailable. Resume October 28 p1. [Checkpoint](../evidence/source-captures/2026-12-02-1921-enterprise-second-pass-october-21.md).

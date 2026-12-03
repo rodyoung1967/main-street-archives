@@ -16,7 +16,7 @@ Address record: [`B-002`](../buildings/505-main.md). See [master](../timeline.md
 | 20 Dec. 1913 | Chicago Store on Main south of post office gutted; report says **building owned by George Harding**. | Strong cross-source match to documented 505 premises; article itself omits number. |
 | 20 Sep.; 10/24 Oct. 1918 | **Wolf & Miller at 505 Main**, clothing/shoes/shoe repair. | Exact visually verified; 31 Oct answer-key conflict prints 503. |
 | 2/4 Jun. 1920 | **A. Leland** permitted pool hall at **505½ Main**. | Exact visually verified report; 505½ arrangement remains unresolved. |
-| Apr. 1921–30 Jun. 1922 | **Dr. Harvey Freeze at 505½ Main**, moving to Masonic Building after 1 July 1922. | Named ads print 505½ Main in April through October 1921 (`E-028` / `S-035`). |
+| Apr. 1921–30 Jun. 1922 | **Dr. Harvey Freeze at 505½ Main**, moving to Masonic Building after 1 July 1922. | Named ads print 505½ Main in April through November 1921, including October 21 and November 11 (`E-028` / `S-035`). |
 | **18–21 Jul. 1922** | **Adjoining pool/billiard premises at 505 survives the fire.** Billiard tables suffer water damage; part of roof burns; fireproof construction is credited with saving the building north of the 503 origin. | **STRONG CROSS-SOURCE INFERENCE for numbered 505 match; DIRECT for damage/survival/fireproofing.** Not razed. |
 | **1923–1936 (OHS range)** | OHS `371N5709` shows the steward-mapped later **505** position; storefront sign is possibly **BILLIARDS**. | Cross-source address mapping; tentative sign reading; consistent with 1925 billiards/cigars. |
 | 1925 | Sanborn maps **505 as billiards/cigars**. | Exact map use; consistent with survival, but not sole basis for it. |

@@ -1,0 +1,82 @@
+{
+  "publication": "Oregon City Enterprise",
+  "lccn": "sn00063700",
+  "edition": 1,
+  "review": "Targeted second visual pass",
+  "review_dates": [
+    "2026-12-02"
+  ],
+  "verified_page_images": 9,
+  "method": "Original archive PDFs visually inspected through web page renders; binary download unavailable; no hashes claimed.",
+  "issues": [
+    {
+      "date": "1921-10-21",
+      "issue_number": 41,
+      "pages": [
+        {
+          "sequence": 1,
+          "printed_page": null,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-21/ed-1/seq-1.pdf",
+          "scan_note": "OHS stamp near upper-right masthead"
+        },
+        {
+          "sequence": 2,
+          "printed_page": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-21/ed-1/seq-2.pdf"
+        },
+        {
+          "sequence": 3,
+          "printed_page": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-21/ed-1/seq-3.pdf",
+          "scan_note": "Upper running header clipped"
+        },
+        {
+          "sequence": 4,
+          "printed_page": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-21/ed-1/seq-4.pdf"
+        },
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-21/ed-1/seq-5.pdf"
+        },
+        {
+          "sequence": 6,
+          "printed_page": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-21/ed-1/seq-6.pdf",
+          "scan_note": "Upper running header clipped"
+        },
+        {
+          "sequence": 7,
+          "printed_page": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-21/ed-1/seq-7.pdf"
+        },
+        {
+          "sequence": 8,
+          "printed_page": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-21/ed-1/seq-8.pdf"
+        }
+      ]
+    },
+    {
+      "date": "1921-11-11",
+      "pages": [
+        {
+          "sequence": 5,
+          "printed_page": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-11/ed-1/seq-5.pdf"
+        }
+      ],
+      "partial": true
+    }
+  ]
+}

@@ -745,3 +745,8 @@ The April 29 carnival notice also supplies a location/date lead for photos of Wa
 
 - Compare the July 1921 Anderson rooming-house barn fire report (E-380) with the 1917 lower Main article and numbered directory or ownership evidence. The 1916 G. F. and 1918 C. F. chiropractic references at 414 Main supply a premises lead with an initials discrepancy.
 - Compare the June 1921 Sixth and Main report (E-381) with the 1916 exact 528 Main ads and the 1918 Sixth and Main locator. A dated numbered inventory may distinguish Strebig’s reported original and later Sixth and Main market premises. [June–July review](../evidence/source-captures/2026-11-28-1921-enterprise-second-pass-through-july.md).
+
+
+### November 11, 1921 — Fourth and Main Tracy building context
+
+Original Enterprise p5 reports Park-Shepherd Motor Company in the Tracy building, reported Hawley Pulp & Paper ownership, and proposed renovation/rooming-house use. Exact side/number and completion unverified; not a target-block identification. [Capture](source-captures/2026-12-02-1921-enterprise-second-pass-october-21.md).
