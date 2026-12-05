@@ -63,3 +63,6 @@ Harding Drug Store catalog context → Young's Secondhand Store → Chicago Stor
 Detailed evidence IDs, photographs, permit questions, Farr→Harr→Well's research, half-address analysis, and modern records remain in [`buildings/505-main.md`](../buildings/505-main.md) and the archive registers.
 
 December 2 p3 and December 9 p6, 1921, signed advertisements visually confirm Dr. Freeze at **505½ Main opposite the post office** (E-028/S-035). [Capture](../evidence/source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).
+
+
+December 16, 23 and 30, 1921 p3, signed Freeze ads visually confirm **505½ Main opposite the post office** through the final weekly issue (E-028/S-035). [Year-end capture](../evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md).

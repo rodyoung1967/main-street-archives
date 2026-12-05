@@ -435,3 +435,11 @@ Ed Wheeler's pool room was reported at Sixth and Main, in the building containin
 
 
 December 2 p3 and December 9 p6, 1921, signed advertisements visually confirm Dr. Freeze at **505½ Main opposite the post office** (E-028/S-035). [Capture](../evidence/source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).
+
+
+December 16, 23 and 30, 1921 p3, signed Freeze ads visually confirm **505½ Main opposite the post office** through the final weekly issue (E-028/S-035). [Year-end capture](../evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md).
+
+
+### December 23, 1921 — citywide pool-hall closing announcement
+
+The Enterprise p4 reports planned Sunday closing from midnight Saturday to 7 a.m. Monday starting January 1, 1922. Page 8 identifies barber Ed Johnson objecting to the proposed general barber rule; no address supplied. E-387/S-421/S-422. No particular premises or actual enforcement established. December 30 p3 places Price Bros department store at Seventh and Main, with mezzanine reference (E-388/S-423); no numbered premises or target-block link established. [Capture](../evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md).

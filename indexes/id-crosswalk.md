@@ -1138,3 +1138,11 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 
 - E-028/S-035 → BUS-021/P-027/B-002: December 2 p3 and December 9 p6 exact-address corroboration.
 - E-386/S-418/S-419 → E-384/S-416: Estacada geographic exclusion only; not an association with BUS-074 or B-002/B-003.
+
+
+### December 16–30, 1921 review
+
+- E-028/S-035 → BUS-021/P-027/B-002: December 16, 23 and 30 p3.
+- E-386/S-420 → E-384: Estacada Red Front repurchase, not Oregon City.
+- E-387/S-421/S-422: citywide regulatory discussion; no numbered pool hall or barber premises established.
+- E-388/S-423: Price Bros Seventh/Main geographic control; no parcel linkage.

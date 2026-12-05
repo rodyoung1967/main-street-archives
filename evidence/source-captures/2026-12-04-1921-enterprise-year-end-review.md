@@ -49,4 +49,4 @@ Outstanding work:
 4. MF-070 — commission proceedings and municipal licensing/building evidence.
 5. Existing property, tax, permit, directory and photo follow-ups remain open as applicable; see September 20 annual/source-class reconciliation and MANUAL-FOLLOWUP.md. Do not replace prior findings or infer historical absence from coverage gaps.
 
-Library holdings and contact: https://www.orcity.org/1427/Newspapers (confirm with library); ocref@orcity.org, 503-657-8269 ext 1017. Existing manual IDs retained. No annual certification restored. No new exact 501/503/505 operator, construction or ownership attribution established by this batch.
+Library holdings and contact: https://www.orcity.org/490/Microfilm-Scanning-System and https://www.orcity.org/475/Digitizing-Historic-Oregon-City-Newspape; ocref@orcity.org, 503-657-8269 ext 1017. Existing manual IDs retained. No annual certification restored. No new exact 501/503/505 operator, construction or ownership attribution established by this batch.

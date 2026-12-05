@@ -43,3 +43,6 @@ The October 14, 1921 *Enterprise* “red front confectionery and pool hall” no
 ### December 1921 Estacada geographic control
 
 December 2 p2 and December 9 p2, 1921 report two successive business transfers of the Estacada Red Front pool hall: Charlie Willard to C. H. Cox, then Cox to James [surname unclear, printed/legible as owers] of Seattle. Cox's family occupied rooms upstairs. These are not Oregon City 507 or 505 business or building transfers. E-386/S-418/S-419. [Capture](../evidence/source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).
+
+
+December 16 p2 reports Charlie Willard bought back the Estacada Red Front pool hall (E-386/S-420). This is a further geographic exclusion and does not concern the 507 Main store. [Capture](../evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md).
