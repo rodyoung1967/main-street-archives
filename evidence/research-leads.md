@@ -762,3 +762,6 @@ December 1921 year-end: December 16 p2: Charlie Willard bought back the Estacada
 
 
 January 1920 controls: E-389, Price Brothers church/store proposal; E-390, Home Restaurant sale unlocated. January 9 sequence 8 has a Morning Enterprise running header in the weekly archive issue; investigate genuine weekly identity before certification. [Capture](source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).
+
+
+January 30, 1920 Enterprise p3 OCR reports R. A. Junken directing alteration of the former Morning Enterprise premises owned by Bank of Oregon City, creating offices and removing former bindery/press/stock-room flooring to increase store ceiling height/light; projected mid-February readiness. Original image not recovered; OCR/TEXT ONLY. No numbered address, completed work or association with 503/505 established. Compare P-092's documented 1922 contractor role; do not infer earlier target work. [Capture](source-captures/2026-12-04-1920-january-recovery-and-march12-page4.md).

@@ -9,7 +9,7 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 24,
+  "annual_visual_verified": 25,
   "previous_targeted_visual_pages": 3,
   "review_date": "2026-12-04",
   "issues": [
@@ -142,7 +142,8 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Direct viewer and PDF access failed; recovery remains open."
         },
         {
           "sequence": 2,
@@ -179,7 +180,8 @@
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-8.pdf",
           "status": "PENDING"
         }
-      ]
+      ],
+      "recovery_note": "December 4 direct issue, seq 1 viewer and PDF unavailable; indexed searches did not recover original scans. Alternate LOC route tested for Jan 16, unsuccessful. Remaining sequences not individually attempted; keep pending."
     },
     {
       "date": "1920-01-23",
@@ -187,7 +189,8 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Direct viewer and PDF access failed; recovery remains open."
         },
         {
           "sequence": 2,
@@ -224,7 +227,8 @@
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-8.pdf",
           "status": "PENDING"
         }
-      ]
+      ],
+      "recovery_note": "December 4 direct issue, seq 1 viewer and PDF unavailable; indexed searches did not recover original scans. Alternate LOC route tested for Jan 16, unsuccessful. Remaining sequences not individually attempted; keep pending."
     },
     {
       "date": "1920-01-30",
@@ -242,7 +246,9 @@
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "OCR/TEXT ONLY",
+          "ocr_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-3/ocr/",
+          "note": "OCR reports Bank of Oregon City building renovation directed by R. A. Junken; original viewer/PDF inaccessible. No numbered address or link to 503/505 established."
         },
         {
           "sequence": 4,
@@ -257,7 +263,9 @@
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "OCR/TEXT ONLY",
+          "ocr_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-6/ocr/",
+          "note": "OCR Jennings Lodge new post-office construction is outside Oregon City; visual review pending."
         },
         {
           "sequence": 7,
@@ -518,7 +526,9 @@
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "note": "Original PDF screenshot inspected; printed date, title and folio match. Professional directory, legal notices, county reports. Maude Snyder summons lists C. Schuebel and Arthur G. Beattie at Bank of Oregon City Building; no street number. Proposed cannery reported, no target site. Lower margins visible; no secure target claim."
         },
         {
           "sequence": 5,
@@ -2444,5 +2454,5 @@
     }
   ],
   "confirmed_weekly_title_discrepancy_count": 1,
-  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md"
+  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-january-recovery-and-march12-page4.md"
 }

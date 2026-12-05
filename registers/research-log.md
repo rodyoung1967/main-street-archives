@@ -1566,3 +1566,8 @@ Reconciled two existing issue inventories to 53 weekly Enterprise issues / 424 p
 ## December 4, 2026 — 1920 January 2 and 9
 
 16 additional original archive page images inspected, cumulative 24/424, 400 pending. Jan 9 p8 bears Morning Enterprise header (date matches); identity unresolved. E-389/S-424 Price Bros church/store plan; E-390/S-425 Home Restaurant transfer; no target address claim. [Checkpoint](../evidence/source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md). Next Jan 16 p1.
+
+
+## December 4, 2026 — January retrieval and March 12 p4
+
+January 16/23 direct retrieval failed; Jan 30 p3/p6 OCR only; Junken remodeling lead preserved. One additional original image (March 12 p4) visually inspected. 25/424 exposed images; 399 uninspected. [Checkpoint](../evidence/source-captures/2026-12-04-1920-january-recovery-and-march12-page4.md).
