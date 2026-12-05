@@ -777,3 +777,5 @@ March 19 1920 Enterprise p7 prior stored OCR discovery reports a James Wood bail
 ### 513 Main: Home Restaurant lease and pool-hall follow-up
 
 With E-392 placing the restaurant at 513 in 1918 and an estate pool hall at 513 in 1921, look for a 1920 opening advertisement, pool-hall license, and the probate file. Compare Rohrberg, Rohrer and the classified administrator spelling as separate strings; do not merge them by name alone. [Capture](source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md).
+
+April 16 1920 Enterprise p8 and April 23 p1 prior stored OCR: Clem Dollar reportedly donated 50 cigars for a motorcycle contest and was appointed with Tom Smith as county agent for Stuart Puncture Proof Tire & Liner company. OCR/TEXT ONLY; no target address, cigar store, or pool-hall succession established. Recover original scans under MF-084 and check follow-up advertisements for premises. [Checkpoint](source-captures/2026-12-04-1920-march-april-recovery-review.md).

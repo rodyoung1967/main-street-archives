@@ -1584,3 +1584,7 @@ February commit a068f2b8 records 32/32 visually reviewed and Home Restaurant E-3
 ### December 5, 2026: targeted 505 and 513 Main source recovery
 
 Verified and preserved two Albany printings for E-039 and two Portland newspaper pages for E-392. Reused the already preserved October 1918 Courier page for 513 Main. No new named operator, entity merge, property transfer, annual coverage credit or closeout. Directory and license lookup for 9179 remain open; no outside request sent.
+
+## December 4, 2026 — March retry and April 1920 audit
+
+All 30 outstanding March scans retried without recovery; all 40 April PDFs attempted, four originals visually reviewed (Apr 2 p3/p6, Apr 23 p3, Apr 30 p7), 36 gaps MF-084. April 9 p1 current OCR and two prior Dollar OCR leads preserved separately. Annual 62/424 exposed images; 362 uninspected. No new numbered premises fact. Next May 7 p1 with MF-082/MF-083/MF-084 open. [Checkpoint](../evidence/source-captures/2026-12-04-1920-march-april-recovery-review.md).
