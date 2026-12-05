@@ -417,3 +417,7 @@ The October 1915 evidence (`E-375` / `S-409`) establishes the Fourth-to-Fifth Ma
 ### November 26, 2026 — 1915 annual reconciliation
 
 The online pass is complete. Exact 503/505 occupants and building continuity remain open, with municipal, title and tax records detailed in the [manual-work callouts](source-captures/1915-annual-online-closeout.md). January 8 p7 clearly reads W. S. Eddy (`E-377`), superseding the earlier A. J. Eddy transcription. Fashion Stable's exact numbered premises and location-change date are still unresolved.
+
+### Home Restaurant / billiard parlor (E-391/S-426)
+
+Where was BUS-120? Was J. Rohrer's intended conversion completed and licensed? How does J. D. Bell relate to Mrs A. J. Bell in E-390/S-425? Do not conflate with Dollar's pool hall or 505 without address evidence.

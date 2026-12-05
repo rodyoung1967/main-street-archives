@@ -1152,3 +1152,8 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 
 - E-389/S-424 → BUS-028; planned Price Brothers/Methodist project, numbered address unresolved.
 - E-390/S-425 → BUS-120/P-416/P-417; Home Restaurant business transfer, address unresolved.
+
+### February 1920
+
+- E-391 / S-426 → BUS-120 / P-418 / P-419; compare E-390/S-425/P-416, identity unresolved.
+- E-135 / S-150 → February 13 p5 reinspection, no new independent source or address.

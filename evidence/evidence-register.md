@@ -3976,3 +3976,9 @@ Confidence: Very High for the printed locality, business description and lunch-c
 ## E-390 — Home Restaurant business transfer, January 1920
 
 **DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-425; BUS-120/P-416/P-417. January 2 1920 p5 reports Mrs A. J. Bell bought the Home Restaurant business from Mr. Simmons (first initial uncertain, middle A.) after five years as its head cook and immediately took over. No street locator or building-title claim; not Depot Restaurant and no target address. [Capture](source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).
+
+### E-391 — Home Restaurant sale and intended billiard-parlor conversion
+
+February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J. Rohrer, who intended to close the restaurant and reopen it as a billiard parlor. The address, actual conversion/opening, and relationship of J. D. Bell to Mrs A. J. Bell (January 2 report) are unresolved. No 503/505 attribution. E-391/S-426; BUS-120; P-418/P-419.
+
+**VISUALLY VERIFIED** for the report, not for completion of the conversion. [Source capture](source-captures/2026-12-04-1920-february-visual-review.md).

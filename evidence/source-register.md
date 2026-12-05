@@ -3765,3 +3765,7 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-425 — January 2 1920 Enterprise p5, Home Restaurant sale
 
 **VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-5.pdf. E-390. Render inspected; local binary/hash unavailable; Simmons first initial uncertain.
+
+### S-426 — Oregon City Enterprise, February 6, 1920, page 5
+
+[Original page scan](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-5.pdf). VISUALLY VERIFIED December 4, 2026. Home Restaurant sale and intended billiard parlor; E-391. Local source bytes/checksum not retained. [Capture](source-captures/2026-12-04-1920-february-visual-review.md).

@@ -1551,7 +1551,7 @@ businesses:
     name: Home Restaurant
     address: Oregon City, exact address unresolved
     repository_file: businesses/home-restaurant.md
-    notes: Business transfer reported January 2 1920; no numbered address or property title established.
-    related_people: [P-416, P-417]
-    related_evidence: [E-390]
-    related_sources: [S-425]
+    notes: Business transfers reported January 2 and February 6 1920; planned billiard parlor conversion, completion and address unresolved; no property title established.
+    related_people: [P-416, P-417, P-418, P-419]
+    related_evidence: [E-390, E-391]
+    related_sources: [S-425, S-426]

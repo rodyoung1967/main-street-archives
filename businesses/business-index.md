@@ -314,6 +314,6 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 | BUS-119 | [Ed Wheeler pool room](ed-wheeler-pool-room.md) | Sixth and Main, exact number unresolved | E-385/S-417; distinct from 505. |
 
 
-| BUS-120 | [Home Restaurant](home-restaurant.md) | Oregon City, number unresolved | E-390/S-425; P-416/P-417; no 503/505 association. |
+| BUS-120 | [Home Restaurant](home-restaurant.md) | Oregon City, number unresolved | E-390/S-425; E-391/S-426; P-416/P-417/P-418/P-419; intended billiard conversion, no 503/505 association. |
 
 January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hummel's plan for Methodist quarters above a proposed new Price Brothers store at the same church location. No number, construction completion or property ownership given; do not equate with 527 Main. E-389/S-424.

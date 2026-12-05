@@ -765,3 +765,9 @@ January 1920 controls: E-389, Price Brothers church/store proposal; E-390, Home 
 
 
 January 30, 1920 Enterprise p3 OCR reports R. A. Junken directing alteration of the former Morning Enterprise premises owned by Bank of Oregon City, creating offices and removing former bindery/press/stock-room flooring to increase store ceiling height/light; projected mid-February readiness. Original image not recovered; OCR/TEXT ONLY. No numbered address, completed work or association with 503/505 established. Compare P-092's documented 1922 contractor role; do not infer earlier target work. [Capture](source-captures/2026-12-04-1920-january-recovery-and-march12-page4.md).
+
+### February 1920 follow-up
+
+February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J. Rohrer, who intended to close the restaurant and reopen it as a billiard parlor. The address, actual conversion/opening, and relationship of J. D. Bell to Mrs A. J. Bell (January 2 report) are unresolved. No 503/505 attribution. E-391/S-426; BUS-120; P-418/P-419.
+
+Search subsequent issues for Rohrer, Bell, Home Restaurant, billiards/pool, license/opening ads, and exact street number; no assumption of identity with Dollar or 505. Feb 13 p5 reinspection of E-135/S-150 confirms Dollar's block-level location, not new independent corroboration. Feb 13 p7 Bank of Oregon City building listings support following January 30 OCR office-tenant lead. Feb 6 p7 Sixth/Main garage proposal and Feb 13 p1 Eighth/Main sale are geographic controls, not 503/505 evidence. Retry January MF-082 using issue navigation to page HTML and linked PDF, successful in February.

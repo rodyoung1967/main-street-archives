@@ -1508,3 +1508,16 @@ people:
     related_businesses: [BUS-120]
     related_evidence: [E-390]
     related_sources: [S-425]
+
+  - id: P-418
+    name: J. D. Bell
+    role: Reported Home Restaurant seller February 1920; relationship to P-416 unresolved
+    related_businesses: [BUS-120]
+    related_evidence: [E-391]
+    related_sources: [S-426]
+  - id: P-419
+    name: J. Rohrer
+    role: Reported Home Restaurant purchaser and intended billiard parlor operator
+    related_businesses: [BUS-120]
+    related_evidence: [E-391]
+    related_sources: [S-426]

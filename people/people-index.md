@@ -281,3 +281,6 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 
 | P-416 | [Mrs A. J. Bell](profiles/mrs-a-j-bell.md) | Home Restaurant purchaser and prior head cook | E-390/S-425/BUS-120 |
 | P-417 | [Mr. Simmons](profiles/home-restaurant-simmons.md) | Home Restaurant business seller; first initial unclear, middle A. | E-390/S-425/BUS-120 |
+
+| P-418 | [J. D. Bell](profiles/j-d-bell.md) | Reported Home Restaurant seller, Feb 6 1920 | E-391/S-426/BUS-120 |
+| P-419 | [J. Rohrer](profiles/j-rohrer.md) | Reported purchaser; intended billiard parlor | E-391/S-426/BUS-120 |

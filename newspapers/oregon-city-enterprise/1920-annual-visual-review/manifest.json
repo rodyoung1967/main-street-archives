@@ -9,7 +9,7 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 25,
+  "annual_visual_verified": 57,
   "previous_targeted_visual_pages": 3,
   "review_date": "2026-12-04",
   "issues": [
@@ -360,42 +360,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Front page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Real-estate transfers and W. J. Wilson Tenth/Main geographic control.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "City hall/fire station proposal and potential financing; no private target building established.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Historical reprint dated January 30, 1890; not a 1920 event.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Home Restaurant reportedly sold by J. D. Bell to J. Rohrer; intended billiard parlor conversion; E-391/S-426.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Rumored Miller-Parker garage/showroom expansion, Sixth/Main southeast corner; plans unconfirmed; no target connection.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Housing shortage, old hotel below mills proposed for residential use with pool-room context; not target location.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         }
       ]
     },
@@ -405,43 +429,67 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Hogg Bros purchase of Weinhard building at Eighth/Main southeast corner; reported $50,000, two-story brick; distinct location.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Bridge-location dispute Ninth versus Seventh/Main; Sandy restaurant burglary not target evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Thirty-years-ago historical reprint, not 1920 events.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-5.pdf",
-          "status": "PENDING",
-          "previous_targeted_evidence": "S-150/E-135 Clem Dollar block-level pool hall"
+          "status": "VISUALLY VERIFIED",
+          "previous_targeted_evidence": "S-150/E-135 Clem Dollar block-level pool hall",
+          "review_date": "2026-12-04",
+          "review_notes": "Clem Dollar pool hall Main between Fifth and Sixth re-inspected, E-135/S-150; $20 fine for permitting minors; two boys $10 each. Electric Hotel building barber James Phillip Ferris death report; no exact numbered address.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Real-estate transfers reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Bank of Oregon City building professional listings including Arthur Beattie and C. Schuebel; contextual follow-up to January OCR lead, not target construction.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         }
       ]
     },
@@ -451,42 +499,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Housing and federal-building discussion; no target parcel established.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Main Street cleaning editorial, citywide context only.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Local business items; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Professional/legal listings reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         }
       ]
     },
@@ -496,42 +568,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Fire station plans west of existing city hall, proposed two-story structure; no target parcel.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Confectionery/luncheonette and grocery transfer at Seventh/Monroe contextual leads; no target address established.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Running header Feb 27, folio 7; upper-left Feb 20 date also present; preserve anomaly without assigning a different issue.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "review_notes": "Recovered on retry; page reviewed; no new exact target-address evidence.",
+          "capture": "evidence/source-captures/2026-12-04-1920-february-visual-review.md"
         }
       ]
     },
@@ -2529,7 +2625,7 @@
     }
   ],
   "confirmed_weekly_title_discrepancy_count": 1,
-  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-january-recovery-disposition.md",
+  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-february-visual-review.md",
   "january_disposition": {
     "exposed_images_inspected": 16,
     "uninspected": 24,
