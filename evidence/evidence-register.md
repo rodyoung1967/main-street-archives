@@ -3967,3 +3967,12 @@ Confidence: Very High for the printed locality, business description and lunch-c
 ## E-388 — Price Bros store at Seventh and Main, December 1921
 
 **DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-423. December 30 p3 reports burglary at Price Bros department store at Seventh and Main and mentions its mezzanine. No street number or 500-block relationship established. [Capture](source-captures/2026-12-04-1921-enterprise-year-end-review.md).
+
+
+## E-389 — Price Brothers and Methodist Church new-building plan, January 1920
+
+**DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-424; BUS-028. January 9 1920 p1 reports Methodist trustees accepted Tourtellotte & Hummel plans to build church quarters above a proposed Price Brothers store, at the same church location. Plain commercial exterior and adaptable upper rooms. No street number, completion or title established; compare E-388, not a 527 attribution. [Capture](source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).
+
+## E-390 — Home Restaurant business transfer, January 1920
+
+**DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-425; BUS-120/P-416/P-417. January 2 1920 p5 reports Mrs A. J. Bell bought the Home Restaurant business from Mr. Simmons (first initial uncertain, middle A.) after five years as its head cook and immediately took over. No street locator or building-title claim; not Depot Restaurant and no target address. [Capture](source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).

@@ -1,0 +1,31 @@
+# 1920 Enterprise annual visual review — January 2 and 9
+
+Review date December 4, 2026. **IN PROGRESS**. Sixteen additional original PDF page images inspected via archive issue/page navigation. January 2 p7 recovered on screenshot retry; direct initial issue/PDF access failed but linked PDFs worked. All 16 exposed slots inspected; January 9 p8 printed daily-title header is an unresolved identity discrepancy, not a certified genuine weekly page. No local PDF binaries acquired or hashes asserted. [Annual manifest](../../newspapers/oregon-city-enterprise/1920-annual-visual-review/manifest.json).
+
+| Issue | Sequence | Observations |
+| --- | --- | --- |
+| 1920-01-02 | [1](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-1.pdf) | Recently completed and occupied Enterprise building, luncheon hosted by Morning Enterprise; county finances, no location of newspaper building stated. |
+| 1920-01-02 | [2](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-2.pdf) | County news, W. J. Wilson & Co. at Eleventh and Main, not target block. |
+| 1920-01-02 | [3](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-3.pdf) | Canby news, county levy, census enumerators, Polk's Gazetteer advertisement. |
+| 1920-01-02 | [4](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-4.pdf) | Hawley litigation, 30 years ago column (December 1889), not a current property event. |
+| 1920-01-02 | [5](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-5.pdf) | Home Restaurant business transfer; Mrs A. J. Bell, previously head cook for five years, bought from Mr. Simmons (first initial uncertain, middle A.), no street locator; Jennings Lodge store/post office fire distinct from Oregon City. |
+| 1920-01-02 | [6](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-6.pdf) | Jennings Lodge store fire, regional news, professional cards. |
+| 1920-01-02 | [7](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-7.pdf) | Estate of Kate L. Charman creditors directed to Harding's Drug Store, no address; legal notices and professional directory. Initial render failed; retry succeeded. |
+| 1920-01-02 | [8](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-8.pdf) | Morning Enterprise luncheon column repeats title activity, no street number; national news. |
+| 1920-01-09 | [1](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-1.pdf) | Methodist trustees accept plans by Tourtellotte & Hummel to place church over new Price Brothers store at same church location, no street number; editorial cites contemporary Banner-Courier; recorder totals for 1919. |
+| 1920-01-09 | [2](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-2.pdf) | County news, W. J. Wilson at Eleventh and Main. |
+| 1920-01-09 | [3](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-3.pdf) | Canby news, land transfers, county levies; Polk Gazetteer advertisement. |
+| 1920-01-09 | [4](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-4.pdf) | Demolition of old Independent Garage filling station at Twelfth and Main for new two-story concrete garage by Lee Hall and son; no 500-block connection. Thirty Years Ago column refers to 1890. |
+| 1920-01-09 | [5](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-5.pdf) | George A. Harding portrait and presentation of quartermaster jewel; civic/veteran role, no premises address. John Laurs article identifies Morning Enterprise stereotype department. |
+| 1920-01-09 | [6](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-6.pdf) | Regional news, real-estate transfers and Barlow merchant sale. |
+| 1920-01-09 | [7](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-7.pdf) | City council discussion of fire protection, city hall, street repairs and traffic; repeated Kate L. Charman notice at Harding's Drug Store, no number. Banner-Courier editorial quoted. |
+| 1920-01-09 | [8](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-8.pdf) | Original archived sequence 8 bears MORNING ENTERPRISE, Friday January 9, 1920 running header; date and folio match weekly slot, title discrepancy unresolved; national reports and Live Wire election item. Inspect as exposed archive image, not proof of intended weekly page or independent full daily issue. |
+
+## Findings
+
+- **E-389/S-424** January 9 p1: Methodist Church trustees accepted Tourtellotte & Hummel's plans for church quarters above a proposed new Price Brothers store at the same church location. Plain business-block exterior, adaptable upper floor. Proposal only, no numbered address, completion date or building title; compare prior Sixth/Main / 527 evidence and later Seventh/Main E-388. No inference that 527 is the project site.
+- **E-390/S-425** January 2 p5: Home Restaurant (not Depot Restaurant) business purchased by Mrs A. J. Bell from Mr. Simmons, first initial unresolved, middle A. Bell had been its head cook for five years; article reports immediate takeover. No address printed; not assigned to 501/503/505 or merged with other restaurants.
+- January 2 p1 and p8, January 9 p1 and p5 confirm activity of Morning Enterprise and Banner-Courier; January 9 p8 is a same-date Morning Enterprise-header anomaly. Preserve this as an open source identity question, not proof of a complete daily run. MF-081/MF-030 still apply.
+- January 2 p7 and January 9 p7 repeat Kate L. Charman estate creditor notice naming Harding's Drug Store; no address. January 9 p5 George A. Harding veteran role and presentation only. January 9 p4 documents a different garage redevelopment at Twelfth/Main. No target construction, exact occupancy or ownership fact established. These ancillary controls do not justify new target-building entries.
+
+**24/424 archive images reviewed** (5.66%; 400 unreviewed), including earlier May 21 eight; 23/424 images with no detected title discrepancy, one disputed weekly-slot identity (Jan 9 p8). Next January 16 sequence 1, investigate Jan 9 p8 via alternate weekly microfilm if no online corroboration. The issue is not silently treated as absent. Source/evidence records and relevant business/person/timeline records to be synchronized. No absence inference.

@@ -759,3 +759,6 @@ December 1921 Estacada Red Front control: December 2 p2 and December 9 p2, 1921 
 
 
 December 1921 year-end: December 16 p2: Charlie Willard bought back the Estacada Red Front pool hall, as reported in its local news (S-420). This is a third reported transaction, not Oregon City property evidence. December 23 p4 reports the announced closure of Oregon City pool halls from midnight Saturday to 7 a.m. Monday beginning January 1, 1922. Page 8 names local barber Ed Johnson objecting to a proposed general barber restriction; no address given. No specific pool hall or barber premises identified; passage and enforcement not established. December 30 p3 reports burglary at Price Bros department store at Seventh and Main and mentions its mezzanine. No street number or 500-block relationship established. Six weekly image gaps and two unreviewed local titles remain. [Capture](source-captures/2026-12-04-1921-enterprise-year-end-review.md).
+
+
+January 1920 controls: E-389, Price Brothers church/store proposal; E-390, Home Restaurant sale unlocated. January 9 sequence 8 has a Morning Enterprise running header in the weekly archive issue; investigate genuine weekly identity before certification. [Capture](source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).

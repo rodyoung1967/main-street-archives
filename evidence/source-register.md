@@ -3756,3 +3756,12 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-423 — December 30 1921 Enterprise p3, Price Bros store burglary
 
 **VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-3.pdf. E-388. Original rendered image reviewed; local binary/hash not recovered.
+
+
+## S-424 — January 9 1920 Enterprise p1, Price Brothers and Methodist Church project
+
+**VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-1.pdf. E-389. Render inspected; local binary/hash unavailable.
+
+## S-425 — January 2 1920 Enterprise p5, Home Restaurant sale
+
+**VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-5.pdf. E-390. Render inspected; local binary/hash unavailable; Simmons first initial uncertain.

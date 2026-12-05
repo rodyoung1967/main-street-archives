@@ -9,7 +9,7 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 8,
+  "annual_visual_verified": 24,
   "previous_targeted_visual_pages": 3,
   "review_date": "2026-12-04",
   "issues": [
@@ -19,42 +19,58 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Recently completed and occupied Enterprise building, luncheon hosted by Morning Enterprise; county finances, no location of newspaper building stated.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news, W. J. Wilson & Co. at Eleventh and Main, not target block.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby news, county levy, census enumerators, Polk's Gazetteer advertisement.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Hawley litigation, 30 years ago column (December 1889), not a current property event.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Home Restaurant business transfer; Mrs A. J. Bell, previously head cook for five years, bought from Mr. Simmons (first initial uncertain, middle A.), no street locator; Jennings Lodge store/post office fire distinct from Oregon City.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Jennings Lodge store fire, regional news, professional cards.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Estate of Kate L. Charman creditors directed to Harding's Drug Store, no address; legal notices and professional directory. Initial render failed; retry succeeded.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Morning Enterprise luncheon column repeats title activity, no street number; national news.",
+          "review_date": "2026-12-04"
         }
       ]
     },
@@ -64,42 +80,59 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Methodist trustees accept plans by Tourtellotte & Hummel to place church over new Price Brothers store at same church location, no street number; editorial cites contemporary Banner-Courier; recorder totals for 1919.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news, W. J. Wilson at Eleventh and Main.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby news, land transfers, county levies; Polk Gazetteer advertisement.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Demolition of old Independent Garage filling station at Twelfth and Main for new two-story concrete garage by Lee Hall and son; no 500-block connection. Thirty Years Ago column refers to 1890.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "George A. Harding portrait and presentation of quartermaster jewel; civic/veteran role, no premises address. John Laurs article identifies Morning Enterprise stereotype department.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional news, real-estate transfers and Barlow merchant sale.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "City council discussion of fire protection, city hall, street repairs and traffic; repeated Kate L. Charman notice at Harding's Drug Store, no number. Banner-Courier editorial quoted.",
+          "review_date": "2026-12-04"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Original archived sequence 8 bears MORNING ENTERPRISE, Friday January 9, 1920 running header; date and folio match weekly slot, title discrepancy unresolved; national reports and Live Wire election item. Inspect as exposed archive image, not proof of intended weekly page or independent full daily issue.",
+          "review_date": "2026-12-04",
+          "title_discrepancy": "MORNING ENTERPRISE running header; genuine intended weekly folio identity unresolved"
         }
       ]
     },
@@ -2409,5 +2442,7 @@
         }
       ]
     }
-  ]
+  ],
+  "confirmed_weekly_title_discrepancy_count": 1,
+  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md"
 }

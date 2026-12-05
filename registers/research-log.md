@@ -1561,3 +1561,8 @@ Visually inspected six additional original pages (October 28 p1–2 and p5–8),
 ## December 4, 2026 — 1920 annual online audit kickoff
 
 Reconciled two existing issue inventories to 53 weekly Enterprise issues / 424 pages; May 21 all 8 original images inspected. Morning Enterprise activity confirmed by p4 campaign coupon; MF-081 daily run callout. Prior targeted evidence not double-counted as annual coverage. [Checkpoint](../evidence/source-captures/2026-12-04-1920-annual-audit-kickoff.md). Next January 2 p1; IN PROGRESS.
+
+
+## December 4, 2026 — 1920 January 2 and 9
+
+16 additional original archive page images inspected, cumulative 24/424, 400 pending. Jan 9 p8 bears Morning Enterprise header (date matches); identity unresolved. E-389/S-424 Price Bros church/store plan; E-390/S-425 Home Restaurant transfer; no target address claim. [Checkpoint](../evidence/source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md). Next Jan 16 p1.
