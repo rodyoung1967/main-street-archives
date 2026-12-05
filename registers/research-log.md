@@ -1576,3 +1576,7 @@ January 16/23 direct retrieval failed; Jan 30 p3/p6 OCR only; Junken remodeling 
 ## December 4, 2026 — January 1920 recovery disposition
 
 All 24 outstanding January individual PDFs attempted and failed; representative alternate derivatives/LOC and direct download failed. Jan 30 p3/p6 text reopened, no new visuals. MF-082 created for 24 scan gaps and Jan 9 p8 title discrepancy. January 16/40 exposed images inspected; annual 25/424 unchanged. Resume Feb 6 p1; reopen recovery if access improves. [Disposition](../evidence/source-captures/2026-12-04-1920-january-recovery-disposition.md).
+
+## December 4, 2026 — February and March 1920 audit reconciliation
+
+February commit a068f2b8 records 32/32 visually reviewed and Home Restaurant E-391/S-426. Correct next issue March 5. March 26 p6 indexed PDF rendered and inspected; March 12 p4 already certified. 30 other March images remain uninspected after direct and alternate retrieval attempts. MF-083, prior OCR March 19 p7 unlocated pool-room incident; no new target fact. Annual 58/424 exposed images, 366 uninspected. Next April 2 p1, with January and March recovery open. [Checkpoint](../evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md).

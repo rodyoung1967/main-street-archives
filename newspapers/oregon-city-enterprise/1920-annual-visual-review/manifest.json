@@ -9,7 +9,7 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 57,
+  "annual_visual_verified": 58,
   "previous_targeted_visual_pages": 3,
   "review_date": "2026-12-04",
   "issues": [
@@ -637,42 +637,74 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         }
       ]
     },
@@ -682,17 +714,29 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 4,
@@ -704,22 +748,38 @@
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         }
       ]
     },
@@ -729,42 +789,76 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "OCR/TEXT ONLY",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "ocr_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-7/ocr/",
+          "note": "Prior stored OCR discovery has a James Wood bail forfeiture report mentioning a fight in an unnamed city pool room, and a Gilbert Miller $1.95 county expenditure entry. No premises or business identification; original OCR endpoint also inaccessible this session.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         }
       ]
     },
@@ -774,42 +868,73 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "review_date": "2026-12-04",
+          "note": "Original PDF screenshot visually inspected; March 26 running header and folio 6 match, with a March 19 sheet header visible behind the intended page. Milwaukie/Northern Clackamas reports, national news and ads, professional cards (George C. Brownell, Oregon City, no numbered address), no secure target-address finding. Indexed PDF fragment retrieval succeeded; no local binary/hash.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "manual_callout": "MF-083",
+          "recovery_state": "RETRIEVAL GAP",
+          "recovery_note": "Individual PDF attempted December 4 and inaccessible in this session; original scan not inspected.",
+          "capture": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md"
         }
       ]
     },
@@ -2625,7 +2750,7 @@
     }
   ],
   "confirmed_weekly_title_discrepancy_count": 1,
-  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-february-visual-review.md",
+  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md",
   "january_disposition": {
     "exposed_images_inspected": 16,
     "uninspected": 24,
@@ -2634,5 +2759,14 @@
     "remaining_unattempted_january_pages": 0,
     "next_chronological_issue": "1920-02-06",
     "note": "Manual recovery disposition is not complete visual coverage. Reopen if scans become retrievable."
+  },
+  "march_disposition": {
+    "exposed_images_inspected": 2,
+    "newly_inspected": 1,
+    "uninspected": 30,
+    "manual_callout": "MF-083",
+    "remaining_unattempted_march_pages": 0,
+    "next_chronological_issue": "1920-04-02",
+    "note": "March scan recovery remains open; this is not complete visual coverage."
   }
 }
