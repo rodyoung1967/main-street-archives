@@ -9,9 +9,9 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 81,
+  "annual_visual_verified": 153,
   "previous_targeted_visual_pages": 3,
-  "review_date": "2026-12-04",
+  "review_date": "2026-12-05",
   "issues": [
     {
       "date": "1920-01-02",
@@ -2018,42 +2018,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Road bond delay; former W. B. Williams shoe store Thirteenth/Main, outside scope.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news including Estacada, no target address.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby hotel demolition outside scope; Brady 1110–1112 Main ad.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Housing shortage editorial; county expenditures.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local news, Goldsmith ice cream ad unnumbered; Huntley Drug employment.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Northern Clackamas news and county claims.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County claims, professional directory and legal notices; no secure target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local fire-prevention campaign and Woman’s Page; no specific target building.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -2063,42 +2087,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Bluebird variety store burglary, no number; road/bridge issues.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news; Brady 1110–1112 Main advertisement.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby/regional news and Bank of Oregon City ad; Harding political material.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Society, gathering at George A. Harding home, no target property identification.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Hal E. Hoss move from Banner-Courier to Enterprise; residential fires outside target.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional news; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Professional and legal notices; no target address.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "National and Woman’s Page; no target address.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -2108,42 +2156,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Fifth Street restaurant gambling report: E-396/S-440, no number/proprietor; council crosswalk and city hall discussion.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news; Brady 1110–1112 Main ad.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "City hall site dispute; Albany store incident outside city.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Fire companies reorganizing; Seventh/Main motor regulation.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Ralph Miller business disposal at Fourteenth/Main, separate; Goldsmith ad unnumbered.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Northern Clackamas; Dr H. W. Paine Beaver Building.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Professional/legal/road material; no secure target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional and national news; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -2153,42 +2225,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "City hall park-site editorial; barber incident no target business location.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news, Brady 1110–1112 Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby Cottage Hotel lease and Sandy news, outside target.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Society and regional/national news; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local news and picnic; Goldsmith ice cream ad unnumbered.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Northern Clackamas; Beaver Building professional card.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Professional/legal/road material; no secure target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "National and Woman’s Page; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -2198,42 +2294,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County fair, roads and national news; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "C. P. and W. W. Farr feed-store ad: Seventh/Monroe property purchased; Brady 1110–1112 Main. No 505 bridge.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby/Sandy and Thirty Years Ago historical column, separate date/place.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Society and political coverage; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local news; Goldsmith ad unnumbered; license and property suit no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "F. N. Little confectionery opening in Oak Grove, not target; county claims.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County claims, legal and professional material; no secure target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Road editorial and national/regional news; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -2243,42 +2363,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Council abandons park city hall site; railroad avenue widening Tenth–Sixth referred for investigation, not target construction.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Farr feed-store ad repeats Seventh/Monroe; county and market material.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby/Sandy, no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Road editorial and national news; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "P.R.L.&P. purchases Water Street north of Seventh tract, different site; local news.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional news; Miller-Parker Main at Ninth; Martin & Son 514 Seventh.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Professional directory, claims and legal notices; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Woman’s Page, generic use of freeze not a business; national news.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -2288,42 +2432,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Labor Temple organizing editorial unnumbered; road bonds; Glenwood Hotel fire in Portland.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news and road/farm reports.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Brady 1110–1112 Main, bridge contract and regional news.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Methodist church remodeling property lots 3/4 block 41; distinct public/institutional context; Oswego smelter fire.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local and society news; no secure target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Northern Clackamas and Aurora; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Columbia Auto Top now open at 1021 Main; professional/legal/market.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Political and Woman’s Page; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -2333,42 +2501,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Auto camp editorial; pool-room license story explicitly Seattle, not Oregon City.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news and advertisements.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Columbia Auto Top 1021 Main; Miller-Parker Main at Ninth; unrelated prohibition case.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Woman’s Page and regional news; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Former Huntley employee purchased Woodburn confectionery, outside target; Moose band property between Seventh/Eighth on Adams.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Northern Clackamas news, professional cards; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy, legal and market; no secure target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "National news, Portland pool men article not Oregon City pool hall.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -2378,42 +2570,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canceled political meeting Seventh/Main; county roads and national news.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County claims including merchants and market, no exact target locator.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "City hall/fire truck bond authorization; no selected city hall site.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local/society; Thirty Years Ago explicitly 1890 reprint, not current business chronology.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional news including Courtney fire outside target.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy, professional/market, Columbia Auto Top 1021 Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "National news and paper mill first-aid station; no target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md"
         }
       ]
     },
@@ -3230,7 +3446,7 @@
     }
   ],
   "confirmed_weekly_title_discrepancy_count": 1,
-  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md",
+  "latest_checkpoint": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md",
   "january_disposition": {
     "exposed_images_inspected": 16,
     "uninspected": 24,

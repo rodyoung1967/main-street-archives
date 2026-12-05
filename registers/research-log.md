@@ -1598,3 +1598,7 @@ The same structural investigation additionally recovered the exact-address H. P.
 ## December 4, 2026 — May–June 1920 annual review
 
 19 newly verified images. May 12/32 including May 21 prior 8; June 15/32. All 56 pending PDFs attempted, 37 unresolved viewers attempted; representative alternate routes also failed. MF-085/086 (20/17 gaps). Leland exact-address approval reverified E-135/S-150; E-395/S-437–439 unrelated fire geographic control. Annual 81/424, 343 uninspected; through June 81/208, 127 recovery gaps. Resume July 2 p1. [Capture](../evidence/source-captures/2026-12-04-1920-may-june-visual-review.md). 1920 IN PROGRESS.
+
+## December 5, 2026 — July–August 1920 annual review
+
+All 72 original page images inspected (July 40/40; August 32/32), no new gaps. Archive issue navigation resolved initially failed direct links. Fifth Street restaurant possible BUS-070 lead E-396/S-440 and Farr feed-store Seventh/Monroe geographic control E-397/S-441–442. No new exact target-address or construction date. Annual 153/424, 271 uninspected; through August 153/280, 127 earlier gaps remain. Next September 3 p1. Retry earlier gaps with working navigation; no inference from silence. [Capture](../evidence/source-captures/2026-12-05-1920-july-august-visual-review.md).
