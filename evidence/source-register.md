@@ -3809,3 +3809,15 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-436 — Oregon City Enterprise, February 9, 1906, page 4
 
 **VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1906-02-09/ed-1/seq-4.pdf); repository PDF `newspapers/oregon-city-enterprise/1906-02-09-page-4-brightbill-503-main.pdf`; SHA-256 `c287b88d59c415f87c2256957f7f921f11fe91f909ade61a351f8fcaf2289998`. Related evidence: `E-394`. Brightbill maple-syrup advertisement.
+
+## S-437 — Oregon City Enterprise, 1920-06-04, page 1
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-1.pdf). Fire report and named affected businesses. E-395. No local PDF/hash newly preserved; [capture](source-captures/2026-12-04-1920-may-june-visual-review.md).
+
+## S-438 — Oregon City Enterprise, 1920-06-04, page 4
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-4.pdf). Fire sidelines and geographic control. E-395. No local PDF/hash newly preserved; [capture](source-captures/2026-12-04-1920-may-june-visual-review.md).
+
+## S-439 — Oregon City Enterprise, 1920-06-18, page 1
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-1.pdf). Reported indictments, not adjudication. E-395. No local PDF/hash newly preserved; [capture](source-captures/2026-12-04-1920-may-june-visual-review.md).

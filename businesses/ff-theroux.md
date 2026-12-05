@@ -52,3 +52,7 @@ The visually verified **12 and 26 September 1919 Enterprise p7** advertisements 
 <!-- 1919 October Enterprise visual review — 2026-09-08 -->
 
 The visually verified **3 Oct. p7, 17 Oct. p7 and 31 Oct. p3** Enterprise advertisements (`S-299` / `E-273`) print **Theroux Music House, 210 Seventh St.** OCR/text derivatives misread the leading digit on some occurrences, but the original scans clearly read **210**. This extends the direct dated business-address chronology through **31 October 1919** without proving the exact move date from 519 Main or property ownership.
+
+## May 1920 fire — separate location control
+
+June 4 Enterprise pp1,4 (E-395/S-437–438) reports fire destroying the Theroux music store in the Seventh–Eighth/Railroad Avenue vicinity. The exact number is not printed in the reviewed report; do not infer it was 519 Main or 210 Seventh solely from prior advertising. June 18 p1 (S-439) reports indictments; no conviction or identification of P-044 as an accused person established.

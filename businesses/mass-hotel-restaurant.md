@@ -9,3 +9,7 @@ Both pages were visually inspected. The September 23 Main-near-Seventh location 
 November 18 pp 1/5 provide subsequent dining/meeting references. [Batch page log and originals](../evidence/source-captures/1915-courier-sheets-101-110.md).
 
 The December 31, 1915 Enterprise merchant greeting names E. T. Mass and Mass' Hotel (`E-377` / `S-410`). It carries no street number.
+
+## June 1920 — Brunswick name reappears
+
+June 4 Enterprise fire coverage (E-395/S-437–438) names Brunswick among affected neighboring premises. This is a name/location control only; it does not identify an operator, prove continuity with the 1915 Mass hotel, establish succession timing or number, or associate the fire with 503/505.

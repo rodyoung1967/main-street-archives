@@ -1594,3 +1594,7 @@ All 30 outstanding March scans retried without recovery; all 40 April PDFs attem
 Recovered five original newspaper pages, including a detailed December 1913 fire report and January 1914 roof-permit denial. Compared against 1911/1925/1950 original Sanborn sheets, local July 1922 reporting, the frontage photographs and existing assessment/deed routes. No exact rebuild date established and no annual closeout changed. [Source capture](../evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md).
 
 The same structural investigation additionally recovered the exact-address H. P. Brightbill advertisement of February 9, 1906, preserved as `S-436` / `E-394`; it dates the storefront address, not the surviving construction.
+
+## December 4, 2026 — May–June 1920 annual review
+
+19 newly verified images. May 12/32 including May 21 prior 8; June 15/32. All 56 pending PDFs attempted, 37 unresolved viewers attempted; representative alternate routes also failed. MF-085/086 (20/17 gaps). Leland exact-address approval reverified E-135/S-150; E-395/S-437–439 unrelated fire geographic control. Annual 81/424, 343 uninspected; through June 81/208, 127 recovery gaps. Resume July 2 p1. [Capture](../evidence/source-captures/2026-12-04-1920-may-june-visual-review.md). 1920 IN PROGRESS.

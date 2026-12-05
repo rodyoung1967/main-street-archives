@@ -3999,3 +3999,7 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 ## E-394 — H. P. Brightbill advertised at 503 Main in February 1906
 
 **DOCUMENTED / DIRECT; VISUALLY VERIFIED.** `S-436`; compare the later `E-042`. A visually verified maple-syrup advertisement prints H. P. Brightbill at 503 Main Street, moving the earliest currently recovered exact-address anchor for this storefront from 1908 back to February 1906. It does not date the surviving structure, establish ownership, or date establishment of the street-numbering program.
+
+## E-395 — May 28, 1920 fire, Seventh–Eighth Street geographic control
+
+**VISUALLY VERIFIED / DIRECT** for reported fire and named businesses. June 4 Enterprise pp1,4 reports destruction of Theroux music store, Hopp harness shop, Falls Transfer office and other buildings; the fire reached the rear of Busch and Brunswick. Railroad Avenue and Seventh–Eighth vicinity provide geographic control, not numbered premises. June 18 p1 reports indictments in connection with the fire, not conviction or established cause. No connection to 503/505, or proof of the burned Theroux storefront's exact address, operator identity or ownership. Sources S-437–439. [Capture](source-captures/2026-12-04-1920-may-june-visual-review.md).
