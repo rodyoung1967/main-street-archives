@@ -1493,3 +1493,18 @@ people:
     related_businesses: [BUS-119]
     related_evidence: [E-385]
     related_sources: [S-417]
+
+  - id: P-416
+    name: Mrs A. J. Bell
+    role: Home Restaurant business purchaser and former head cook
+    repository_file: people/profiles/mrs-a-j-bell.md
+    related_businesses: [BUS-120]
+    related_evidence: [E-390]
+    related_sources: [S-425]
+  - id: P-417
+    name: Mr. Simmons, Home Restaurant seller
+    role: Reported seller of Home Restaurant business, first initial unclear
+    repository_file: people/profiles/home-restaurant-simmons.md
+    related_businesses: [BUS-120]
+    related_evidence: [E-390]
+    related_sources: [S-425]

@@ -443,3 +443,10 @@ December 16, 23 and 30, 1921 p3, signed Freeze ads visually confirm **505½ Main
 ### December 23, 1921 — citywide pool-hall closing announcement
 
 The Enterprise p4 reports planned Sunday closing from midnight Saturday to 7 a.m. Monday starting January 1, 1922. Page 8 identifies barber Ed Johnson objecting to the proposed general barber rule; no address supplied. E-387/S-421/S-422. No particular premises or actual enforcement established. December 30 p3 places Price Bros department store at Seventh and Main, with mezzanine reference (E-388/S-423); no numbered premises or target-block link established. [Capture](../evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md).
+
+
+### January 1920 — business and construction controls
+
+January 2, 1920 Enterprise p5 reports Mrs A. J. Bell, head cook for five years, bought the Home Restaurant business from Mr. Simmons (first initial unresolved, middle A.) and took over immediately. No street locator, title transfer or connection to 503/505 established. E-390/S-425.
+
+January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hummel's plan for Methodist quarters above a proposed new Price Brothers store at the same church location. No number, construction completion or property ownership given; do not equate with 527 Main. E-389/S-424. [Capture](../evidence/source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).

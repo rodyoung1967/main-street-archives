@@ -277,3 +277,7 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 
 | P-414 | [Ed Wheeler](profiles/ed-wheeler.md) | Reported pool-room associate at Sixth and Main | E-385/S-417/BUS-119 |
 | P-415 | [Charles Schram](profiles/charles-schram.md) | Grand Theatre manager | E-385/S-417; same building as BUS-119 |
+
+
+| P-416 | [Mrs A. J. Bell](profiles/mrs-a-j-bell.md) | Home Restaurant purchaser and prior head cook | E-390/S-425/BUS-120 |
+| P-417 | [Mr. Simmons](profiles/home-restaurant-simmons.md) | Home Restaurant business seller; first initial unclear, middle A. | E-390/S-425/BUS-120 |
