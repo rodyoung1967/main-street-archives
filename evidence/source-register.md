@@ -180,6 +180,7 @@ Related evidence: `E-027`; cross-reference `E-166`, `E-167`, `E-170`
 Notes: The visually verified page directly prints **Wolf & Miller, 505 Main** in the shoe/clothing and shoe-repair feature. The same `Who's Who in Oregon City` page also directly prints **A. A. Mundin, 514 Main** in its new/second-hand furniture entry; that 514 reading is reused by `E-170` and independently corroborated by the 20 May 1921 `A. A. Munden` / Witham article. The separate 31 October 1918 answer key prints Wolf & Miller at 503 Main, and the separate 24 October business directory has an unresolved `MUNDEN, A. A., 614 Main` reading; neither conflict is silently corrected. Exact steward-upload PDF preserved, SHA-256 `bbed6092aa4743f7e86286c4c25f03544648bc1e523bf5d5da557d487af302c0`.
 
 ## S-035 — Dr. Freeze Eye Specialist advertisements, 1921-1922
+December 16, 23 and 30, 1921 p3: signed ads visually confirm 505½ Main opposite the post office.
 December 2 p3 and December 9 p6, 1921: signed ads confirm 505½ Main opposite post office.
 November 4 p5 and November 18 p3, 1921: signed ads visually confirm 505½ Main opposite the post office. [Capture](source-captures/2026-12-03-1921-enterprise-november-review.md).
 October 21 p5 and November 11 p5, 1921, visually reread from original archive PDFs; both give 505½ Main opposite post office. [Capture](source-captures/2026-12-02-1921-enterprise-second-pass-october-21.md). No new local binary copy claimed.
@@ -3735,3 +3736,23 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-419 — December 9, 1921 Enterprise p2, Estacada pool hall resale
 
 **VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-09/ed-1/seq-2.pdf. E-386. No local PDF hash. Surname needs better reading.
+
+
+## S-420 — December 16 1921 Enterprise p2, Estacada Red Front repurchase
+
+**VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-2.pdf. E-386. Original rendered image reviewed; local binary/hash not recovered.
+
+
+## S-421 — December 23 1921 Enterprise p4, pool-hall Sunday closing
+
+**VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-4.pdf. E-387. Original rendered image reviewed; local binary/hash not recovered.
+
+
+## S-422 — December 23 1921 Enterprise p8, council discussion and barber restriction
+
+**VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-8.pdf. E-387. Original rendered image reviewed; local binary/hash not recovered.
+
+
+## S-423 — December 30 1921 Enterprise p3, Price Bros store burglary
+
+**VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-3.pdf. E-388. Original rendered image reviewed; local binary/hash not recovered.

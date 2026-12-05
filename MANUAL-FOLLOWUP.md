@@ -703,3 +703,8 @@ The nine remaining callouts and their exact targets, impacts and access routes a
 - **1915-M09** — seek original City photograph card #39 and date basis for the view south from Sixth and Main.
 
 The 1915–16 Polk Oregon City section callout `1915-D01` was completed under `S-132` / `E-118`. No outreach or paid access was initiated.
+
+
+## 1921 year-end targeted second-pass outstanding image review (December 4, 2026)
+
+**IN PROGRESS — retrieval gaps, not negative evidence.** Six Oregon City Enterprise weekly pages require alternate image access or library/UO copies: October 28 p3–4; November 18 p7–8; December 16 p5; December 30 p8. PDF text retrieved; repeated image render failures. See [page manifest](newspapers/oregon-city-enterprise/1921-december-16-30-second-pass/manifest.json) and [year-end checkpoint](evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md). MF-071 Banner-Courier and MF-069 Morning Enterprise remain active and are separate title-level tasks. No outreach or fee authorized. Existing manual IDs unchanged; do not restore 1921 certification pending steward's full Banner-Courier review requirement.

@@ -507,7 +507,7 @@ evidence:
       - Named Freeze advertisements at 505½ Main appear on June 3, 10 and 17 and July 1, 8, 15, 22 and 29, 1921. A separate unsigned optical advertisement on June 24 prints the same address and post-office locator.
       - August 19 p6 and August 26 p3 print Dr. Freeze, Eye Specialist, at 505½ Main St., Opposite Post Office. Both original scans are preserved.
       - September 2, 16 and 30 p3 signed ads print 505½ Main and the post-office locator.
-      - May 27, October 7, October 21, October 28, November 4, 11 and 18, and December 2 and 9, 1921 advertisements print 505 1/2 Main with the post-office locator.
+      - May 27, October 7, October 21, October 28, November 4, 11 and 18, and December 2, 9, 16, 23 and 30, 1921 advertisements print 505 1/2 Main with the post-office locator.
       - 30 June 1922 Enterprise advertisement prints 505 1/2 Main and says that after July 1 Freeze will be at 207 Masonic Bldg.
       - Magnified review resolves the half-number on the May 13 and October 28 scans. The prior plain-505 transcriptions are superseded. The office layout remains unresolved.
     confidence: Very High for printed dates, address forms, professional title, and move notice; physical arrangement unresolved.
@@ -5946,7 +5946,26 @@ evidence:
     claims:
     - December 2 p2 reports Charlie Willard sold the Estacada Red Front pool hall to C. H. Cox, whose family occupied rooms upstairs.
     - December 9 p2 reports Cox sold the pool hall to James of Seattle; surname unclear in render.
+    - December 16 p2 reports Charlie Willard bought the Estacada Red Front pool hall back.
     confidence: Direct for reported business succession; exact address, title and second buyer surname unresolved. Not Oregon City.
-    related_sources: [S-418, S-419]
+    related_sources: [S-418, S-419, S-420]
     related_evidence: [E-384]
     repository_file: evidence/source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md
+
+  - id: E-387
+    name: Oregon City pool-hall Sunday closing and barber regulation, December 1921
+    type: Primary newspaper reports, visually verified
+    claims:
+    - December 23 p4 reports announced Sunday pool-hall closing beginning January 1 1922, midnight Saturday to 7 a.m. Monday.
+    - December 23 p8 identifies local barber Ed Johnson objecting to a proposed general barber restriction; address not given.
+    confidence: Direct for reported plan and discussion; not proof of enactment, enforcement or numbered premises.
+    related_sources: [S-421, S-422]
+    repository_file: evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md
+  - id: E-388
+    name: Price Bros store at Seventh and Main, December 1921
+    type: Primary newspaper report, visually verified
+    claims:
+    - December 30 p3 reports burglary at Price Bros department store at Seventh and Main and mentions mezzanine.
+    confidence: Direct for reported relative location and interior reference; number and title unresolved.
+    related_sources: [S-423]
+    repository_file: evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md

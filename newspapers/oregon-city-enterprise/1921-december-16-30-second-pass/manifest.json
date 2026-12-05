@@ -1,0 +1,177 @@
+{
+  "publication": "Oregon City Enterprise",
+  "lccn": "sn00063700",
+  "review": "Targeted second visual pass",
+  "review_date": "2026-12-04",
+  "new_verified_page_images": 22,
+  "cumulative_verified": 410,
+  "issues": [
+    {
+      "date": "1921-12-16",
+      "pages": [
+        {
+          "sequence": 1,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-1.pdf"
+        },
+        {
+          "sequence": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-2.pdf"
+        },
+        {
+          "sequence": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-3.pdf"
+        },
+        {
+          "sequence": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-4.pdf"
+        },
+        {
+          "sequence": 5,
+          "status": "OCR/TEXT ONLY",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-5.pdf",
+          "note": "Repeated screenshot failure; text only"
+        },
+        {
+          "sequence": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-6.pdf"
+        },
+        {
+          "sequence": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-7.pdf"
+        },
+        {
+          "sequence": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-8.pdf"
+        }
+      ]
+    },
+    {
+      "date": "1921-12-23",
+      "pages": [
+        {
+          "sequence": 1,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-1.pdf"
+        },
+        {
+          "sequence": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-2.pdf"
+        },
+        {
+          "sequence": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-3.pdf"
+        },
+        {
+          "sequence": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-4.pdf"
+        },
+        {
+          "sequence": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-5.pdf"
+        },
+        {
+          "sequence": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-6.pdf"
+        },
+        {
+          "sequence": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-7.pdf"
+        },
+        {
+          "sequence": 8,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-23/ed-1/seq-8.pdf"
+        }
+      ]
+    },
+    {
+      "date": "1921-12-30",
+      "pages": [
+        {
+          "sequence": 1,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-1.pdf"
+        },
+        {
+          "sequence": 2,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-2.pdf"
+        },
+        {
+          "sequence": 3,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-3.pdf"
+        },
+        {
+          "sequence": 4,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-4.pdf"
+        },
+        {
+          "sequence": 5,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-5.pdf"
+        },
+        {
+          "sequence": 6,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-6.pdf"
+        },
+        {
+          "sequence": 7,
+          "status": "VISUALLY VERIFIED",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-7.pdf"
+        },
+        {
+          "sequence": 8,
+          "status": "OCR/TEXT ONLY",
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-8.pdf",
+          "note": "Repeated screenshot failure; text only"
+        }
+      ]
+    }
+  ],
+  "earlier_gaps": [
+    {
+      "date": "1921-10-28",
+      "sequence": 3,
+      "status": "OCR/TEXT ONLY",
+      "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-28/ed-1/seq-3.pdf",
+      "note": "PDF text retrieved; repeated screenshot failure"
+    },
+    {
+      "date": "1921-10-28",
+      "sequence": 4,
+      "status": "OCR/TEXT ONLY",
+      "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-28/ed-1/seq-4.pdf",
+      "note": "PDF text retrieved; repeated screenshot failure"
+    },
+    {
+      "date": "1921-11-18",
+      "sequence": 7,
+      "status": "OCR/TEXT ONLY",
+      "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-18/ed-1/seq-7.pdf",
+      "note": "PDF text retrieved; repeated screenshot failure"
+    },
+    {
+      "date": "1921-11-18",
+      "sequence": 8,
+      "status": "OCR/TEXT ONLY",
+      "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-18/ed-1/seq-8.pdf",
+      "note": "PDF text retrieved; repeated screenshot failure"
+    }
+  ]
+}

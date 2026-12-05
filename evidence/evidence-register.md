@@ -163,6 +163,7 @@ Claims: 10 October 1918 Oregon City Courier identifies Wolf & Miller, 505 Main, 
 Confidence: Very High for occupant/address.
 
 ## E-028 — Dr. Freeze, Eye Specialist, 505 / 505 1/2 Main, 1921-1922
+December 16, 23 and 30, 1921 p3: signed ads visually confirm 505½ Main opposite the post office.
 December 2 p3 and December 9 p6, 1921: signed ads confirm 505½ Main opposite post office.
 November 4 p5 and November 18 p3, 1921: signed ads visually confirm 505½ Main opposite the post office.
 Type: Primary newspaper advertisements; supplied pages **VISUALLY VERIFIED**  
@@ -3955,3 +3956,14 @@ Confidence: Very High for the printed locality, business description and lunch-c
 ## E-386 — Estacada Red Front pool hall business transfers, December 1921
 
 **DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-418, S-419; compare E-384. December 2 p2 and December 9 p2, 1921 report two successive business transfers of the Estacada Red Front pool hall: Charlie Willard to C. H. Cox, then Cox to James [surname unclear, printed/legible as owers] of Seattle. Cox's family occupied rooms upstairs. These are not Oregon City 507 or 505 business or building transfers. [Capture](source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).
+
+
+**E-386 addendum:** December 16 p2: Charlie Willard bought back the Estacada Red Front pool hall, as reported in its local news (S-420). This is a third reported transaction, not Oregon City property evidence. [Capture](source-captures/2026-12-04-1921-enterprise-year-end-review.md).
+
+## E-387 — Oregon City pool-hall Sunday closing and barber regulation, December 1921
+
+**DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-421/S-422. December 23 p4 reports the announced closure of Oregon City pool halls from midnight Saturday to 7 a.m. Monday beginning January 1, 1922. Page 8 names local barber Ed Johnson objecting to a proposed general barber restriction; no address given. No specific pool hall or barber premises identified; passage and enforcement not established. [Capture](source-captures/2026-12-04-1921-enterprise-year-end-review.md).
+
+## E-388 — Price Bros store at Seventh and Main, December 1921
+
+**DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-423. December 30 p3 reports burglary at Price Bros department store at Seventh and Main and mentions its mezzanine. No street number or 500-block relationship established. [Capture](source-captures/2026-12-04-1921-enterprise-year-end-review.md).

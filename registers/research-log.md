@@ -1546,3 +1546,8 @@ Visually inspected six additional original pages (October 28 p1–2 and p5–8),
 ## December 3, 2026 — Enterprise December 2–9
 
 16 additional original scans visually reviewed, **388/416** cumulative. Freeze Dec 2 p3 and Dec 9 p6; Estacada Red Front business sales, distinct from 507 Main. Four earlier gaps persist. [Checkpoint](../evidence/source-captures/2026-12-03-1921-enterprise-second-pass-through-december-09.md).
+
+
+## December 4, 2026 — 1921 Enterprise year-end checkpoint
+
+22 additional visual pages; **410/416** targeted second pass, all 52 weekly issues reached. Six image gaps remain. Freeze on Dec 16, 23 and 30; Estacada pool-hall repurchase; citywide Sunday closing announcement and barber discussion; Price Bros geographic control. Annual certification remains IN PROGRESS pending MF-071, MF-069 and scan recovery. [Capture](../evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md).
