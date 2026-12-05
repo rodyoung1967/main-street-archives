@@ -1,0 +1,2413 @@
+{
+  "year": 1920,
+  "annual_status": "IN PROGRESS",
+  "publication": "Oregon City Enterprise",
+  "lccn": "sn00063700",
+  "inventory_sources": [
+    "evidence/source-captures/1918-1920-505-transition-ocr-discovery.json",
+    "evidence/source-captures/1920-1921-505half-handoff-ocr-discovery.json"
+  ],
+  "issue_count": 53,
+  "page_count": 424,
+  "annual_visual_verified": 8,
+  "previous_targeted_visual_pages": 3,
+  "review_date": "2026-12-04",
+  "issues": [
+    {
+      "date": "1920-01-02",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-01-09",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-09/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-01-16",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-16/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-01-23",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-23/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-01-30",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-30/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-02-06",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-02-13",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-5.pdf",
+          "status": "PENDING",
+          "previous_targeted_evidence": "S-150/E-135 Clem Dollar block-level pool hall"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-13/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-02-20",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-20/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-02-27",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-27/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-03-05",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-05/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-03-12",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-12/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-03-19",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-19/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-03-26",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-03-26/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-04-02",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-02/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-02/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-02/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-02/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-02/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-02/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-02/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-02/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-04-09",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-09/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-09/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-09/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-09/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-09/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-09/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-09/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-09/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-04-16",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-16/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-16/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-16/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-16/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-16/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-16/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-16/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-16/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-04-23",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-23/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-23/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-23/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-23/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-23/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-23/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-23/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-23/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-04-30",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-30/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-30/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-30/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-30/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-30/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-30/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-30/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-30/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-05-07",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-05-14",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-05-21",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-21/ed-1/seq-1.pdf",
+          "status": "VISUALLY VERIFIED",
+          "note": "Commercial Club steward vacancy and fire-truck/city-hall bonds; no target address."
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-21/ed-1/seq-2.pdf",
+          "status": "VISUALLY VERIFIED",
+          "note": "County reports; Aspinwall Army Goods Store 217 Seventh Street; W. J. Wilson & Co. ad without number."
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-21/ed-1/seq-3.pdf",
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby and southern Clackamas; school graduation portraits and Canby advertisements."
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-21/ed-1/seq-4.pdf",
+          "status": "VISUALLY VERIFIED",
+          "note": "Seventh and Main automobile collision; Morning Enterprise prize campaign coupon at top right; no target business location."
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-21/ed-1/seq-5.pdf",
+          "status": "VISUALLY VERIFIED",
+          "note": "Locals; property sale at Eighth and Madison, residential; newspaper subscription contest."
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-21/ed-1/seq-6.pdf",
+          "status": "VISUALLY VERIFIED",
+          "note": "Milwaukie, Oak Grove, Sandy, Canby, Willamette and Gladstone; Beaver Building osteopath, no number."
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-21/ed-1/seq-7.pdf",
+          "status": "VISUALLY VERIFIED",
+          "note": "Legal notices and professional directory; Huntley Drug ad; no target number identified."
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-21/ed-1/seq-8.pdf",
+          "status": "VISUALLY VERIFIED",
+          "note": "County April expenditures and national reports; p8 render succeeded on retry."
+        }
+      ]
+    },
+    {
+      "date": "1920-05-28",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-06-04",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-3.pdf",
+          "status": "PENDING",
+          "previous_targeted_evidence": "S-150/E-135 Leland exact address and sign permit"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-06-11",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-06-18",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-06-25",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-07-02",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-02/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-07-09",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-09/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-07-16",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-07-23",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-23/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-07-30",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-08-06",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-08-13",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-13/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-08-20",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-20/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-08-27",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-27/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-09-03",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-09-10",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-09-17",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-09-24",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-10-01",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-10-08",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-10-15",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-10-22",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-10-29",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-11-05",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-11-12",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-11-19",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-11-26",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-12-03",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-1.pdf",
+          "status": "PENDING",
+          "previous_targeted_evidence": "S-150/E-135 unnamed Fifth–Sixth Main pool hall"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-12-10",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-12-17",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-12-24",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    },
+    {
+      "date": "1920-12-31",
+      "pages": [
+        {
+          "sequence": 1,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-1.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 2,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-2.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 3,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-3.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 4,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-4.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 5,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-5.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 6,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-6.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 7,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-7.pdf",
+          "status": "PENDING"
+        },
+        {
+          "sequence": 8,
+          "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-8.pdf",
+          "status": "PENDING"
+        }
+      ]
+    }
+  ]
+}
