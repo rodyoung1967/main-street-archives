@@ -179,3 +179,8 @@ Also review any 1921 files/commits added after this handoff before resuming.
 - Visual verification controls promotion; OCR is discovery only.
 - Do not send manual research requests or incur fees without authorization.
 - 1921 remains **IN PROGRESS** until the entire online source universe, including Morning Enterprise, satisfies `RESEARCH-STANDARD.md`.
+
+
+## December 4, 2026 — superseding certification
+
+The dated status above is preserved as historical checkpoint information. Current annual status is **ONLINE COMPLETE** under steward direction; six second-pass image gaps are now MF-080, and MF-069/MF-071 and other manual work remain open. No evidence state has been upgraded. See [formal closeout](2026-12-04-1921-annual-online-closeout.md).

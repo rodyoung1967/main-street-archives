@@ -50,3 +50,8 @@ Outstanding work:
 5. Existing property, tax, permit, directory and photo follow-ups remain open as applicable; see September 20 annual/source-class reconciliation and MANUAL-FOLLOWUP.md. Do not replace prior findings or infer historical absence from coverage gaps.
 
 Library holdings and contact: https://www.orcity.org/490/Microfilm-Scanning-System and https://www.orcity.org/475/Digitizing-Historic-Oregon-City-Newspape; ocref@orcity.org, 503-657-8269 ext 1017. Existing manual IDs retained. No annual certification restored. No new exact 501/503/505 operator, construction or ownership attribution established by this batch.
+
+
+## December 4, 2026 — superseding certification
+
+The dated status above is preserved as historical checkpoint information. Current annual status is **ONLINE COMPLETE** under steward direction; six second-pass image gaps are now MF-080, and MF-069/MF-071 and other manual work remain open. No evidence state has been upgraded. See [formal closeout](2026-12-04-1921-annual-online-closeout.md).

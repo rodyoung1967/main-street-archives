@@ -33,7 +33,9 @@
           "sequence": 5,
           "status": "OCR/TEXT ONLY",
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-16/ed-1/seq-5.pdf",
-          "note": "Repeated screenshot failure; text only"
+          "note": "Repeated screenshot failure; text only",
+          "manual_callout": "MF-080",
+          "recovery_state": "RETRIEVAL GAP"
         },
         {
           "sequence": 6,
@@ -139,7 +141,9 @@
           "sequence": 8,
           "status": "OCR/TEXT ONLY",
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-12-30/ed-1/seq-8.pdf",
-          "note": "Repeated screenshot failure; text only"
+          "note": "Repeated screenshot failure; text only",
+          "manual_callout": "MF-080",
+          "recovery_state": "RETRIEVAL GAP"
         }
       ]
     }
@@ -150,28 +154,39 @@
       "sequence": 3,
       "status": "OCR/TEXT ONLY",
       "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-28/ed-1/seq-3.pdf",
-      "note": "PDF text retrieved; repeated screenshot failure"
+      "note": "PDF text retrieved; repeated screenshot failure",
+      "manual_callout": "MF-080",
+      "recovery_state": "RETRIEVAL GAP"
     },
     {
       "date": "1921-10-28",
       "sequence": 4,
       "status": "OCR/TEXT ONLY",
       "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-10-28/ed-1/seq-4.pdf",
-      "note": "PDF text retrieved; repeated screenshot failure"
+      "note": "PDF text retrieved; repeated screenshot failure",
+      "manual_callout": "MF-080",
+      "recovery_state": "RETRIEVAL GAP"
     },
     {
       "date": "1921-11-18",
       "sequence": 7,
       "status": "OCR/TEXT ONLY",
       "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-18/ed-1/seq-7.pdf",
-      "note": "PDF text retrieved; repeated screenshot failure"
+      "note": "PDF text retrieved; repeated screenshot failure",
+      "manual_callout": "MF-080",
+      "recovery_state": "RETRIEVAL GAP"
     },
     {
       "date": "1921-11-18",
       "sequence": 8,
       "status": "OCR/TEXT ONLY",
       "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1921-11-18/ed-1/seq-8.pdf",
-      "note": "PDF text retrieved; repeated screenshot failure"
+      "note": "PDF text retrieved; repeated screenshot failure",
+      "manual_callout": "MF-080",
+      "recovery_state": "RETRIEVAL GAP"
     }
-  ]
+  ],
+  "annual_status": "ONLINE COMPLETE",
+  "closeout_record": "evidence/source-captures/2026-12-04-1921-annual-online-closeout.md",
+  "manual_callout": "MF-080"
 }

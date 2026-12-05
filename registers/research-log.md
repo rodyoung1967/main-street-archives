@@ -1551,3 +1551,8 @@ Visually inspected six additional original pages (October 28 p1–2 and p5–8),
 ## December 4, 2026 — 1921 Enterprise year-end checkpoint
 
 22 additional visual pages; **410/416** targeted second pass, all 52 weekly issues reached. Six image gaps remain. Freeze on Dec 16, 23 and 30; Estacada pool-hall repurchase; citywide Sunday closing announcement and barber discussion; Price Bros geographic control. Annual certification remains IN PROGRESS pending MF-071, MF-069 and scan recovery. [Capture](../evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md).
+
+
+## December 4, 2026 — 1921 annual online certification restored
+
+**ONLINE COMPLETE** under steward direction to apply standard manual recovery boundary. Weekly first-pass 416/416 historically; targeted second pass 410/416, six OCR/text-only scan gaps MF-080. Repeated direct PDF/navigation/render and available JP2/clip attempts failed. MF-069/MF-071 remain open; other source-class reconciliation carried forward. No historical claim changed. [Formal closeout](../evidence/source-captures/2026-12-04-1921-annual-online-closeout.md).

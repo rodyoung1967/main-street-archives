@@ -119,3 +119,8 @@ See:
 - `2026-09-20-1921-enterprise-second-pass-discovery-ledger.md`
 
 The year must remain IN PROGRESS pending the targeted Enterprise re-audit and unresolved 1921 Banner-Courier / Morning Enterprise image-bearing routes.
+
+
+## December 4, 2026 — superseding certification
+
+The dated status above is preserved as historical checkpoint information. Current annual status is **ONLINE COMPLETE** under steward direction; six second-pass image gaps are now MF-080, and MF-069/MF-071 and other manual work remain open. No evidence state has been upgraded. See [formal closeout](2026-12-04-1921-annual-online-closeout.md).
