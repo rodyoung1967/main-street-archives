@@ -1571,3 +1571,8 @@ Reconciled two existing issue inventories to 53 weekly Enterprise issues / 424 p
 ## December 4, 2026 — January retrieval and March 12 p4
 
 January 16/23 direct retrieval failed; Jan 30 p3/p6 OCR only; Junken remodeling lead preserved. One additional original image (March 12 p4) visually inspected. 25/424 exposed images; 399 uninspected. [Checkpoint](../evidence/source-captures/2026-12-04-1920-january-recovery-and-march12-page4.md).
+
+
+## December 4, 2026 — January 1920 recovery disposition
+
+All 24 outstanding January individual PDFs attempted and failed; representative alternate derivatives/LOC and direct download failed. Jan 30 p3/p6 text reopened, no new visuals. MF-082 created for 24 scan gaps and Jan 9 p8 title discrepancy. January 16/40 exposed images inspected; annual 25/424 unchanged. Resume Feb 6 p1; reopen recovery if access improves. [Disposition](../evidence/source-captures/2026-12-04-1920-january-recovery-disposition.md).
