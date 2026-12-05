@@ -1160,3 +1160,8 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 
 - E-039 / S-037, S-427, S-428 → B-002: single 505 Main classified, three verified dates; seller unidentified.
 - E-392 / S-034, S-429, S-430 → BUS-120: dated 513 Main evidence and inferred conversion site, no 503/505 attribution.
+
+- `E-171` / `S-431`, `S-432`, `S-433` and `E-393` / `S-434` → `B-002` / `P-001`: 1913 fire and January roof denial, exact-number attribution by inference.
+- `S-435` → `E-103`: same-day regional unequated address report.
+
+- `E-394` / `S-436` → `B-001`: February 1906 exact storefront address; later 1908 anchor remains valid.

@@ -421,3 +421,7 @@ The online pass is complete. Exact 503/505 occupants and building continuity rem
 ### Home Restaurant / billiard parlor (E-391/S-426)
 
 The October 1918 address of BUS-120 is documented as 513 Main (E-392). Was the inferred 1920 conversion at 513 completed and licensed, and when did it open? How does J. D. Bell relate to Mrs A. J. Bell in E-390/S-425? Do not conflate with Dollar's pool hall or 505 without address evidence.
+
+### OQ-001 / OQ-002 / OQ-003 targeted structural update, December 2026
+
+503: July 1922 fire attribution is a strong cross-source inference; a post-November-1922/by-May-1925 rebuild window is conditional on the photo interpretation. 505: the 1913 fire/top removal and January 1914 roof denial refine the predecessor-building question without proving total demolition. July 1922 survival and the possible rear alteration are separate. [Evidence and remaining gaps](../evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md).

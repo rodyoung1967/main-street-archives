@@ -42,3 +42,7 @@ The result upgrades an old retrieval gap without overclaiming the parcel:
 4. Identify intervening 1914–1917 occupants and any structural work.
 
 The former task “visually inspect the 25 December 1913 front page” is **RESOLVED** by `S-192`; it should not remain a retrieval gap.
+
+## December 5, 2026 follow-up
+
+Three additional original pages have been visually verified. See the [joint construction chronology](2026-12-05-503-505-demolition-rebuild-evidence.md) for the fuller fire report, roof removal by firefighters and January 1914 roof-permit denial. Do not turn these into a proven full teardown.

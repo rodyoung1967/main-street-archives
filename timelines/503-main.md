@@ -12,6 +12,7 @@ Address record: [`B-001`](../buildings/503-main.md). See [master](../timeline.md
 
 | Date | Event | Status / limits |
 | --- | --- | --- |
+| 9 Feb. 1906 | **H. P. Brightbill at 503 Main Street** advertised maple syrup. | Direct visually verified address; no surviving-building attribution (`E-394` / `S-436`). |
 | 25 Aug. 1908 | Henry Brightbill's store at **503 Main**. | Exact primary. |
 | 5 Jan.–Jul. 1912 | H. N./H. H. Smith pool-room/cigar activity at **503**. | Exact address; initials/continuity require care. |
 | 12 Feb., 23 Apr. 1914 | L. Hylton at **503**, cigars/tobacco/smokers' supplies/soft drinks. | Exact primary. |

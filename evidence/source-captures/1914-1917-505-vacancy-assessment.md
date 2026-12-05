@@ -55,3 +55,5 @@ Neither period establishes the exact reason, exact start/end date, or physical c
 ## Implication for 1918 research
 
 Do not assume Wolf & Miller necessarily displaced a named predecessor when they appeared at 505 by October 1918. A credible alternative hypothesis is that they occupied a storefront that had been vacant or commercially inactive for some time. Search 1917–1918 for **lease, rent, store room, vacant store, remodeled, fitted up, opening, new store, moved into, secured quarters, and business transfer** language in addition to named predecessor searches.
+
+**December 2026 additional structural context:** the twice-denied new roof after the Harding fire is now documented in `E-393`. It provides a reason to seek subsequent repairs or replacement, but does not resolve the ledger address, a period of vacancy, or a building date. [Construction review](2026-12-05-503-505-demolition-rebuild-evidence.md).

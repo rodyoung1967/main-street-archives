@@ -1541,6 +1541,7 @@ evidence:
       - Conflicting Eugene/Morning Register damage estimates and scrambled owner/operator names remain separate and are not silently harmonized with the local report.
     confidence: Very High for visually verified local-report facts; exact modern storefront, S. Wolf identity, land-versus-improvement ownership, and pool-hall operator unresolved.
     related_sources:
+      - S-435
       - S-117
     related_people:
       - P-035
@@ -2659,9 +2660,10 @@ evidence:
     claims:
       - The visually verified 25 December 1913 Courier says the Chicago clothing store on Main Street south of the postoffice was gutted by fire and explicitly says the building was owned by George Harding.
       - The fire article itself does not print 505 Main; independent exact Chicago Store advertising at 505 Main supports a strong cross-source 505 mapping, not deed-level proof.
+      - "The December 21, 1913 Morning Enterprise describes the Chicago Clothing Store fire in George A. Harding’s Main Street business block. It says the building was gutted and reports one building destroyed; the continuation says firefighters pulled down the top, exposing the rafters and upper timbers. The Oregon Daily Journal corroborates destruction of the store and names Harding as building owner. Neither prints the number; independent Chicago Store ads support the 505 address. Neither establishes complete demolition, replacement construction or continuity with the present building."
       - The evidence does not establish surviving-building continuity or the legal land description.
     confidence: Very High for the visually verified fire/report/building-owner wording; Strong inference for the 505 mapping; legal title and surviving-building continuity unresolved.
-    related_sources: [S-192, S-032]
+    related_sources: [S-192, S-032, S-431, S-432, S-433]
     related_people: [P-001]
     related_businesses: [BUS-011]
     related_buildings: [B-002]
@@ -6010,3 +6012,24 @@ evidence:
     related_sources: [S-034, S-429, S-430]
     related_businesses: [BUS-120]
     repository_file: evidence/source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md
+
+  - id: E-393
+    name: Harding frame-building roof permit denied, January 1914
+    type: Primary newspaper council report, visually verified
+    claims:
+      - "The January 8, 1914 Oregon City Courier reports that the council rejected, for the second time, a permit for a new roof on George A. Harding’s recently fire-damaged frame building on Main Street, under the ordinance barring frame buildings within the fire limits. Owner, timing, location and roof damage strongly link it to the Chicago Store fire at the site inferred as 505. The article gives no number and no subsequent demolition, construction or occupancy date."
+    confidence: Direct for the denial and owner as reported; strong cross-source inference for address; later work unresolved.
+    related_sources: [S-434]
+    related_people: [P-001]
+    related_buildings: [B-002]
+    repository_file: evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md
+
+  - id: E-394
+    name: H. P. Brightbill advertised at 503 Main in February 1906
+    type: Primary newspaper advertisement, visually verified
+    claims:
+      - "A visually verified maple-syrup advertisement prints H. P. Brightbill at 503 Main Street, moving the earliest currently recovered exact-address anchor for this storefront from 1908 back to February 1906. It does not date the surviving structure, establish ownership, or date establishment of the street-numbering program."
+    confidence: Direct for the printed name and address.
+    related_sources: [S-436]
+    related_buildings: [B-001]
+    repository_file: evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md

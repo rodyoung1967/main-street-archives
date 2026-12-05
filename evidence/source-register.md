@@ -3785,3 +3785,27 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-430 — Morning Oregonian, February 21, 1921, page 13
 
 **VISUALLY VERIFIED.** [Original page PDF](https://oregonnews.uoregon.edu/lccn/sn83025138/1921-02-21/ed-1/seq-13.pdf). Repository PDF: `newspapers/morning-oregonian/1921-02-21-page-13.pdf`. SHA-256: `39c41867bfa06f6c61fe494160ff3a1e807f72bab50dc639147dc9b9fa5748b8`. Related evidence: `E-392`. Estate-sale classified prints a pool hall at 513 Main Street, Oregon City; opening date and ownership chain not stated.
+
+## S-431 — Morning Enterprise, December 21, 1913, page 3
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063701/1913-12-21/ed-1/seq-3.pdf); repository PDF `newspapers/morning-enterprise/1913-12-21-page-3-harding-fire.pdf`; SHA-256 `76593cf8805298cc3c0a64636f15dd7e4edaa9f458f0ffb14274a8d71bfab8ba`. Related evidence: `E-171`. Names George A. Harding’s business block and describes the Chicago Clothing Store fire, gutted building and one building destroyed.
+
+## S-432 — Morning Enterprise, December 21, 1913, page 10
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063701/1913-12-21/ed-1/seq-10.pdf); repository PDF `newspapers/morning-enterprise/1913-12-21-page-10-harding-fire-continuation.pdf`; SHA-256 `b19199a9cb3f05aea672cc47b9b7b4e7e97c0f68f01223f6231d89788b016a03`. Related evidence: `E-171`. Continuation describes firefighters pulling down the top, exposing rafters and upper timbers.
+
+## S-433 — Oregon Daily Journal, December 21, 1913, page 8
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn85042444/1913-12-21/ed-1/seq-8.pdf); repository PDF `newspapers/oregon-daily-journal/1913-12-21-page-8-chicago-store-fire.pdf`; SHA-256 `2a84cfc4c61ecf4a6a5a758f4c5dbcd9f39e399d136fd9623b526b95bdedacc1`. Related evidence: `E-171`. Reports the Chicago Clothing Company store destroyed and identifies George Harding as owner of the unnumbered Main Street building.
+
+## S-434 — Oregon City Courier, January 8, 1914, page 10
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063698/1914-01-08/ed-1/seq-10.pdf); repository PDF `newspapers/oregon-city-courier/1914-01-08-page-10-harding-roof-permit.pdf`; SHA-256 `463f5b1f59fcc45f13c7dd730316e1ca6aa21ed1a1a219278e01fb07918ab11e`. Related evidence: `E-393`. Council turned down a permit for a new roof for the second time under the fire-limits ordinance; George A. Harding named as owner.
+
+## S-435 — Medford Mail Tribune, July 18, 1922, page 1
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn97071090/1922-07-18/ed-1/seq-1.pdf); repository PDF `newspapers/medford-mail-tribune/1922-07-18-page-1-oregon-city-fire.pdf`; SHA-256 `85f39ed6ec6b8f8835b8c1d2f2defd6a4294f740a2d35d0245269d745ddd508f`. Related evidence: `E-103`. Same-day regional news brief reports destruction of named businesses but gives no storefront number or pool-hall detail. Do not count repeated wire reports as independent address evidence.
+
+## S-436 — Oregon City Enterprise, February 9, 1906, page 4
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1906-02-09/ed-1/seq-4.pdf); repository PDF `newspapers/oregon-city-enterprise/1906-02-09-page-4-brightbill-503-main.pdf`; SHA-256 `c287b88d59c415f87c2256957f7f921f11fe91f909ade61a351f8fcaf2289998`. Related evidence: `E-394`. Brightbill maple-syrup advertisement.

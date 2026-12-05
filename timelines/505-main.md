@@ -13,7 +13,8 @@ Address record: [`B-002`](../buildings/505-main.md). See [master](../timeline.md
 | 1880 / 1880s | George Harding Drug Store photo cataloged by CCHS at **505 Main**. | Retrospective address metadata; no number visible in early photo. |
 | 1910 | Young's Secondhand Store photo visibly shows **505**. | Direct visual address/business. |
 | 31 Mar.–Apr. 1911; Jan. 1913 | **Chicago Store, 505 Main**. | Exact primary. |
-| 20 Dec. 1913 | Chicago Store on Main south of post office gutted; report says **building owned by George Harding**. | Strong cross-source match to documented 505 premises; article itself omits number. |
+| 20 Dec. 1913 | Chicago Store in George Harding’s Main Street building gutted; firefighters pulled down its top. | Detailed contemporary coverage; strong inference for 505, no proven complete demolition or rebuild. `E-171`. |
+| By 8 Jan. 1914 | Council twice denied a new roof for Harding’s recently fire-damaged frame building. | Direct action as reported; inferred match to 505; no subsequent construction date. `E-393`. |
 | 20 Sep.; 10/24 Oct. 1918 | **Wolf & Miller at 505 Main**, clothing/shoes/shoe repair. | Exact visually verified; 31 Oct answer-key conflict prints 503. |
 | 2/4 Jun. 1920 | **A. Leland** permitted pool hall at **505½ Main**. | Exact visually verified report; 505½ arrangement remains unresolved. |
 | Apr. 1921–30 Jun. 1922 | **Dr. Harvey Freeze at 505½ Main**, moving to Masonic Building after 1 July 1922. | Named ads print 505½ Main in April through November 1921, including October 21 and November 4, 11 and 18 (`E-028` / `S-035`). |

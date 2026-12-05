@@ -1588,3 +1588,9 @@ Verified and preserved two Albany printings for E-039 and two Portland newspaper
 ## December 4, 2026 — March retry and April 1920 audit
 
 All 30 outstanding March scans retried without recovery; all 40 April PDFs attempted, four originals visually reviewed (Apr 2 p3/p6, Apr 23 p3, Apr 30 p7), 36 gaps MF-084. April 9 p1 current OCR and two prior Dollar OCR leads preserved separately. Annual 62/424 exposed images; 362 uninspected. No new numbered premises fact. Next May 7 p1 with MF-082/MF-083/MF-084 open. [Checkpoint](../evidence/source-captures/2026-12-04-1920-march-april-recovery-review.md).
+
+### December 5, 2026 | 503/505 demolition and rebuild investigation
+
+Recovered five original newspaper pages, including a detailed December 1913 fire report and January 1914 roof-permit denial. Compared against 1911/1925/1950 original Sanborn sheets, local July 1922 reporting, the frontage photographs and existing assessment/deed routes. No exact rebuild date established and no annual closeout changed. [Source capture](../evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md).
+
+The same structural investigation additionally recovered the exact-address H. P. Brightbill advertisement of February 9, 1906, preserved as `S-436` / `E-394`; it dates the storefront address, not the surviving construction.

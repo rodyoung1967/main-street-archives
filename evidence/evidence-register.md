@@ -756,6 +756,8 @@ Related record: `evidence/E-103-1922-fifth-main-fire-origin.md`
 Claims: The visually verified *Banner-Courier* page says the fire began in a vacant Main Street storeroom formerly occupied by Alex Schieremann as a tailor shop; names **S. Wolf of Portland** as owner of the ignition building; and says a pool hall adjoined the former tailor premises. It separately identifies the Oregon City Laundry, May & Washburn garage, Fifth Street Restaurant, Gilbert Miller shoe-repair shop, and Ketchner home/confectionery among the affected cluster, with a separate same-page item placing Ketchner's confectionery next to the laundry. The source does not print a street number for the ignition room or pool hall and therefore does not establish 501, 503, or 505.
 Confidence: Very High for the visually verified local report's origin, former use, owner wording, adjacency and named damage cluster; Unresolved for the exact modern storefront, S. Wolf's full identity, land-versus-improvement ownership, and the pool hall's operator.
 
+December 5, 2026 addendum: `S-435`, a visually verified same-day Medford regional report, confirms reported business losses but gives no numbered address or surviving pool-hall detail. It does not independently establish the address reconstruction.
+
 ## E-104 — 501 Main Liquor-Premises Sequence, 1912–1913
 Type: Primary newspaper liquor-license location evidence; direct visual inspection
 Dates: 19 March 1912 and 3 October 1913
@@ -1498,9 +1500,10 @@ Confidence: Very High for the printed 514 address and 1921 succession statement;
 
 ## E-171 — Chicago Store fire and George Harding building ownership, December 1913
 Type: Primary newspaper fire report plus exact-address cross-source comparison  
-Sources: `S-192`, `S-032`  
+Sources: `S-192`, `S-032`, `S-431`, `S-432`, `S-433`  
 Claims: The visually verified 25 December 1913 *Oregon City Courier* front page reports that the Chicago clothing store on Main Street south of the postoffice was gutted by fire and explicitly states that **the building was owned by George Harding**. The fire report itself does not print 505 Main. Independent exact-address Chicago Store advertising at **505 Main** in 1911 and January 1913 supports a **strong cross-source inference** that the reported burned Chicago Store premises were the documented 505 Main premises. This is not deed-level fee-title proof and does not establish continuity with the surviving 505 building.  
 Confidence: **Very High** for visually verified fire/report/building-owner wording; **Strong inference** for the 505 mapping; property legal description and surviving-building continuity unresolved.  
+The December 21, 1913 Morning Enterprise describes the Chicago Clothing Store fire in George A. Harding’s Main Street business block. It says the building was gutted and reports one building destroyed; the continuation says firefighters pulled down the top, exposing the rafters and upper timbers. The Oregon Daily Journal corroborates destruction of the store and names Harding as building owner. Neither prints the number; independent Chicago Store ads support the 505 address. Neither establishes complete demolition, replacement construction or continuity with the present building.  
 Related record: `evidence/E-171-1913-chicago-store-fire-george-harding.md`
 
 ## E-172 — JAGERS advertised at 503 Main, 18 October 1940
@@ -3988,3 +3991,11 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 ## E-392 — Home Restaurant and the pool hall at 513 Main
 
 **DOCUMENTED / DIRECT** for the 1918 and 1921 printed address, **STRONG CROSS-SOURCE INFERENCE** for 513 as the 1920 conversion site. The October 10, 1918 Oregon City Courier p. 4 prints Home Restaurant at 513 Main (S-034). The January 30, 1920 Oregon Daily Journal (S-429) reports that the restaurant relinquished its Main Street lease to J. Rohrberg, who intended to move his pool hall in; it gives no number. The February 21, 1921 Morning Oregonian classified (S-430) offers an estate pool hall at 513 Main, Oregon City. Together these strongly support 513 as the 1920 conversion site, but do not establish opening date, licensee, uninterrupted use, shared ownership, or a link to 503 or 505. [Capture](source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md).
+
+## E-393 — Harding frame-building roof permit denied, January 1914
+
+**VISUALLY VERIFIED / DIRECT** for the municipality’s reported action; **STRONG CROSS-SOURCE INFERENCE** for the match to the 505 fire. `S-434`; compare `E-171`. The January 8, 1914 Oregon City Courier reports that the council rejected, for the second time, a permit for a new roof on George A. Harding’s recently fire-damaged frame building on Main Street, under the ordinance barring frame buildings within the fire limits. Owner, timing, location and roof damage strongly link it to the Chicago Store fire at the site inferred as 505. The article gives no number and no subsequent demolition, construction or occupancy date. [Capture](source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md).
+
+## E-394 — H. P. Brightbill advertised at 503 Main in February 1906
+
+**DOCUMENTED / DIRECT; VISUALLY VERIFIED.** `S-436`; compare the later `E-042`. A visually verified maple-syrup advertisement prints H. P. Brightbill at 503 Main Street, moving the earliest currently recovered exact-address anchor for this storefront from 1908 back to February 1906. It does not date the surviving structure, establish ownership, or date establishment of the street-numbering program.

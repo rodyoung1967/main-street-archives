@@ -81,3 +81,5 @@ Do not merge business ownership, operation, tenancy and real-estate ownership. I
 6. Map Gates's two replacement ground-floor storerooms to later numbered addresses without assuming the correspondence.
 
 This timeline changes the historical-location evidence state; it does **not** change the annual 1922 research status, which remains **IN PROGRESS** until `RESEARCH-STANDARD.md` closeout requirements are satisfied.
+
+**December 2026 cross-check:** A [same-day Medford report](../newspapers/medford-mail-tribune/1922-07-18-page-1-oregon-city-fire.pdf) reports the business losses without numbered addresses or a pool-hall detail. It is not independent support for exact storefront attribution. See [503/505 structural evidence](../evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md) for the conditional 503 replacement bracket and the separate 1913 fire at likely 505.
