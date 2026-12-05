@@ -773,3 +773,7 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 Search subsequent issues for Rohrer, Bell, Home Restaurant, billiards/pool, license/opening ads, and exact street number; no assumption of identity with Dollar or 505. Feb 13 p5 reinspection of E-135/S-150 confirms Dollar's block-level location, not new independent corroboration. Feb 13 p7 Bank of Oregon City building listings support following January 30 OCR office-tenant lead. Feb 6 p7 Sixth/Main garage proposal and Feb 13 p1 Eighth/Main sale are geographic controls, not 503/505 evidence. Retry January MF-082 using issue navigation to page HTML and linked PDF, successful in February.
 
 March 19 1920 Enterprise p7 prior stored OCR discovery reports a James Wood bail forfeiture for alleged intoxication/fighting in an unnamed city pool room, and separately lists Gilbert Miller $1.95 among county expenditures. No target premises, identity bridge or association proven. Original scan and current OCR URL unavailable; OCR/TEXT ONLY, MF-083. [Recovery checkpoint](source-captures/2026-12-04-1920-march-recovery-checkpoint.md).
+
+### 513 Main: Home Restaurant lease and pool-hall follow-up
+
+With E-392 placing the restaurant at 513 in 1918 and an estate pool hall at 513 in 1921, look for a 1920 opening advertisement, pool-hall license, and the probate file. Compare Rohrberg, Rohrer and the classified administrator spelling as separate strings; do not merge them by name alone. [Capture](source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md).

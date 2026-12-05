@@ -1580,3 +1580,7 @@ All 24 outstanding January individual PDFs attempted and failed; representative 
 ## December 4, 2026 — February and March 1920 audit reconciliation
 
 February commit a068f2b8 records 32/32 visually reviewed and Home Restaurant E-391/S-426. Correct next issue March 5. March 26 p6 indexed PDF rendered and inspected; March 12 p4 already certified. 30 other March images remain uninspected after direct and alternate retrieval attempts. MF-083, prior OCR March 19 p7 unlocated pool-room incident; no new target fact. Annual 58/424 exposed images, 366 uninspected. Next April 2 p1, with January and March recovery open. [Checkpoint](../evidence/source-captures/2026-12-04-1920-march-recovery-checkpoint.md).
+
+### December 5, 2026: targeted 505 and 513 Main source recovery
+
+Verified and preserved two Albany printings for E-039 and two Portland newspaper pages for E-392. Reused the already preserved October 1918 Courier page for 513 Main. No new named operator, entity merge, property transfer, annual coverage credit or closeout. Directory and license lookup for 9179 remain open; no outside request sent.

@@ -87,3 +87,14 @@ Until a source creates the bridge, preserve **Well's Recreation (1953 official-s
 ## Cross-record propagation audit
 
 This visual review changes a source transcription and strengthens `E-039`; it does **not** create a new proprietor, business name, business-transfer date, building-owner fact, or real-estate transaction. The 505 timeline, business timeline, source/evidence registers, YAML evidence/source records, 1953/1960 directory leads, and Enterprise Courier retrieval plan are synchronized. No new person/business ID or crosswalk relationship is warranted.
+
+## Albany repeat printings
+
+**December 5, 2026 — VISUALLY VERIFIED.** The November 19 and 21 Albany Democrat-Herald scans (S-427 and S-428) repeat the classified and confirm 9179 and 505 Main Street; neither names the advertiser. The three printings are one underlying advertisement, not independent proof of ownership or a sale. The Albany OCR misreads the street number and some copies misread the telephone number; the printed images control.
+
+- S-427: [original PDF](https://oregonnews.uoregon.edu/lccn/sn96088460/1955-11-19/ed-1/seq-10.pdf) · [archive copy](../../newspapers/albany-democrat-herald/1955-11-19-image-10.pdf).
+- S-428: [original PDF](https://oregonnews.uoregon.edu/lccn/sn96088460/1955-11-21/ed-1/seq-16.pdf) · [archive copy](../../newspapers/albany-democrat-herald/1955-11-21-image-16.pdf).
+
+The additional dates change the documented advertising span, not the occupancy or ownership chain. Keep the 9179 directory lookup and independent license research open (MF-056/MF-057).
+
+**MF-056, December 5, 2026 — Oregon City Public Library lead.** A visually checked 2004 Oregon Inventory of Historic Properties survey bibliography ([public packet, PDF page 227](https://mccmeetings.blob.core.usgovcloudapi.net/oregoncity-pubu/MEET-Packet-c847e1c65ec84eaca184d984314bbe5b.pdf#page=227)) reports city directories and telephone books at Oregon City Public Library, including 1953 and 1958 in a combined list. This is a historical custody lead, not a current holdings confirmation, not proof that either year is a telephone book, and not a 1955 listing. Ask staff to identify the titles/editions and check any local book covering November 1955; do not infer the subscriber from a different year.

@@ -23,3 +23,5 @@ Combined with the visually verified 2000 SHPO form (`S-284` / `E-257`) stating t
 This does **not** identify the 1960 proprietor or liquor licensee, prove uninterrupted operation from 1953, or establish the exact formal 1960 trade-name punctuation/spelling. The underlying 1953 directory page remains unrecovered.
 
 The next exact later business-name anchor is **505 Tavern on 11 November 1965** (`E-029`). The Wells→505 Tavern business-name/operator transition therefore remains unresolved within the post-1960 / by-November-1965 interval.
+
+The [November 19–21, 1955 classified printings](../evidence/source-captures/1955-11-20-505-main-beer-pool-sale-ad-original-ocr.md) confirm a beer-and-pool business was offered at 505, but none identifies it by trade name or ties its advertiser to the 1953 directory listing.

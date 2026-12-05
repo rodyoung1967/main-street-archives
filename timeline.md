@@ -886,3 +886,7 @@ January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hu
 February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J. Rohrer, who intended to close the restaurant and reopen it as a billiard parlor. The address, actual conversion/opening, and relationship of J. D. Bell to Mrs A. J. Bell (January 2 report) are unresolved. No 503/505 attribution. E-391/S-426; BUS-120; P-418/P-419.
 
 February 13 p5: Clem Dollar's pool hall Main between Fifth and Sixth, reinspection of E-135/S-150; no numbered locator. [February capture](evidence/source-captures/2026-12-04-1920-february-visual-review.md).
+
+### Additional dated evidence: November 19–21, 1955, 505 Main
+
+The same unnamed beer-and-pool sale offering ran in Albany and Eugene with the contact 9179. See the [505 Main timeline](timelines/505-main.md) and [newspaper capture](evidence/source-captures/1955-11-20-505-main-beer-pool-sale-ad-original-ocr.md).

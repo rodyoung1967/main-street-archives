@@ -123,3 +123,5 @@ December 2 p3 and December 9 p6, 1921, signed advertisements visually confirm Dr
 
 
 December 16, 23 and 30, 1921 p3, signed Freeze ads visually confirm **505½ Main opposite the post office** through the final weekly issue (E-028/S-035). [Year-end capture](../evidence/source-captures/2026-12-04-1921-enterprise-year-end-review.md).
+
+**1955 classified publication dates:** The beer-and-pool offering at this address was printed on November 19, 20 and 21; the Albany and Eugene copies give 9179 but do not name the advertiser, licensee, or buyer. See [source capture](../evidence/source-captures/1955-11-20-505-main-beer-pool-sale-ad-original-ocr.md).

@@ -3325,3 +3325,33 @@ sources:
     url: https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-5.pdf
     related_evidence: [E-390]
     notes: Original PDF render inspected; local binary unavailable.
+
+  - id: S-427
+    name: "Albany Democrat-Herald, November 19, 1955, image 10"
+    url: https://oregonnews.uoregon.edu/lccn/sn96088460/1955-11-19/ed-1/seq-10.pdf
+    related_evidence: [E-039]
+    notes: "Same unnamed beer-and-pool classified as S-037; contact 9179 and 505 Main visually verified. Original PDF: newspapers/albany-democrat-herald/1955-11-19-image-10.pdf; SHA-256: 788d50d22ce909beeb9398cdf28333f65751d790e67f55d77d898725716a7999."
+
+  - id: S-428
+    name: "Albany Democrat-Herald, November 21, 1955, image 16"
+    url: https://oregonnews.uoregon.edu/lccn/sn96088460/1955-11-21/ed-1/seq-16.pdf
+    related_evidence: [E-039]
+    notes: "Same unnamed beer-and-pool classified as S-037; contact 9179 and 505 Main visually verified. Original PDF: newspapers/albany-democrat-herald/1955-11-21-image-16.pdf; SHA-256: ca566d20e7e0547f101bb8f1113a0a4e79aa12400d6ab574de808e04a7aa24c0."
+
+  - id: S-429
+    name: "Oregon Daily Journal, January 30, 1920, page 15"
+    url: https://oregonnews.uoregon.edu/lccn/sn85042444/1920-01-30/ed-1/seq-15.pdf
+    related_evidence: [E-392]
+    notes: "Old Eating Place Goes names J. Rohrberg and reports the Home Restaurant lease and intended move; no exact address. Original PDF: newspapers/oregon-daily-journal/1920-01-30-page-15.pdf; SHA-256: 006550cd7376fd0ca5d0f8db2c126fe6c273b255f8053f27ab839f1b95721143."
+
+  - id: S-430
+    name: "Morning Oregonian, February 21, 1921, page 13"
+    url: https://oregonnews.uoregon.edu/lccn/sn83025138/1921-02-21/ed-1/seq-13.pdf
+    related_evidence: [E-392]
+    notes: "Estate-sale classified prints a pool hall at 513 Main Street, Oregon City; opening date and ownership chain not stated. Original PDF: newspapers/morning-oregonian/1921-02-21-page-13.pdf; SHA-256: 39c41867bfa06f6c61fe494160ff3a1e807f72bab50dc639147dc9b9fa5748b8."
+
+  - id: S-426
+    name: Oregon City Enterprise, February 6, 1920, page 5
+    url: https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-5.pdf
+    related_evidence: [E-391]
+    notes: Existing visually verified Home Restaurant sale and intended billiard parlor report; local source bytes not retained.

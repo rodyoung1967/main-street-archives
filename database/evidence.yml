@@ -714,9 +714,12 @@ evidence:
     claims:
       - November 20 1955 Eugene Register-Guard offered a beer-and-pool tavern for sale with inquiries to 505 Main Street, Oregon City.
       - Original page visual review confirms the advertisement printed contact phone 9179; OCR 0179 and earlier working 6179 readings are superseded.
-    confidence: Very High for a beer/pool tavern at the address in 1955.
+      - "The November 19 and 21 Albany Democrat-Herald scans (S-427 and S-428) repeat the classified and confirm 9179 and 505 Main Street; neither names the advertiser. The three printings are one underlying advertisement, not independent proof of ownership or a sale."
+    confidence: Very High for a beer/pool tavern advertised at the address in 1955; advertiser and subscriber unidentified.
     related_sources:
       - S-037
+      - S-427
+      - S-428
     related_buildings:
       - B-002
 
@@ -5987,3 +5990,23 @@ evidence:
     related_businesses: [BUS-120]
     related_people: [P-416, P-417]
     repository_file: evidence/source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md
+
+  - id: E-391
+    name: Home Restaurant sale and intended billiard-parlor conversion
+    type: Primary newspaper report, visually verified
+    claims:
+    - February 6, 1920 Enterprise reports a Home Restaurant sale by J. D. Bell to J. Rohrer and an intended billiard-parlor conversion; the article itself does not give a street number or confirm opening.
+    confidence: High for the report, not for the completed conversion.
+    related_sources: [S-426]
+    related_businesses: [BUS-120]
+    related_people: [P-418, P-419]
+
+  - id: E-392
+    name: Home Restaurant and the pool hall at 513 Main
+    type: Visually verified primary newspaper evidence
+    claims:
+    - "The October 10, 1918 Oregon City Courier p. 4 prints Home Restaurant at 513 Main (S-034). The January 30, 1920 Oregon Daily Journal (S-429) reports that the restaurant relinquished its Main Street lease to J. Rohrberg, who intended to move his pool hall in; it gives no number. The February 21, 1921 Morning Oregonian classified (S-430) offers an estate pool hall at 513 Main, Oregon City. Together these strongly support 513 as the 1920 conversion site, but do not establish opening date, licensee, uninterrupted use, shared ownership, or a link to 503 or 505."
+    confidence: Direct for dated addresses; strong cross-source inference for conversion site.
+    related_sources: [S-034, S-429, S-430]
+    related_businesses: [BUS-120]
+    repository_file: evidence/source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md

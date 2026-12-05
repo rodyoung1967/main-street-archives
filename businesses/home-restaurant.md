@@ -4,6 +4,8 @@ January 2, 1920 Enterprise p5 reports Mrs A. J. Bell, head cook for five years, 
 
 Related people P-416/P-417. [Capture](../evidence/source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).
 
-February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J. Rohrer, who intended to close the restaurant and reopen it as a billiard parlor. The address, actual conversion/opening, and relationship of J. D. Bell to Mrs A. J. Bell (January 2 report) are unresolved. No 503/505 attribution. E-391/S-426; BUS-120; P-418/P-419.
+February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J. Rohrer, who intended to close the restaurant and reopen it as a billiard parlor. The February report gives no number. The actual conversion/opening date and the relationship of J. D. Bell to Mrs A. J. Bell (January 2 report) are unresolved. No 503/505 attribution. E-391/S-426; BUS-120; P-418/P-419.
 
 [February source capture](../evidence/source-captures/2026-12-04-1920-february-visual-review.md).
+
+The October 10, 1918 Oregon City Courier p. 4 prints Home Restaurant at 513 Main (S-034). The January 30, 1920 Oregon Daily Journal (S-429) reports that the restaurant relinquished its Main Street lease to J. Rohrberg, who intended to move his pool hall in; it gives no number. The February 21, 1921 Morning Oregonian classified (S-430) offers an estate pool hall at 513 Main, Oregon City. Together these strongly support 513 as the 1920 conversion site, but do not establish opening date, licensee, uninterrupted use, shared ownership, or a link to 503 or 505. [Source capture](../evidence/source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md).

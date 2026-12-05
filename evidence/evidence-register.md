@@ -276,10 +276,12 @@ Confidence: High as direct family correction for address, sequence, and estate s
 
 ## E-039 — 1955 Beer-and-Pool Tavern Classified, 505 Main
 Type: Primary newspaper classified  
-Sources: `S-037`  
+Sources: `S-037`, `S-427`, `S-428`  
 Claims: 20 November 1955 Eugene Register-Guard offered a long-established beer-and-pool tavern for sale, inquiries to 505 Main Street, Oregon City. No trade name or owner in the ad.  
 Confidence: Very High for a beer/pool tavern at the address in 1955.
 Visual verification (7 Sep. 2026): Original `S-037` JP2 inspected; the classified prints contact phone **9179**. University OCR `0179` and earlier working `6179` are superseded. Seller/subscriber identity remains unresolved.
+
+**December 5, 2026 addendum — VISUALLY VERIFIED.** The November 19 and 21 Albany Democrat-Herald scans (S-427 and S-428) repeat the classified and confirm 9179 and 505 Main Street; neither names the advertiser. The three printings are one underlying advertisement, not independent proof of ownership or a sale. [Source capture](source-captures/1955-11-20-505-main-beer-pool-sale-ad-original-ocr.md#albany-repeat-printings).
 
 ## E-040 — Historical Society Edition v5 Working Narrative
 Type: Project synthesis / working history  
@@ -3977,8 +3979,12 @@ Confidence: Very High for the printed locality, business description and lunch-c
 
 **DOCUMENTED / DIRECT. VISUALLY VERIFIED.** S-425; BUS-120/P-416/P-417. January 2 1920 p5 reports Mrs A. J. Bell bought the Home Restaurant business from Mr. Simmons (first initial uncertain, middle A.) after five years as its head cook and immediately took over. No street locator or building-title claim; not Depot Restaurant and no target address. [Capture](source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).
 
-### E-391 — Home Restaurant sale and intended billiard-parlor conversion
+## E-391 — Home Restaurant sale and intended billiard-parlor conversion
 
 February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J. Rohrer, who intended to close the restaurant and reopen it as a billiard parlor. The address, actual conversion/opening, and relationship of J. D. Bell to Mrs A. J. Bell (January 2 report) are unresolved. No 503/505 attribution. E-391/S-426; BUS-120; P-418/P-419.
 
 **VISUALLY VERIFIED** for the report, not for completion of the conversion. [Source capture](source-captures/2026-12-04-1920-february-visual-review.md).
+
+## E-392 — Home Restaurant and the pool hall at 513 Main
+
+**DOCUMENTED / DIRECT** for the 1918 and 1921 printed address, **STRONG CROSS-SOURCE INFERENCE** for 513 as the 1920 conversion site. The October 10, 1918 Oregon City Courier p. 4 prints Home Restaurant at 513 Main (S-034). The January 30, 1920 Oregon Daily Journal (S-429) reports that the restaurant relinquished its Main Street lease to J. Rohrberg, who intended to move his pool hall in; it gives no number. The February 21, 1921 Morning Oregonian classified (S-430) offers an estate pool hall at 513 Main, Oregon City. Together these strongly support 513 as the 1920 conversion site, but do not establish opening date, licensee, uninterrupted use, shared ownership, or a link to 503 or 505. [Capture](source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md).

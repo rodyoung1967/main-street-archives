@@ -1157,3 +1157,6 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 
 - E-391 / S-426 → BUS-120 / P-418 / P-419; compare E-390/S-425/P-416, identity unresolved.
 - E-135 / S-150 → February 13 p5 reinspection, no new independent source or address.
+
+- E-039 / S-037, S-427, S-428 → B-002: single 505 Main classified, three verified dates; seller unidentified.
+- E-392 / S-034, S-429, S-430 → BUS-120: dated 513 Main evidence and inferred conversion site, no 503/505 attribution.

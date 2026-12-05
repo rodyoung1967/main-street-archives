@@ -176,7 +176,7 @@ Notes: Official secondary construction interpretation and directory synthesis. T
 Source/location: https://oregonnews.uoregon.edu/lccn/sn00063698/1918-10-10/ed-1/seq-4/
 Repository PDF: `newspapers/oregon-city-courier/1918-10-10-page-4-wolf-miller-505-main.pdf`
 Original uploaded filenames reconciled to this same page include `505 Main (Wolf & Miller) Oregon City courier., October 10, 1918, Page 4, Image 4.pdf` and `Main Street Addresseas Oregon City courier., October 10, 1918, Page 4, Image 4.pdf`.
-Related evidence: `E-027`; cross-reference `E-166`, `E-167`, `E-170`
+Related evidence: `E-027`, `E-392`; cross-reference `E-166`, `E-167`, `E-170`
 Notes: The visually verified page directly prints **Wolf & Miller, 505 Main** in the shoe/clothing and shoe-repair feature. The same `Who's Who in Oregon City` page also directly prints **A. A. Mundin, 514 Main** in its new/second-hand furniture entry; that 514 reading is reused by `E-170` and independently corroborated by the 20 May 1921 `A. A. Munden` / Witham article. The separate 31 October 1918 answer key prints Wolf & Miller at 503 Main, and the separate 24 October business directory has an unresolved `MUNDEN, A. A., 614 Main` reading; neither conflict is silently corrected. Exact steward-upload PDF preserved, SHA-256 `bbed6092aa4743f7e86286c4c25f03544648bc1e523bf5d5da557d487af302c0`.
 
 ## S-035 — Dr. Freeze Eye Specialist advertisements, 1921-1922
@@ -3766,6 +3766,22 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 
 **VISUALLY VERIFIED.** https://oregonnews.uoregon.edu/lccn/sn00063700/1920-01-02/ed-1/seq-5.pdf. E-390. Render inspected; local binary/hash unavailable; Simmons first initial uncertain.
 
-### S-426 — Oregon City Enterprise, February 6, 1920, page 5
+## S-426 — Oregon City Enterprise, February 6, 1920, page 5
 
 [Original page scan](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-02-06/ed-1/seq-5.pdf). VISUALLY VERIFIED December 4, 2026. Home Restaurant sale and intended billiard parlor; E-391. Local source bytes/checksum not retained. [Capture](source-captures/2026-12-04-1920-february-visual-review.md).
+
+## S-427 — Albany Democrat-Herald, November 19, 1955, image 10
+
+**VISUALLY VERIFIED.** [Original page PDF](https://oregonnews.uoregon.edu/lccn/sn96088460/1955-11-19/ed-1/seq-10.pdf). Repository PDF: `newspapers/albany-democrat-herald/1955-11-19-image-10.pdf`. SHA-256: `788d50d22ce909beeb9398cdf28333f65751d790e67f55d77d898725716a7999`. Related evidence: `E-039`. Same unnamed beer-and-pool classified as S-037; contact 9179 and 505 Main visually verified.
+
+## S-428 — Albany Democrat-Herald, November 21, 1955, image 16
+
+**VISUALLY VERIFIED.** [Original page PDF](https://oregonnews.uoregon.edu/lccn/sn96088460/1955-11-21/ed-1/seq-16.pdf). Repository PDF: `newspapers/albany-democrat-herald/1955-11-21-image-16.pdf`. SHA-256: `ca566d20e7e0547f101bb8f1113a0a4e79aa12400d6ab574de808e04a7aa24c0`. Related evidence: `E-039`. Same unnamed beer-and-pool classified as S-037; contact 9179 and 505 Main visually verified.
+
+## S-429 — Oregon Daily Journal, January 30, 1920, page 15
+
+**VISUALLY VERIFIED.** [Original page PDF](https://oregonnews.uoregon.edu/lccn/sn85042444/1920-01-30/ed-1/seq-15.pdf). Repository PDF: `newspapers/oregon-daily-journal/1920-01-30-page-15.pdf`. SHA-256: `006550cd7376fd0ca5d0f8db2c126fe6c273b255f8053f27ab839f1b95721143`. Related evidence: `E-392`. Old Eating Place Goes names J. Rohrberg and reports the Home Restaurant lease and intended move; no exact address.
+
+## S-430 — Morning Oregonian, February 21, 1921, page 13
+
+**VISUALLY VERIFIED.** [Original page PDF](https://oregonnews.uoregon.edu/lccn/sn83025138/1921-02-21/ed-1/seq-13.pdf). Repository PDF: `newspapers/morning-oregonian/1921-02-21-page-13.pdf`. SHA-256: `39c41867bfa06f6c61fe494160ff3a1e807f72bab50dc639147dc9b9fa5748b8`. Related evidence: `E-392`. Estate-sale classified prints a pool hall at 513 Main Street, Oregon City; opening date and ownership chain not stated.

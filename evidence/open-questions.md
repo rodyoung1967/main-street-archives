@@ -420,4 +420,4 @@ The online pass is complete. Exact 503/505 occupants and building continuity rem
 
 ### Home Restaurant / billiard parlor (E-391/S-426)
 
-Where was BUS-120? Was J. Rohrer's intended conversion completed and licensed? How does J. D. Bell relate to Mrs A. J. Bell in E-390/S-425? Do not conflate with Dollar's pool hall or 505 without address evidence.
+The October 1918 address of BUS-120 is documented as 513 Main (E-392). Was the inferred 1920 conversion at 513 completed and licensed, and when did it open? How does J. D. Bell relate to Mrs A. J. Bell in E-390/S-425? Do not conflate with Dollar's pool hall or 505 without address evidence.

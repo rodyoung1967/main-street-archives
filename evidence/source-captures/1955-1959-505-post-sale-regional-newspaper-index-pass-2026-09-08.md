@@ -78,3 +78,5 @@ The highest-value unresolved post-sale sources remain:
 6. the local **Enterprise Courier** microfilm for 1955–1959, which remains a separate offline/manual route.
 
 No institutional request was sent and no fee or purchase was authorized during this pass.
+
+**December 5, 2026 addendum:** The earlier repeat-ad no-hit is superseded by original Albany Democrat-Herald printings on November 19 and 21; see [verified repeats](1955-11-20-505-main-beer-pool-sale-ad-original-ocr.md#albany-repeat-printings). The seller, buyer and liquor-license findings remain unchanged.

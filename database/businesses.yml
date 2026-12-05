@@ -1549,9 +1549,9 @@ businesses:
 
   - id: BUS-120
     name: Home Restaurant
-    address: Oregon City, exact address unresolved
+    address: 513 Main Street, Oregon City (documented October 1918)
     repository_file: businesses/home-restaurant.md
-    notes: Business transfers reported January 2 and February 6 1920; planned billiard parlor conversion, completion and address unresolved; no property title established.
+    notes: Business transfers reported January 2 and February 6 1920; planned billiard parlor conversion, opening date unresolved; 513 Main strongly supported as conversion site; no property title established.
     related_people: [P-416, P-417, P-418, P-419]
-    related_evidence: [E-390, E-391]
-    related_sources: [S-425, S-426]
+    related_evidence: [E-390, E-391, E-392]
+    related_sources: [S-034, S-425, S-426, S-429, S-430]

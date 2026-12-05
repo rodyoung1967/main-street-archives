@@ -24,6 +24,7 @@ Address record: [`B-002`](../buildings/505-main.md). See [master](../timeline.md
 | 1945–late 1948 | **Harr's Recreation Center / Carl R. Harr, 505 Main**. | Official-secondary 1945 directory statement + exact municipal late-1948 listing. |
 | 1950 | Sanborn: billiards/cigars/beer. | Exact map use. |
 | 1953 | **Well's Recreation at 505**. | Visually verified SHPO synthesis citing 1953 city directory; underlying page still sought. |
+| 19–21 Nov. 1955 | An unnamed beer-and-pool business advertised for sale at **505 Main**, phone **9179**, in Albany and Eugene. | Visually verified printings (`E-039`; `S-037`, `S-427`, `S-428`); neither seller nor transaction identified. |
 | 1960 | CCHS photo; vertical sign read as **WELLS**. | Strong cross-source inference with 1953 directory synthesis. |
 | Nov. 1965 | **505 Tavern** liquor renewal. | Exact primary municipal. |
 | 1 Sep. 1967 | Block fire; 505 Tavern and Wheel spared with smoke/water damage. | Direct shared-event evidence. |

@@ -90,3 +90,5 @@ Related controls:
 - `evidence/source-captures/1953-12-02-oregon-city-liquor-renewal-coverage-505-main.md`
 - `evidence/source-captures/1953-oregon-city-vicinity-directory-lead.md`
 - `evidence/source-captures/1955-11-20-505-main-beer-pool-sale-ad-original-ocr.md`
+
+**December 5, 2026 addendum:** The earlier repeat-ad no-hit is superseded by original Albany Democrat-Herald printings on November 19 and 21; see [verified repeats](1955-11-20-505-main-beer-pool-sale-ad-original-ocr.md#albany-repeat-printings). The seller, buyer and liquor-license findings remain unchanged.
