@@ -737,3 +737,12 @@ The 1915–16 Polk Oregon City section callout `1915-D01` was completed under `S
 ### 503/505 structural-history supplement (existing 1922-F01–1922-F03 / MF-006 and MF-007)
 
 Highest-value remaining evidence: Harding’s roof applications and council minutes (late December 1913 to early January 1914); the 1920 and 1922–1925 Clackamas assessment rolls and land/lot indexes for original Block 4; June–August 1922 Harding→Wolf/Gates deeds and the OHS MSS 1503 Series B Box 19 title abstract; and any Gates/Junken plans, together with 1923–1925 numbered occupancy. The [Oregon State Archives inventory](https://sos.oregon.gov/archives/county-records-guide/Pages/clackamas-inventory.aspx) identifies the tax microfilm in Assessment and Taxation Archive Room 158 and indexed Town Lots volumes 1–3 (c.1920–c.1950) in the Cartography Area, Suite 135. The latter is an additional locational/ownership lead, not a verified target entry. No old permit, deed or assessment image was recovered in this pass. [Evidence](evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md).
+
+
+### MF-085 — May 1920 weekly Enterprise original scan recovery
+
+**ACTIVE MANUAL — USER-ASSISTED / INSTITUTIONAL RECOVERY; NO REQUEST SENT / NO FEE AUTHORIZED.** May 7 pp1,3–8; May 14 pp1–4,6–8; May 28 pp3–8 (20 images). Direct PDF and individual page viewers attempted; representative alternate routes unsuccessful. Recover via normal browser, Oregon City Public Library weekly microfilm, UO original scans, or confirmed restricted derivative. Inspect entire target block, businesses and construction/ownership, preserve provenance and hashes where possible; reconcile manifest and counts. [Checkpoint](evidence/source-captures/2026-12-04-1920-may-june-visual-review.md).
+
+### MF-086 — June 1920 weekly Enterprise original scan recovery
+
+**ACTIVE MANUAL — USER-ASSISTED / INSTITUTIONAL RECOVERY; NO REQUEST SENT / NO FEE AUTHORIZED.** June 11 pp3,5–8; June 18 pp3–4,6–7; June 25 pp1–8 (17 images). Same recovery methods and scope as MF-085, especially A. Leland, Clem Dollar, 505½, 503, 505, construction and the geographic control of the May 28 Seventh–Eighth fire. [Checkpoint](evidence/source-captures/2026-12-04-1920-may-june-visual-review.md).

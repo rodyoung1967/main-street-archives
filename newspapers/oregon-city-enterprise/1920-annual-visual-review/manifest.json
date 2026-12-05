@@ -9,7 +9,7 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 62,
+  "annual_visual_verified": 81,
   "previous_targeted_visual_pages": 3,
   "review_date": "2026-12-04",
   "issues": [
@@ -1481,42 +1481,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County correspondence, campaign and agricultural ads; no secure new target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         }
       ]
     },
@@ -1526,42 +1550,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Locals, probate, subscription campaign; G. A. Brown bungalow plan at Eighth and John Quincy Adams, not target.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         }
       ]
     },
@@ -1624,42 +1672,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "City hall and fire truck bond proposals endorsed; local election news; no private target building claim.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County correspondence and agricultural ads; Estacada confectionery and Gladstone filling station outside target.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-085; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         }
       ]
     },
@@ -1669,43 +1741,67 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Wooden Buildings Ravaged by Flames Friday Morning: Theroux music store, Hopp harness, Falls Transfer office, second-hand store and Portland Flouring Mills buildings reported destroyed; fire reached rear Busch and Brunswick; Seventh–Eighth geographic control.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County correspondence, agricultural ad and Polk gazetteer ad; no secure target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-3.pdf",
-          "status": "PENDING",
-          "previous_targeted_evidence": "S-150/E-135 Leland exact address and sign permit"
+          "status": "VISUALLY VERIFIED",
+          "previous_targeted_evidence": "S-150/E-135 Leland exact address and sign permit",
+          "note": "Council granted A. Leland application to operate pool hall at 505½ Main and erect electric street sign, reinspection E-135/S-150; council thanks for recent fire and city hall site proposal.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sidelights of the Big Fire: Railroad Avenue between Seventh/Eighth; protective tin signboard and Morning Enterprise office. Brunswick hotel fire response. Restaurant proprietor between Fourth/Fifth offered refreshments; no exact number.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Locals, society, historical reprint and Barton house fire; no target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Milwaukie and northern Clackamas, Woman's page and professional cards; no secure target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Subscription competition, local briefs, professional directory and legal notices; no secure target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-04/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Seventh/Main collision and national news/comics; no target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         }
       ]
     },
@@ -1715,42 +1811,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County business, national news, Estacada garage fire outside target.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County correspondence, agricultural advertisement and gazetteer; no secure target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "School, automotive material and historical reprint (not 1920 events); no secure target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-11/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         }
       ]
     },
@@ -1760,42 +1880,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Theroux brothers indicted on arson charges in connection with the May 28 fire; reported indictment, not conviction or proof of cause.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County correspondence; separate Estacada garage fire follow-up; no target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Locals, society, Woolworth store burglary without number, Goldsmith ice cream ad without address; no target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Government war-dead list and subscription campaign; no target premises.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         }
       ]
     },
@@ -1805,42 +1949,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-25/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Original PDF and individual viewer unavailable after attempts; representative alternate routes failed. Manual recovery MF-086; not negative evidence.",
+          "review_date": "2026-12-04",
+          "capture": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md"
         }
       ]
     },
@@ -3062,7 +3230,7 @@
     }
   ],
   "confirmed_weekly_title_discrepancy_count": 1,
-  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-march-april-recovery-review.md",
+  "latest_checkpoint": "evidence/source-captures/2026-12-04-1920-may-june-visual-review.md",
   "january_disposition": {
     "exposed_images_inspected": 16,
     "uninspected": 24,
