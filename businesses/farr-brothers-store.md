@@ -74,3 +74,7 @@ Visually reviewed Enterprise market reports on **1, 8, 15, 22 and 29 August 1919
 ## October–December 1917 continuation
 
 October market reports and a 19 Oct. county expenditure, the 2 Nov. market report and 23 Nov. county expenditure name Farr Bros./Farr Brothers without an address or individual proprietor (`E-274` / `S-300`; `E-275` / `S-301`). The 7 Dec. p.5 phrase **“Farrs' market”** is a probable but unproved connection because it omits “Brothers,” address, and proprietor (`E-276` / `S-302`). None bridges this concern to Edwin/Alice Farr or the later 505 pool hall.
+
+## Separate July–August 1920 geographic control
+
+C. P. and W. W. Farr advertised a recently opened feed store at the Reddaway property at Seventh and Monroe in the July 30 and August 6 Enterprise p2 (`E-397` / `S-441–442`). This is a commercial representation of purchase and opening, not deed evidence. Keep the advertisement as an unmerged related Farr lead: it does not establish identity with this meat-market concern, identity of its signatories beyond the printed initials, or a relationship to Edwin/Alice Farr and 505 Main. [Capture](../evidence/source-captures/2026-12-05-1920-july-august-visual-review.md).

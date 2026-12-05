@@ -3821,3 +3821,15 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-439 — Oregon City Enterprise, 1920-06-18, page 1
 
 **VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-06-18/ed-1/seq-1.pdf). Reported indictments, not adjudication. E-395. No local PDF/hash newly preserved; [capture](source-captures/2026-12-04-1920-may-june-visual-review.md).
+
+## S-440 — Oregon City Enterprise, 1920-07-16, page 1
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-16/ed-1/seq-1.pdf). Fifth Street restaurant activity; E-396. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-july-august-visual-review.md).
+
+## S-441 — Oregon City Enterprise, 1920-07-30, page 2
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-07-30/ed-1/seq-2.pdf). C. P. and W. W. Farr feed-store advertisement, Seventh and Monroe; E-397. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-july-august-visual-review.md).
+
+## S-442 — Oregon City Enterprise, 1920-08-06, page 2
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-2.pdf). Repeat Farr feed-store advertisement; E-397. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-july-august-visual-review.md).

@@ -317,3 +317,8 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 | BUS-120 | [Home Restaurant](home-restaurant.md) | Oregon City, number unresolved | E-390/S-425; E-391/S-426; P-416/P-417/P-418/P-419; intended billiard conversion, no 503/505 association. |
 
 January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hummel's plan for Methodist quarters above a proposed new Price Brothers store at the same church location. No number, construction completion or property ownership given; do not equate with 527 Main. E-389/S-424.
+
+### July–August 1920 controls
+
+- `BUS-070`: possible July 16 Fifth Street restaurant activity lead (`E-396` / `S-440`), not confirmed named-business continuity or numbered premises.
+- `BUS-104`: separate C. P. and W. W. Farr feed-store advertisement at Seventh and Monroe (`E-397` / `S-441–442`); no automatic business or person merger and no 505 association.

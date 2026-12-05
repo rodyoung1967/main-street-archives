@@ -30,3 +30,7 @@ The 1922 page **adds rather than resolves** the owner/operator conflict: existin
 Two additional visually verified Enterprise pages tighten the pre-fire chronology. On **1 September 1916**, the state inspection list directly prints **Fifth Street restaurant, W. W. Pollock, 75.3** (`E-164` / `S-184`). On **19 November 1920**, a marriage item says **Guy Proffit** was **interested in the Fifth Street Restaurant** and would **retain his interests** there (`E-165` / `S-185`).
 
 These dated facts do not establish a continuous Pollock-to-Proffit transfer, partnership shares, real-estate ownership, or a numbered address. The two separately uploaded 21 July 1922 fire PDFs supplied with this supplement are exact duplicates of the already-preserved `S-183` page and therefore were not added again.
+
+## July 1920 possible continuity lead
+
+The July 16, 1920 Enterprise p1 gambling report (`E-396` / `S-440`) describes activity at a Fifth Street restaurant and identifies one participant as an employee. The wording may refer to this business, but supplies neither street number nor proprietor. Do not promote it into confirmed BUS-070 continuity, ownership, or numbered-address evidence. [Capture](../evidence/source-captures/2026-12-05-1920-july-august-visual-review.md).
