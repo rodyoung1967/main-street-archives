@@ -9,7 +9,7 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 153,
+  "annual_visual_verified": 225,
   "previous_targeted_visual_pages": 3,
   "review_date": "2026-12-05",
   "issues": [
@@ -2639,42 +2639,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Harding property/building city hall proposal $12,000 defeated 3–4; Schram Water Street alternative; Ninth/Main Chesser & Doolittle and Star Theatre opposite burglary; generic poolhall editorial, no named premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news; Gladstone grocery sold to E. F. Brayton.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby meat market ice plant and store, outside target.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "W. H. Silcox, former Brunswick restaurant proprietor, died Newberg.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Burmeister & Andresen Seventh/Main; Columbia Auto Top 1021 Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County population; Farr market credit, no address.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy and legal notices; no target locator.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "WCTU; Miller-Parker Ninth/Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -2684,42 +2708,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Politics and national news.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Damascus/Stafford fires outside target; Howland Eighth/Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby fire/store robbery outside target; Miller-Parker Ninth/Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Singer Hill road repair, no target construction.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Columbia Auto Top 1021 Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Woolworth manager L. F. Barlow transferred to Seattle, no number; Farr market credit.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal; mortgage lots not target.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-10/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Politics; Guy Pace deputy clerk, no property evidence.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -2729,42 +2777,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "A. A. Price at Live Wires depot discussion.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Mattley on hill; poultry prizes from businesses without numbered premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby/Aurora news; barber opening in Canby bank building, not Oregon City.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Hogg Bros unnumbered; bridge vote.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Martin & Son 514 Seventh; Howland Eighth/Main; Edison advertisement.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Farr/Brady market credit.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-17/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Miller-Parker Main at Ninth.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -2774,42 +2846,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "City charter and county fair.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Brady 1110–1112 Main; Miller-Parker Ninth/Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "July county claims merchants including Harding without number; Howland Eighth/Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Woman's page and state/politics.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Social notices, Harding household without premises evidence.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Farr market credit; Beaver Building professional card; regional.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-24/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Park city hall petition and newspaper dispute; printed p8, OCR misreads p5.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -2819,42 +2915,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "J. C. Penney burglary, no number; Star Theatre nearby; gearless differential headquarters Portland.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Live Wires charter and fire truck discussion.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Howland Eighth/Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "J. Rohrberg plans brass foundry near Willamette Valley Southern station; name comparison, no proof of poolhall identity.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local/social; Joseph Amrhein moves printing business to Seattle.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "North county; Farr/Brady market credit.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Library funds and Woman's page.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -2864,42 +2984,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Bond issues; Robinette hotel fire unrelated.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Brady 1110–1112 Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Water Street city hall site selection conditional on ballot; Canby coffee house separate.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Falls Restaurant sold to Portland men; planned interior/cafeteria renovation, no street number.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Price Bros incorporation; A. A. Price, H. I. Price, Adolph R. Jacobs; Jacobs bought former A. R. Price interest.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Farr market credit.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/claims/legal.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Fire insurance bureau wants downtown city hall/fire station; no target construction.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -2909,42 +3053,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Price Brothers new department store opening October 14; improved lighting, hardwood fixtures, mezzanine; previous store fire; no exact number.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Brady advertisement.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Howland Eighth/Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Legal and Woman's page.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Bert Morgan Cash Market Seventh/Main business purchase; J. J. Tobin purchased Electric Hotel building from Mrs. Ellen Chase, annex already owned; no exact number.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional/Sandy.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local plant taxation/legal.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Aurora/Molalla mill water power.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -2954,42 +3122,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Miller-Parker Ninth/Main burglary.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Brady advertisement.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Howland Eighth/Main.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Legal/politics.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Ohio Dentists, Dr. J. G. Nash manager, Willamette Building; no street number.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "F. N. Little added stock Oak Grove confectionery, not target.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Politics/Woman's page.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -2999,42 +3191,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Al Price discusses city hall location.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Miller-Parker Ninth/Main; Estacada power house fire.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Howland Eighth/Main; firemen hall location dispute.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Gladstone/legal/county expenditure.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Ladies market in vacant Seventh/Main storefront formerly Morgan millinery.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Northern Clackamas/Woman's page.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/professional/legal; Parkplace lot not city block 4.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-29/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County expenditure and bridge bond advertisement.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md"
         }
       ]
     },
@@ -3446,7 +3662,7 @@
     }
   ],
   "confirmed_weekly_title_discrepancy_count": 1,
-  "latest_checkpoint": "evidence/source-captures/2026-12-05-1920-july-august-visual-review.md",
+  "latest_checkpoint": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md",
   "january_disposition": {
     "exposed_images_inspected": 16,
     "uninspected": 24,
