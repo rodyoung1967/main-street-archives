@@ -746,3 +746,7 @@ Highest-value remaining evidence: Harding’s roof applications and council minu
 ### MF-086 — June 1920 weekly Enterprise original scan recovery
 
 **ACTIVE MANUAL — USER-ASSISTED / INSTITUTIONAL RECOVERY; NO REQUEST SENT / NO FEE AUTHORIZED.** June 11 pp3,5–8; June 18 pp3–4,6–7; June 25 pp1–8 (17 images). Same recovery methods and scope as MF-085, especially A. Leland, Clem Dollar, 505½, 503, 505, construction and the geographic control of the May 28 Seventh–Eighth fire. [Checkpoint](evidence/source-captures/2026-12-04-1920-may-june-visual-review.md).
+
+### December 6, 2026 access update: MF-006
+
+The [County Clerk announcement](https://www.clackamas.us/news/2026-12-01/pardon-our-progress-clackamas-county-clerks-office-announces-temporary-service-changes-during-lobby-renovation) temporarily moves Recording services to **1810 Red Soils Ct., Suite 120, Oregon City**, starting December 7. Confirm where the historical index jackets and microfilm can actually be consulted at 503-655-8551 before visiting; the temporary address does not establish those holdings moved. See the [updated preflight](evidence/source-captures/2026-11-25-1922-property-split-records-preflight.md). The June–August 1922 deed request remains drafted and unsent.

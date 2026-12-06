@@ -787,3 +787,8 @@ Highest-value remaining evidence: Harding’s roof applications and council minu
 ### September–October 1920 follow-up
 
 E-398/S-443: locate council minutes and the Harding city hall proposal's legal description before any target property association. E-399/S-444: compare January pool-hall lease and October foundry name with directory, census, license, estate and trade records; do not merge Rohrberg/Rohrer/Rohberger. E-400/S-445–446: investigate Price Brothers building number and church-project relationship. E-401/S-447: compare Nash's 1919 numbered dental ads with 1920 Willamette Building locator using contemporaneous directories. [Capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+### December 6 supplementary archival leads
+
+- **503/505:** [Updated storage and access check](source-captures/2026-11-25-1922-property-split-records-preflight.md) supersedes the earlier County Recording visitor location beginning December 7. Keep the separate MF-006 June–August 1922 deed draft in the outreach queue; counter access to pre-1990 indexes and films requires confirmation. The [structural-history capture](source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md) adds unviewed CCHS candidates P-299 and P-191 and the 1913–14 Recorder lookup route.
+- **513 Main, E-392/S-430:** [Will-index and state-index follow-up](source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md#december-6-2026-estate-case-locator-not-an-identification) gives Blanche Rohrberg, will vol. 9 p. 434, as a candidate for the unnamed 1921 estate; seek the original will and probate inventory/appointment/sale papers. Keep the civil note case as a separate candidate for the earlier pool-hall location. No identity or premises change established.
