@@ -1614,3 +1614,7 @@ All 72 original page images visually inspected, September 32/32 and October 40/4
 ## 6 December 2026 — 1920 standard compliance review
 
 Reviewed current AGENTS.md, RESEARCH-STANDARD.md, annual status, weekly manifest, year-end and targeted checkpoints, and manual dashboard. 1920 remains **IN PROGRESS**: 294/424 exposed weekly images inspected, 121 retrieval gaps and 9 OCR-only slots; Jan 9 p8 title identity unresolved. Added missing MF-085/MF-086 cross-references to 37 May/June gap entries without changing visual counts. [Consolidated checklist](1920-online-completion-checklist.md) records 14 manual groups and the online retry/source-class/integration gates; linked from canonical year-status and manual dashboard. No new historical fact, source inspection, outreach, fee or entity/timeline/YAML change. No source silence treated as negative evidence.
+
+### December 6, 2026 — January recovery and OHS holdings
+
+[Checkpoint](../evidence/source-captures/2026-12-06-1920-january-retry-and-ohs-holdings.md): all 24 January missing direct PDFs retried unsuccessfully; issue-root and representative viewer/alternate routes failed. Jan 9 p8 PDF/JP2 failed. OHS microfilm inventory pp31–32 visually verified: Morning Enterprise 1911–1933 and weekly Enterprise 1866–1922 (Cabinet I, Drawer 5); Banner Courier 1919–1950 (Cabinet I, Drawer 6). Confirm current issue-level holdings before requesting; fallback for MF-030, MF-081 and MF-082–087. No visual page count change, no outreach. 1920 IN PROGRESS; next March 5 p1.
