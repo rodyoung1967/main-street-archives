@@ -9,7 +9,7 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 225,
+  "annual_visual_verified": 229,
   "previous_targeted_visual_pages": 3,
   "review_date": "2026-12-05",
   "issues": [
@@ -3260,7 +3260,10 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "note": "Direct PDF and viewer failed; prior OCR window is election reporting. Retry via issue navigation.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
         },
         {
           "sequence": 2,
@@ -3305,12 +3308,18 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Park city hall site vote carried by 66; vice inquiry; bridge negotiations; no numbered target premises.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional news; damaged/obscured middle fold; no secure target locator in readable portions.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
         },
         {
           "sequence": 3,
@@ -3370,7 +3379,11 @@
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "RETRIEVAL GAP",
+          "previous_targeted_evidence": "S-185/E-165 verified Guy Proffit restaurant interest; preserved repo PDF",
+          "note": "Online PDF failed; full annual inspection still required, targeted finding remains verified.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
         },
         {
           "sequence": 6,
@@ -3395,7 +3408,10 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "OCR/TEXT ONLY",
+          "note": "OCR references unnamed Main Street pool hall; no address; PDF/viewer failed.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
         },
         {
           "sequence": 2,
@@ -3476,7 +3492,10 @@
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County claims, Geo. A. Harding $5.28 without address; Woman's Page. Printed p8, not extracted p5.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
         }
       ]
     },
@@ -3516,7 +3535,10 @@
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "OCR/TEXT ONLY",
+          "note": "OCR available; direct PDF failed; no full visual review.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
         },
         {
           "sequence": 8,
@@ -3561,7 +3583,10 @@
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "R. Cameron proprietor of The Falls corrects milk-fat inspection account, cites Dec 15 daily; no address or target business linkage. County claims/budget and legal.",
+          "review_date": "2026-12-05",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
         },
         {
           "sequence": 8,
@@ -3662,7 +3687,7 @@
     }
   ],
   "confirmed_weekly_title_discrepancy_count": 1,
-  "latest_checkpoint": "evidence/source-captures/2026-12-05-1920-september-october-visual-review.md",
+  "latest_checkpoint": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md",
   "january_disposition": {
     "exposed_images_inspected": 16,
     "uninspected": 24,
@@ -3689,5 +3714,11 @@
     "remaining_unattempted_april_pages": 0,
     "next_chronological_issue": "1920-05-07",
     "note": "Recovery remains open; no claim of full visual coverage."
+  },
+  "november_december_disposition": {
+    "annual_full_page_inspected": 4,
+    "remaining": 68,
+    "earliest_outstanding": "1920-11-05 sequence 1",
+    "note": "Only representative recovery attempted; other pending pages not individually attempted. Prior targeted E-135 and E-165 not counted as new annual review."
   }
 }
