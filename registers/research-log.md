@@ -1606,3 +1606,7 @@ All 72 original page images inspected (July 40/40; August 32/32), no new gaps. A
 ## December 5, 2026 — September–October 1920 annual review
 
 All 72 original page images visually inspected, September 32/32 and October 40/40. No new retrieval gaps. Harding city hall proposal, Rohrberg foundry proposal, Price Bros incorporation/opening and Ohio Dentists Willamette Building locator retained; no exact target address or construction date proved. Annual 225/424; 199 uninspected (127 earlier gaps and 72 November–December pending). Next November 5 p1. Annual IN PROGRESS. [Capture](../evidence/source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## December 5, 2026 — November–December 1920 visual review
+
+65 newly inspected images; November 32/32, December 37/40, three OCR-only MF-087. John/Blanche Rohrberg residential identity lead, unnumbered pool hall and Price/Howland locators preserved. E-135/E-165 original pages reinspected. Annual 294/424, 130 uninspected, prior title discrepancy and late header/quality checks retained. Next retry earlier 127 gaps with issue navigation, then other source-class reconciliation. IN PROGRESS. [Capture](../evidence/source-captures/2026-12-05-1920-november-december-visual-review.md).

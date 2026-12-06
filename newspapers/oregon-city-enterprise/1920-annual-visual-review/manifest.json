@@ -9,7 +9,7 @@
   ],
   "issue_count": 53,
   "page_count": 424,
-  "annual_visual_verified": 229,
+  "annual_visual_verified": 294,
   "previous_targeted_visual_pages": 3,
   "review_date": "2026-12-05",
   "issues": [
@@ -3260,45 +3260,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-1.pdf",
-          "status": "RETRIEVAL GAP",
-          "note": "Direct PDF and viewer failed; prior OCR window is election reporting. Retry via issue navigation.",
+          "status": "VISUALLY VERIFIED",
+          "note": "Election and county aggregate assessment, no target parcel.",
           "review_date": "2026-12-05",
-          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "City hall discussion, Seventh/Main/Water context, residential 1312 Main.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Legal and Woman's Page.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local/social; Hall & Son garage robbery at Twelfth, Hubbard fire separate.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "North county and serial.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal; modern homes on Main for sale, no number.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-05/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Petzold Sells Out: meat market sold to William Richards and second buyer (surname requires enlargement); not Hunsaker & Taylor established by this report; no numbered premises.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         }
       ]
     },
@@ -3324,32 +3345,50 @@
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Moose lodge stage plan Twelfth/Main; Canby hotel conversion separate.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Lutheran property on Jefferson between Seventh/Eighth, separate.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "W. L. Block death and local news.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "North county, Huntley accident in Portland.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal and Woman's Page.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-12/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "New theater contract W. A. Long, Main frontage, no number; R. G. Guthart contractor; O. A. Pace Fifth/Madison lot separate.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         }
       ]
     },
@@ -3359,46 +3398,67 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County election and subscription notice.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional fatal lamp incident; no target locator.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Merchants' night officer plan and Miller-Parker recovery.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-5.pdf",
-          "status": "RETRIEVAL GAP",
+          "status": "VISUALLY VERIFIED",
           "previous_targeted_evidence": "S-185/E-165 verified Guy Proffit restaurant interest; preserved repo PDF",
-          "note": "Online PDF failed; full annual inspection still required, targeted finding remains verified.",
+          "note": "Guy Proffit restaurant-interest report reinspection E-165/S-185.",
           "review_date": "2026-12-05",
-          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Blanche Rohrberg obituary identifies husband John and residence 708 Center; E-402/S-448.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal; top header clipped.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Ralph Miller store purchase Seventh Street context; theater groundbreaking, no number.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         }
       ]
     },
@@ -3408,45 +3468,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-1.pdf",
-          "status": "OCR/TEXT ONLY",
-          "note": "OCR references unnamed Main Street pool hall; no address; PDF/viewer failed.",
+          "status": "VISUALLY VERIFIED",
+          "note": "John Doughty reportedly played pool at unnumbered Main Street pool hall; E-403/S-449; no specific hall identification.",
           "review_date": "2026-12-05",
-          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Price Brothers holiday display ad.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Price Brothers ad Seventh and Main, mezzanine; E-404/S-450.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Frank Busch & Son merchandise ad.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "D. D. Bain merchants' night officer appointment; no target number.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Running header Nov 19; body contains Nov 26-era news, distinct from Nov 19 p6. North county.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Running header Nov 19; legal notices dated Nov 26, distinct from Nov 19 p7. Preserve header anomaly.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Price Brothers ad, no new exact number.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         }
       ]
     },
@@ -3456,38 +3537,59 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-1.pdf",
-          "status": "PENDING",
-          "previous_targeted_evidence": "S-150/E-135 unnamed Fifth–Sixth Main pool hall"
+          "status": "VISUALLY VERIFIED",
+          "previous_targeted_evidence": "S-150/E-135 unnamed Fifth–Sixth Main pool hall",
+          "note": "Existing E-135/S-150 pool hall Main between Fifth/Sixth report visually reinspected; no exact number or operator.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Carver bank construction separate.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Pacific Highway Garage moved Seventh/Railroad Avenue.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Miller-Parker mezzanine and used-car annex Twelfth/Main separate.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local/social; grocery proposal number not certified.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Regional/Sandy.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-03/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County claims and market roads, no target numbered property.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 8,
@@ -3505,45 +3607,68 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "City hall park and fire insurance/rating discussion; traffic enforcement; no target number.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County news and regional items.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby restaurant construction, outside target.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Legal, professional directory, dirty-street dispute.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local/social; taxi service planned at Pacific Garage formerly Burnes garage.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "OCR/TEXT ONLY",
+          "note": "OCR/TEXT ONLY: regional Milwaukie/north county; image retrieval failed.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05",
+          "manual_callout": "MF-087",
+          "recovery_note": "PDF text accessible; repeated screenshot render, alternate query, JP2 and clip/print route did not yield original image."
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-7.pdf",
-          "status": "OCR/TEXT ONLY",
-          "note": "OCR available; direct PDF failed; no full visual review.",
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy and county budget/legal; former OCR-only page visually recovered.",
           "review_date": "2026-12-05",
-          "capture": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md"
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-10/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Woman's Page and regional news.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         }
       ]
     },
@@ -3553,32 +3678,50 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Road bonds, regional and national news.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County/Sandy; Julius Goldsmith cigar/candy ad 610 Main, separate numbered premises.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "C. C. Store robbery Main about 100 feet north of tent (not tent location proof), no exact number.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Legal, professional directory, local clubs.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local/social; sale of residence on Sixteenth/Main, no target property.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "North county and Sandy.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 7,
@@ -3591,7 +3734,10 @@
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-17/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Woman's Page, obituary and regional items.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         }
       ]
     },
@@ -3601,42 +3747,66 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County division and depot proposal.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "County and Sandy, printed date inverted in header.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby/local and regional items.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Methodist church remodel of former Lutheran building Eighth/Center, separate.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Catta, Brunswick restaurant proprietor, acquitted on food-inspection charge; no address. Maude Warner accepts Woolworth position; Miller-Parker Ninth/Main.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "North county and national news.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Sandy/legal, county budget.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Woman's Page and regional items.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         }
       ]
     },
@@ -3646,48 +3816,76 @@
         {
           "sequence": 1,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-1.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Electric Annex Main chimney alarm previous night, no number and no target identification; mayor review.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 2,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-2.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "A. C. Howland moving from Weinhard Building Eighth/Main to 620 Main opposite Price Brothers at Seventh/Main; direct ad and news; E-405/S-451.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 3,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-3.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Canby and regional; Banner-Courier machinery leased to W. E. Hassler.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 4,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-4.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Legal and professional directory.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 5,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-5.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "Local/social, Harding family gathering, no target property.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 6,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-6.pdf",
-          "status": "PENDING"
+          "status": "VISUALLY VERIFIED",
+          "note": "North county/Sandy.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05"
         },
         {
           "sequence": 7,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-7.pdf",
-          "status": "PENDING"
+          "status": "OCR/TEXT ONLY",
+          "note": "OCR/TEXT ONLY: Morris bond house, battery industry; image retrieval failed.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05",
+          "manual_callout": "MF-087",
+          "recovery_note": "PDF text accessible; repeated screenshot render, alternate query, JP2 and clip/print route did not yield original image."
         },
         {
           "sequence": 8,
           "pdf_url": "https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-8.pdf",
-          "status": "PENDING"
+          "status": "OCR/TEXT ONLY",
+          "note": "OCR/TEXT ONLY: relief campaign, bond house losses and other material; image retrieval failed.",
+          "capture": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
+          "review_date": "2026-12-05",
+          "manual_callout": "MF-087",
+          "recovery_note": "PDF text accessible; repeated screenshot render, alternate query, JP2 and clip/print route did not yield original image."
         }
       ]
     }
   ],
   "confirmed_weekly_title_discrepancy_count": 1,
-  "latest_checkpoint": "evidence/source-captures/2026-12-05-1920-november-december-partial-review.md",
+  "latest_checkpoint": "evidence/source-captures/2026-12-05-1920-november-december-visual-review.md",
   "january_disposition": {
     "exposed_images_inspected": 16,
     "uninspected": 24,
@@ -3716,9 +3914,9 @@
     "note": "Recovery remains open; no claim of full visual coverage."
   },
   "november_december_disposition": {
-    "annual_full_page_inspected": 4,
-    "remaining": 68,
-    "earliest_outstanding": "1920-11-05 sequence 1",
-    "note": "Only representative recovery attempted; other pending pages not individually attempted. Prior targeted E-135 and E-165 not counted as new annual review."
+    "annual_full_page_inspected": 69,
+    "remaining": 3,
+    "manual_callout": "MF-087",
+    "note": "All nine issues and 72 slots attempted; three OCR/TEXT ONLY. November 26 pp6–7 running-header discrepancies; November 12 p2 damaged fold; preserve better-copy requests. Earlier recovery remains open."
   }
 }
