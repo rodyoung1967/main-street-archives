@@ -284,3 +284,8 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 
 | P-418 | [J. D. Bell](profiles/j-d-bell.md) | Reported Home Restaurant seller, Feb 6 1920 | E-391/S-426/BUS-120 |
 | P-419 | [J. Rohrer](profiles/j-rohrer.md) | Reported purchaser; intended billiard parlor | E-391/S-426/BUS-120 |
+
+| P-420 | [John Rohrberg](profiles/john-rohrberg.md) | Local businessman; residence 708 Center; possible J. Rohrberg identity unproved | E-402/S-448 |
+| P-421 | [Blanche Rohrberg](profiles/blanche-rohrberg.md) | Wife of John; died November 17, 1920 (calendar-derived) | E-402/S-448 |
+| P-422 | [A. C. Howland](profiles/a-c-howland.md) | Realty/insurance office move announced to 620 Main | E-405/S-451 |
+| P-423 | [Chas. Catta](profiles/chas-catta.md) | New Brunswick restaurant proprietor, address unresolved | E-406/S-452 |

@@ -497,7 +497,7 @@ businesses:
     notes: Al Price named proprietor in same-issue incident report. Electric-iron incident was Friday night of preceding week, January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hummel's plan for Methodist quarters above a proposed new Price Brothers store at the same church location. No number, construction completion or property ownership given; do not equate with 527 Main. E-389/S-424.
       calendar-derived 30 July, not Thursday. Incident-to-527 mapping is a same-issue inference. No Bailey & Price merger, real-estate
       ownership, closure or rebuilding claim.
-      October 1920 incorporation and new store opening reported (E-400); new premises exact number unresolved.
+      October 1920 incorporation and new store opening reported (E-400); new premises exact number unresolved. November 26 confirms Seventh and Main (E-404); December 31 reports Howland office in building erected for Price Bros, 620 Main office advertisement (E-405), not necessarily store entrance.
     related_people:
     - P-043
     - P-411
@@ -510,6 +510,9 @@ businesses:
     - E-119
     - E-372
     - E-377
+    - E-400
+    - E-404
+    - E-405
     related_sources:
     - S-120
     - S-121
@@ -519,6 +522,8 @@ businesses:
     - S-410
     - S-445
     - S-446
+    - S-450
+    - S-451
     repository_file: businesses/price-bros.md
 
   - id: BUS-029

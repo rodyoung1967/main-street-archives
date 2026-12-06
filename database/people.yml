@@ -1521,3 +1521,28 @@ people:
     related_businesses: [BUS-120]
     related_evidence: [E-391]
     related_sources: [S-426]
+
+  - id: P-420
+    name: John Rohrberg
+    role: Local businessman; type unspecified; resident at 708 Center Street
+    repository_file: people/profiles/john-rohrberg.md
+    related_evidence: [E-402]
+    related_sources: [S-448]
+  - id: P-421
+    name: Blanche Rohrberg
+    role: Wife of John Rohrberg, died November 17 1920 (calendar-derived)
+    repository_file: people/profiles/blanche-rohrberg.md
+    related_evidence: [E-402]
+    related_sources: [S-448]
+  - id: P-422
+    name: A. C. Howland
+    role: Realty and insurance office move announced to 620 Main
+    repository_file: people/profiles/a-c-howland.md
+    related_evidence: [E-405]
+    related_sources: [S-451]
+  - id: P-423
+    name: Chas. Catta
+    role: New Brunswick restaurant proprietor; exact address unresolved
+    repository_file: people/profiles/chas-catta.md
+    related_evidence: [E-406]
+    related_sources: [S-452]

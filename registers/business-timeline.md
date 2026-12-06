@@ -456,3 +456,7 @@ January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hu
 - October 1: J. Rohrberg foundry proposal, identity comparison only (E-399).
 - October 8/14: Price Bros incorporation reported and new department store opened (E-400); exact number unresolved.
 - October 22: Ohio Dentists / J. G. Nash, Willamette Building (E-401); exact number unresolved.
+
+### November–December 1920
+
+November 19: E-402 John Rohrberg residence/identity lead; November 26 E-403 unnumbered pool hall, E-404 Price Bros Seventh/Main; December 31 E-405 Howland office move announced to 620 Main in building erected for Price Brothers; actual move not proved. December 24 E-406 New Brunswick restaurant proprietor Chas. Catta; address unresolved.

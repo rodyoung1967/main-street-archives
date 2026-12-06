@@ -429,3 +429,7 @@ The October 1918 address of BUS-120 is documented as 513 Main (E-392). Was the i
 ### September–October 1920 controls
 
 Which Harding property was proposed for city hall (E-398)? Was the October foundry proponent the January pool-hall lease prospect (E-399/E-392)? What was the new Price store's number and how did the 1919–1920 Nash office locators relate (E-400/E-401)? None resolves target construction or title without additional address evidence.
+
+### Year-end 1920 identity and address controls
+
+Is John Rohrberg of 708 Center the January pool-hall lease prospect or October foundry proponent (E-402/E-392/E-399)? Probate, census and license evidence required. Is 620 Main the store's entrance or only Howland's leased office (E-404/E-405)? No 503/505 title, occupancy or construction change established.

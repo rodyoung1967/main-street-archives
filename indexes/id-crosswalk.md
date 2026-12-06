@@ -1172,3 +1172,10 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 - E-399/S-444: Rohrberg foundry; compare E-392/BUS-120/P-419 without merging identities.
 - E-400/S-445–446 → BUS-028; compare E-389/E-388, no B-004 association for new premises established.
 - E-401/S-447 → BUS-106/P-397; compare E-263–267, no exact 1920 street number.
+
+### November–December 1920
+
+- E-402/S-448 → P-420/P-421; compare E-392/E-399/BUS-120/P-419, no identity merger.
+- E-403/S-449: unnumbered pool hall; compare E-135/S-150 without merging premises.
+- E-404/S-450 → BUS-028; E-405/S-451 → P-422 and BUS-028 building context, exact store entrance number unresolved.
+- E-406/S-452 → P-423, New Brunswick restaurant proprietor; no target address.

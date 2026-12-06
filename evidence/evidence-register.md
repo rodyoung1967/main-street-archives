@@ -4025,3 +4025,23 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 ## E-401 — Ohio Dentists Willamette Building locator
 
 **VISUALLY VERIFIED / DIRECT** for the reported wording. S-447. October 22, 1920 Enterprise p5 advertises Ohio Dentists, Dr. J. G. Nash manager, Willamette Building. Compare 1919 numbered ads at 507½ Main over Harding's Drug Store (E-263 through E-267). No number in the October advertisement; continuity of premises, building footprint, or date of any move not established. [Capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## E-402 — John and Blanche Rohrberg, 708 Center
+
+**VISUALLY VERIFIED / DIRECT** for reported wording. S-448. November 19 p6 obituary names Blanche Rohrberg, wife of John Rohrberg, at 708 Center Street, Oregon City. She died Wednesday morning (calendar-derived November 17), aged 44, native of Ohio; husband and three sons survived her; mother Mrs David Thompson; burial planned in Clearwater, Nebraska. John was engaged in business locally, type unspecified. Compare E-392 and E-399; identity with either J. Rohrberg or J. Rohrer (P-419) remains unproved. No business-premises address. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## E-403 — Unnumbered Main Street pool hall
+
+**VISUALLY VERIFIED / DIRECT** for reported wording. S-449. November 26 p1 reports John Doughty played pool at one of the Main Street pool halls. No exact block, number, operator or association with Leland, Dollar, Rohrberg or 505 established. December 3 p1 reinspection of existing E-135/S-150 gives a separate Fifth–Sixth relative locator, not proof of same hall. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## E-404 — Price Brothers Seventh and Main
+
+**VISUALLY VERIFIED / DIRECT** for reported wording. S-450. November 26 p3 display advertisement expressly locates Price Brothers at Seventh and Main, with millinery department on mezzanine. Compare October opening E-400 and later 1921 E-388. No printed store number or 503/505 link. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## E-405 — A. C. Howland new office, 620 Main
+
+**VISUALLY VERIFIED / DIRECT** for reported wording. S-451. December 31 p2 advertisement announces Howland's new office at 620 Main; adjacent news report says he leased an office in the new building erected for Price Brothers at Seventh and Main, moving from the Weinhard Building at Eighth/Main. Report anticipates move next week, not completed occupancy. 620 is the office number, not necessarily the department store entrance number. No title or 503/505 connection. Correct preliminary opposite-building reading: article says in the new building. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## E-406 — New Brunswick restaurant proprietor
+
+**VISUALLY VERIFIED / DIRECT** for reported wording. S-452. December 24 p5 reports Chas. Catta, proprietor of the New Brunswick restaurant, acquitted of a milk-quality charge. No restaurant street number or evidence of connection to target premises. Retain as name/operator comparison lead only. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).

@@ -95,7 +95,7 @@ December 5, 2026 (local date). Baseline 229/424 at 8ad3671c4d240ebade6dc43120060
 ### 1920-12-31
 
 - [p1](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-1.pdf): Electric Annex Main chimney alarm previous night, no number and no target identification; mayor review.
-- [p2](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-2.pdf): A. C. Howland moving from Weinhard Building Eighth/Main to 620 Main opposite Price Brothers at Seventh/Main; direct ad and news; E-405/S-451.
+- [p2](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-2.pdf): A. C. Howland moving from Weinhard Building Eighth/Main to 620 Main in the building erected for Price Brothers at Seventh/Main; direct ad and news; E-405/S-451.
 - [p3](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-3.pdf): Canby and regional; Banner-Courier machinery leased to W. E. Hassler.
 - [p4](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-4.pdf): Legal and professional directory.
 - [p5](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-5.pdf): Local/social, Harding family gathering, no target property.
@@ -107,7 +107,7 @@ December 5, 2026 (local date). Baseline 229/424 at 8ad3671c4d240ebade6dc43120060
 
 - E-402/S-448: John Rohrberg and wife Blanche at 708 Center; death Wednesday November 17 (calendar-derived), age 44, Ohio native, survived by husband and three sons; mother Mrs David Thompson; burial planned Clearwater, Nebraska. Husband engaged in business, type unspecified. Compare E-392/E-399, not identity proof; no direct 513 or 505 attribution.
 - E-403/S-449: November 26 p1 unnamed Main Street pool hall reported; no exact premises, operator, or link to Leland/Dollar/Rohrberg established. December 3 p1 E-135/S-150 reinspection provides Fifth–Sixth relative locator only.
-- E-404/S-450: Price Brothers November 26 p3 Seventh/Main direct intersection and mezzanine; E-405/S-451: December 31 p2 Howland announces move to 620 Main, newspaper locates new office opposite Price Brothers Seventh/Main. No exact Price number or target premises implied.
+- E-404/S-450: Price Brothers November 26 p3 Seventh/Main direct intersection and mezzanine; E-405/S-451: December 31 p2 Howland announces move to 620 Main, newspaper locates new office in the building erected for Price Brothers at Seventh/Main. No exact Price store entrance number or target premises implied. E-406/S-452 also records Chas. Catta, New Brunswick restaurant proprietor, December 24 p5; address unknown.
 - Correct preliminary Petzold note: November 5 p8 names William Richards and another buyer, not a certified Hunsaker & Taylor transaction. Second surname requires better enlargement. Do not merge.
 - November 26 pp6–7 headers print November 19, but content and legal dates support November 26 issue association; distinct from inspected November 19 pages. November 12 p2 damaged fold; November 19 p7 clipped top; December 24 p2 inverted printed date. Better-copy checks retained MF-087, not uninspected slot counts.
 

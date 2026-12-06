@@ -3853,3 +3853,23 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-447 — Oregon City Enterprise, 1920-10-22, page 5
 
 **VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-5.pdf). Ohio Dentists named-building locator; E-401. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## S-448 — Oregon City Enterprise, 1920-11-19, page 6
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-19/ed-1/seq-6.pdf). Rohrberg obituary; E-402. No local PDF/hash newly retained. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## S-449 — Oregon City Enterprise, 1920-11-26, page 1
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-1.pdf). Unnumbered Main Street pool hall; E-403. No local PDF/hash newly retained. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## S-450 — Oregon City Enterprise, 1920-11-26, page 3
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-11-26/ed-1/seq-3.pdf). Price Brothers intersection advertisement; E-404. No local PDF/hash newly retained. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## S-451 — Oregon City Enterprise, 1920-12-31, page 2
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-31/ed-1/seq-2.pdf). Howland office relocation and 620 Main ad; E-405. No local PDF/hash newly retained. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## S-452 — Oregon City Enterprise, 1920-12-24, page 5
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-5.pdf). New Brunswick proprietor; E-406. No local PDF/hash newly retained. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).

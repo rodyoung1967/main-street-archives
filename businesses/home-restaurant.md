@@ -13,3 +13,5 @@ The October 10, 1918 Oregon City Courier p. 4 prints Home Restaurant at 513 Main
 ## October 1920 name-comparison lead
 
 October 1, 1920 Enterprise p4 names J. Rohrberg, resident for the past year, proposing a brass foundry near the Willamette Valley Southern station and work for Crown-Willamette. Compare the January 30 pool-hall lease proposal in E-392; same printed name is a lead, not proven identity with that person, J. Rohrer or F. D. Rohberger. No Main Street number or evidence of pool-hall closure. E-399/S-444. [Capture](../evidence/source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+November 19 p6 obituary identifies John Rohrberg at 708 Center, engaged in unspecified local business (E-402/S-448/P-420). Compare January lease and October foundry proposals; no proven identity or direct 513 business assignment. [Capture](../evidence/source-captures/2026-12-05-1920-november-december-visual-review.md).
