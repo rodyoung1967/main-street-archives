@@ -1610,3 +1610,7 @@ All 72 original page images visually inspected, September 32/32 and October 40/4
 ## December 5, 2026 — November–December 1920 visual review
 
 65 newly inspected images; November 32/32, December 37/40, three OCR-only MF-087. John/Blanche Rohrberg residential identity lead, unnumbered pool hall and Price/Howland locators preserved. E-135/E-165 original pages reinspected. Annual 294/424, 130 uninspected, prior title discrepancy and late header/quality checks retained. Next retry earlier 127 gaps with issue navigation, then other source-class reconciliation. IN PROGRESS. [Capture](../evidence/source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## 6 December 2026 — 1920 standard compliance review
+
+Reviewed current AGENTS.md, RESEARCH-STANDARD.md, annual status, weekly manifest, year-end and targeted checkpoints, and manual dashboard. 1920 remains **IN PROGRESS**: 294/424 exposed weekly images inspected, 121 retrieval gaps and 9 OCR-only slots; Jan 9 p8 title identity unresolved. Added missing MF-085/MF-086 cross-references to 37 May/June gap entries without changing visual counts. [Consolidated checklist](1920-online-completion-checklist.md) records 14 manual groups and the online retry/source-class/integration gates; linked from canonical year-status and manual dashboard. No new historical fact, source inspection, outreach, fee or entity/timeline/YAML change. No source silence treated as negative evidence.
