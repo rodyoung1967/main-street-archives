@@ -4009,3 +4009,19 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 
 ## E-397 — Farr feed-store advertisement, Seventh and Monroe, July–August 1920
 **VISUALLY VERIFIED.** Oregon City Enterprise, July 30 and August 6, 1920, p2 (S-441–442), carries the advertisement of C. P. and W. W. Farr describing their purchase of the Reddaway property at Seventh and Monroe and opening of a feed store. This is a dated commercial representation, not independent deed evidence; repeat advertisements are not independent corroboration. Retain the feed-store location as a separate Farr geographic control, with no automatic merger into BUS-104 or BUS-013, no proven identity of the signatories from this item alone, and no 505 Main association. [Capture](source-captures/2026-12-05-1920-july-august-visual-review.md).
+
+## E-398 — Harding property city hall proposal
+
+**VISUALLY VERIFIED / DIRECT** for the reported wording. S-443. September 3, 1920 Enterprise p1 reports the $12,000 Harding property/building proposal defeated 3–4; Schram's Water Street site was an alternative. No street number, legal description, confirmed George A. Harding identity or completed acquisition. Compare the separate 1922 Harding property group without equating them. [Capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## E-399 — J. Rohrberg proposed brass foundry
+
+**VISUALLY VERIFIED / DIRECT** for the reported wording. S-444. October 1, 1920 Enterprise p4 names J. Rohrberg, resident for the past year, proposing a brass foundry near the Willamette Valley Southern station and work for Crown-Willamette. Compare the January 30 pool-hall lease proposal in E-392; same printed name is a lead, not proven identity with that person, J. Rohrer or F. D. Rohberger. No Main Street number or evidence of pool-hall closure. [Capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## E-400 — Price Brothers incorporation and new store opening
+
+**VISUALLY VERIFIED / DIRECT** for the reported wording. S-445 / S-446. October 8 p5 reports incorporation, naming A. A. Price, H. I. Price and Adolph R. Jacobs; Jacobs purchased the former A. R. Price interest. October 15 p1 reports the new department store opened Thursday October 14, with improved lighting, hardwood fixtures and mezzanine; previous store destroyed by fire. Compare January 9 project E-389 and December 30, 1921 Seventh/Main report E-388. No exact new-store number, real estate title or 503/505 construction; no equation with 1915 527 Main. [Capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## E-401 — Ohio Dentists Willamette Building locator
+
+**VISUALLY VERIFIED / DIRECT** for the reported wording. S-447. October 22, 1920 Enterprise p5 advertises Ohio Dentists, Dr. J. G. Nash manager, Willamette Building. Compare 1919 numbered ads at 507½ Main over Harding's Drug Store (E-263 through E-267). No number in the October advertisement; continuity of premises, building footprint, or date of any move not established. [Capture](source-captures/2026-12-05-1920-september-october-visual-review.md).

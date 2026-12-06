@@ -3833,3 +3833,23 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-442 — Oregon City Enterprise, 1920-08-06, page 2
 
 **VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-08-06/ed-1/seq-2.pdf). Repeat Farr feed-store advertisement; E-397. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-july-august-visual-review.md).
+
+## S-443 — Oregon City Enterprise, 1920-09-03, page 1
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-09-03/ed-1/seq-1.pdf). Harding city hall proposal; E-398. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## S-444 — Oregon City Enterprise, 1920-10-01, page 4
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-01/ed-1/seq-4.pdf). Rohrberg foundry proposal; E-399. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## S-445 — Oregon City Enterprise, 1920-10-08, page 5
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-08/ed-1/seq-5.pdf). Price Brothers incorporation; E-400. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## S-446 — Oregon City Enterprise, 1920-10-15, page 1
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-15/ed-1/seq-1.pdf). Price Brothers opening; E-400. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-september-october-visual-review.md).
+
+## S-447 — Oregon City Enterprise, 1920-10-22, page 5
+
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-10-22/ed-1/seq-5.pdf). Ohio Dentists named-building locator; E-401. No local PDF/hash newly preserved; [capture](source-captures/2026-12-05-1920-september-october-visual-review.md).

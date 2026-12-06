@@ -9,3 +9,7 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 [February source capture](../evidence/source-captures/2026-12-04-1920-february-visual-review.md).
 
 The October 10, 1918 Oregon City Courier p. 4 prints Home Restaurant at 513 Main (S-034). The January 30, 1920 Oregon Daily Journal (S-429) reports that the restaurant relinquished its Main Street lease to J. Rohrberg, who intended to move his pool hall in; it gives no number. The February 21, 1921 Morning Oregonian classified (S-430) offers an estate pool hall at 513 Main, Oregon City. Together these strongly support 513 as the 1920 conversion site, but do not establish opening date, licensee, uninterrupted use, shared ownership, or a link to 503 or 505. [Source capture](../evidence/source-captures/2026-12-05-home-restaurant-513-main-pool-hall.md).
+
+## October 1920 name-comparison lead
+
+October 1, 1920 Enterprise p4 names J. Rohrberg, resident for the past year, proposing a brass foundry near the Willamette Valley Southern station and work for Crown-Willamette. Compare the January 30 pool-hall lease proposal in E-392; same printed name is a lead, not proven identity with that person, J. Rohrer or F. D. Rohberger. No Main Street number or evidence of pool-hall closure. E-399/S-444. [Capture](../evidence/source-captures/2026-12-05-1920-september-october-visual-review.md).

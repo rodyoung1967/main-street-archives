@@ -23,3 +23,7 @@ The December 17, 1915 Enterprise display ad directly locates Price Bros. at Sixt
 
 
 January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hummel's plan for Methodist quarters above a proposed new Price Brothers store at the same church location. No number, construction completion or property ownership given; do not equate with 527 Main. E-389/S-424. [Capture](../evidence/source-captures/2026-12-04-1920-enterprise-january-02-09-visual-review.md).
+
+## October 1920 incorporation and opening
+
+October 8 p5 reports incorporation, naming A. A. Price, H. I. Price and Adolph R. Jacobs; Jacobs purchased the former A. R. Price interest. October 15 p1 reports the new department store opened Thursday October 14, with improved lighting, hardwood fixtures and mezzanine; previous store destroyed by fire. Compare January 9 project E-389 and December 30, 1921 Seventh/Main report E-388. No exact new-store number, real estate title or 503/505 construction; no equation with 1915 527 Main. E-400/S-445–446. [Capture](../evidence/source-captures/2026-12-05-1920-september-october-visual-review.md).

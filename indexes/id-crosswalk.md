@@ -1165,3 +1165,10 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 - `S-435` → `E-103`: same-day regional unequated address report.
 
 - `E-394` / `S-436` → `B-001`: February 1906 exact storefront address; later 1908 anchor remains valid.
+
+### September–October 1920 Enterprise
+
+- E-398/S-443: Harding city hall proposal, compare P-001/E-096 but no established identity or parcel.
+- E-399/S-444: Rohrberg foundry; compare E-392/BUS-120/P-419 without merging identities.
+- E-400/S-445–446 → BUS-028; compare E-389/E-388, no B-004 association for new premises established.
+- E-401/S-447 → BUS-106/P-397; compare E-263–267, no exact 1920 street number.

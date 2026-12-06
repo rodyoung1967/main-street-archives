@@ -890,3 +890,12 @@ February 13 p5: Clem Dollar's pool hall Main between Fifth and Sixth, reinspecti
 ### Additional dated evidence: November 19–21, 1955, 505 Main
 
 The same unnamed beer-and-pool sale offering ran in Albany and Eugene with the contact 9179. See the [505 Main timeline](timelines/505-main.md) and [newspaper capture](evidence/source-captures/1955-11-20-505-main-beer-pool-sale-ad-original-ocr.md).
+
+### September–October 1920 — dated controls
+
+- E-398 / S-443: September 3, 1920 Enterprise p1 reports the $12,000 Harding property/building proposal defeated 3–4; Schram's Water Street site was an alternative. No street number, legal description, confirmed George A. Harding identity or completed acquisition. Compare the separate 1922 Harding property group without equating them.
+- E-399 / S-444: October 1, 1920 Enterprise p4 names J. Rohrberg, resident for the past year, proposing a brass foundry near the Willamette Valley Southern station and work for Crown-Willamette. Compare the January 30 pool-hall lease proposal in E-392; same printed name is a lead, not proven identity with that person, J. Rohrer or F. D. Rohberger. No Main Street number or evidence of pool-hall closure.
+- E-400 / S-445 / S-446: October 8 p5 reports incorporation, naming A. A. Price, H. I. Price and Adolph R. Jacobs; Jacobs purchased the former A. R. Price interest. October 15 p1 reports the new department store opened Thursday October 14, with improved lighting, hardwood fixtures and mezzanine; previous store destroyed by fire. Compare January 9 project E-389 and December 30, 1921 Seventh/Main report E-388. No exact new-store number, real estate title or 503/505 construction; no equation with 1915 527 Main.
+- E-401 / S-447: October 22, 1920 Enterprise p5 advertises Ohio Dentists, Dr. J. G. Nash manager, Willamette Building. Compare 1919 numbered ads at 507½ Main over Harding's Drug Store (E-263 through E-267). No number in the October advertisement; continuity of premises, building footprint, or date of any move not established.
+
+[Original page review](evidence/source-captures/2026-12-05-1920-september-october-visual-review.md).

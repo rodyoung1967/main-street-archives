@@ -483,6 +483,7 @@ businesses:
     - E-116
     - E-119
     - E-377
+    - E-400
     related_sources:
     - S-120
     - S-121
@@ -496,6 +497,7 @@ businesses:
     notes: Al Price named proprietor in same-issue incident report. Electric-iron incident was Friday night of preceding week, January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hummel's plan for Methodist quarters above a proposed new Price Brothers store at the same church location. No number, construction completion or property ownership given; do not equate with 527 Main. E-389/S-424.
       calendar-derived 30 July, not Thursday. Incident-to-527 mapping is a same-issue inference. No Bailey & Price merger, real-estate
       ownership, closure or rebuilding claim.
+      October 1920 incorporation and new store opening reported (E-400); new premises exact number unresolved.
     related_people:
     - P-043
     - P-411
@@ -515,6 +517,8 @@ businesses:
     - S-133
     - S-407
     - S-410
+    - S-445
+    - S-446
     repository_file: businesses/price-bros.md
 
   - id: BUS-029
@@ -1354,9 +1358,10 @@ businesses:
       507½ Main over Harding's Drug Store. Dr. J. G. Nash is named manager on 10/17/31.
       The lower-floor exact number for Harding is not printed; do not convert the relation
       into direct Harding-at-507 proof, property ownership, or construction evidence.
+      October 22, 1920 ad prints Willamette Building but no number; no continuity or move established.
     related_people: [P-397]
-    related_evidence: [E-263, E-264, E-265, E-266, E-267]
-    related_sources: [S-289, S-290, S-291, S-292, S-293]
+    related_evidence: [E-263, E-264, E-265, E-266, E-267, E-401]
+    related_sources: [S-289, S-290, S-291, S-292, S-293, S-447]
 
 # 1919 September Enterprise visual review — 2026-09-07
   - id: BUS-107
@@ -1551,7 +1556,7 @@ businesses:
     name: Home Restaurant
     address: 513 Main Street, Oregon City (documented October 1918)
     repository_file: businesses/home-restaurant.md
-    notes: Business transfers reported January 2 and February 6 1920; planned billiard parlor conversion, opening date unresolved; 513 Main strongly supported as conversion site; no property title established.
+    notes: Business transfers reported January 2 and February 6 1920; planned billiard parlor conversion, opening date unresolved; 513 Main strongly supported as conversion site; no property title established. October Rohrberg foundry name-comparison lead only.
     related_people: [P-416, P-417, P-418, P-419]
-    related_evidence: [E-390, E-391, E-392]
-    related_sources: [S-034, S-425, S-426, S-429, S-430]
+    related_evidence: [E-390, E-391, E-392, E-399]
+    related_sources: [S-034, S-425, S-426, S-429, S-430, S-444]

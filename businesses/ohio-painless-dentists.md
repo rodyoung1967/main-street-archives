@@ -38,3 +38,7 @@ The visually verified **11 Apr. Enterprise p4** advertisement (`E-266` / `S-292`
 <!-- 1919 May Enterprise Courier visual review — 2026-09-07 -->
 
 The visually verified **16 May Enterprise p6** advertisement (`E-267` / `S-293`) repeats **Ohio Dentists**, **Dr. J. G. Nash, Manager**, **507½ Main Street**, **over Harding's Drug Store**, Phone 62. This extends the direct office-location run through **16 May 1919**. Harding's own lower-floor number remains unprinted in this ad.
+
+## October 1920 named-building locator
+
+October 22, 1920 Enterprise p5 advertises Ohio Dentists, Dr. J. G. Nash manager, Willamette Building. Compare 1919 numbered ads at 507½ Main over Harding's Drug Store (E-263 through E-267). No number in the October advertisement; continuity of premises, building footprint, or date of any move not established. E-401/S-447. [Capture](../evidence/source-captures/2026-12-05-1920-september-october-visual-review.md).

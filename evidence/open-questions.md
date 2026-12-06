@@ -425,3 +425,7 @@ The October 1918 address of BUS-120 is documented as 513 Main (E-392). Was the i
 ### OQ-001 / OQ-002 / OQ-003 targeted structural update, December 2026
 
 503: July 1922 fire attribution is a strong cross-source inference; a post-November-1922/by-May-1925 rebuild window is conditional on the photo interpretation. 505: the 1913 fire/top removal and January 1914 roof denial refine the predecessor-building question without proving total demolition. July 1922 survival and the possible rear alteration are separate. [Evidence and remaining gaps](../evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md).
+
+### September–October 1920 controls
+
+Which Harding property was proposed for city hall (E-398)? Was the October foundry proponent the January pool-hall lease prospect (E-399/E-392)? What was the new Price store's number and how did the 1919–1920 Nash office locators relate (E-400/E-401)? None resolves target construction or title without additional address evidence.

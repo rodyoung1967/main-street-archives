@@ -31,7 +31,7 @@
 | BUS-025 | [Hunsaker & Taylor liquor premises](hunsaker-taylor.md) | 501 Main | 3 October 1913 application; individual identities and Palace relationship unresolved. |
 | BUS-026 | [W. W. Bradley furniture](ww-bradley-furniture.md) | 507 Main | Dated August–October 1915 listings (`E-107`, `P-041`); no uninterrupted occupancy or Young-to-Bradley transfer assumed. |
 | BUS-027 | [H. P. Brightbill grocery](hp-brightbill-grocery.md) | 509 Main | Dated August–October 1915 listings (`E-107`, `P-042`); relationship to Henry Brightbill `P-034` remains unresolved. |
-| BUS-028 | [Price Bros. clothing store](price-bros.md) | 527 Main (5 Aug. 1915) | Al Price `P-043` named proprietor in same-issue incident report; distinct from Bailey & Price unless an identity/succession bridge is found. `E-107`. |
+| BUS-028 | [Price Bros. clothing store](price-bros.md) | 527 Main (5 Aug. 1915) | Al Price `P-043` named proprietor in same-issue incident report; distinct from Bailey & Price unless an identity/succession bridge is found. `E-107`. October 1920 incorporation/opening E-400, new number unresolved. |
 | BUS-029 | [F. F. Theroux pianos and sewing machines](ff-theroux.md) | 519 Main | Exact 1915 address (`E-107`, `P-044`); **4 Oct 1917 p2** directly repeats Theroux Music House at 519 Main (`E-120`/`S-134`). No uninterrupted-occupancy or target-storefront inference. |
 | BUS-030 | [Mass's Hotel and Restaurant](mass-hotel-restaurant.md) | Former Brunswick; Main near Seventh context, exact number open | Opening October 30, 1915 (calendar-derived), confirmed November 4; renovation/same quarters explicit, no deed proof. P-045; E-109. |
 | BUS-031 | [Portland Railway Light & Power Co. Electric Store](electric-store.md) | 617 Main (earlier); **619 Main by 1916–17** | 1915 Beaver/617 evidence; July 1916 move to Andresen 619; **4 Jan 1917 p2** directly repeats Andresen Bldg., 619 Main (`E-120`/`S-134`). Exact lease/move day unresolved. |
@@ -229,7 +229,7 @@ These records were already part of the evidence narrative but previously lacked 
 
 | ID | Business | Address / location | Notes |
 | --- | --- | --- | --- |
-| BUS-106 | [Ohio Painless Dentists / Ohio Dentists](ohio-painless-dentists.md) | **507½ Main** | Direct 2/10/17/31 Jan. 1919 advertisements; `P-397` J. G. Nash named manager on 10/17/31; wording says over Harding's Drug Store. Harding's lower exact number is not printed. `E-263` / `S-289`. |
+| BUS-106 | [Ohio Painless Dentists / Ohio Dentists](ohio-painless-dentists.md) | **507½ Main** | Direct 2/10/17/31 Jan. 1919 advertisements; `P-397` J. G. Nash named manager on 10/17/31; wording says over Harding's Drug Store. Harding's lower exact number is not printed. `E-263` / `S-289`. October 1920 Willamette Building, number unprinted (E-401). |
 
 | BUS-107 | [S. Fesznecker tin and repair shop](s-fesznecker-tin-repair.md) | Broadway earlier; building just south of post office by 12 Sep. 1919; exact number unresolved | Descriptive archive label, not a proved formal trade name. Direct move wording `E-271`; no 501/503/505 assignment. |
 <!-- 1919 September Enterprise visual review — 2026-09-07 -->
@@ -314,7 +314,7 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 | BUS-119 | [Ed Wheeler pool room](ed-wheeler-pool-room.md) | Sixth and Main, exact number unresolved | E-385/S-417; distinct from 505. |
 
 
-| BUS-120 | [Home Restaurant](home-restaurant.md) | Oregon City, number unresolved | E-390/S-425; E-391/S-426; P-416/P-417/P-418/P-419; intended billiard conversion, no 503/505 association. |
+| BUS-120 | [Home Restaurant](home-restaurant.md) | 513 Main (1918 direct; 1920 conversion inferred) | E-390/S-425; E-391/S-426; P-416/P-417/P-418/P-419; intended billiard conversion, no 503/505 association. E-392; E-399 name comparison only. |
 
 January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hummel's plan for Methodist quarters above a proposed new Price Brothers store at the same church location. No number, construction completion or property ownership given; do not equate with 527 Main. E-389/S-424.
 
