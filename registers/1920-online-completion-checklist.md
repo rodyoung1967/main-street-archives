@@ -63,3 +63,7 @@ No new historical evidence, person, business, building, timeline or YAML change 
 ### December 6, 2026 — January recovery and OHS holdings
 
 [Checkpoint](../evidence/source-captures/2026-12-06-1920-january-retry-and-ohs-holdings.md): all 24 January missing direct PDFs retried unsuccessfully; issue-root and representative viewer/alternate routes failed. Jan 9 p8 PDF/JP2 failed. OHS microfilm inventory pp31–32 visually verified: Morning Enterprise 1911–1933 and weekly Enterprise 1866–1922 (Cabinet I, Drawer 5); Banner Courier 1919–1950 (Cabinet I, Drawer 6). Confirm current issue-level holdings before requesting; fallback for MF-030, MF-081 and MF-082–087. No visual page count change, no outreach. 1920 IN PROGRESS; next March 5 p1.
+
+### December 6 — March navigation retry
+
+[Checkpoint](../evidence/source-captures/2026-12-06-1920-march-navigation-retry.md): all four March issue roots and representative viewer/JP2/PDF routes inaccessible. MF-083 unchanged; 30 March missing slots remain. Title inventories rechecked; census T625/T1224 routes identified, target schedules not yet inspected. Annual coverage 294/424, IN PROGRESS. Next April navigation and census ED identification. No outreach or historical entity changes.
