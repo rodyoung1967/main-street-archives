@@ -67,3 +67,8 @@ No new historical evidence, person, business, building, timeline or YAML change 
 ### December 6 — March navigation retry
 
 [Checkpoint](../evidence/source-captures/2026-12-06-1920-march-navigation-retry.md): all four March issue roots and representative viewer/JP2/PDF routes inaccessible. MF-083 unchanged; 30 March missing slots remain. Title inventories rechecked; census T625/T1224 routes identified, target schedules not yet inspected. Annual coverage 294/424, IN PROGRESS. Next April navigation and census ED identification. No outreach or historical entity changes.
+
+
+### December 6 — April recovery and source-class access check
+
+See `evidence/source-captures/2026-12-06-1920-april-navigation-retry.md`: five April issue roots and three representative page routes inaccessible; MF-084 retains all 36 missing slots. State inventory confirms six 1920 tax roll volumes and security microfilm (MF-019); census bulletin identifies four wards, ED mapping and schedules pending. No visual credit or historical claim changes; 294/424, IN PROGRESS. Next May navigation and census ED identification.
