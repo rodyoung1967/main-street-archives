@@ -768,3 +768,8 @@ The [County Clerk announcement](https://www.clackamas.us/news/2026-12-01/pardon-
 [Checkpoint](evidence/source-captures/2026-12-06-1920-march-navigation-retry.md): all four March issue roots and representative viewer/JP2/PDF routes inaccessible. MF-083 unchanged; 30 March missing slots remain. Title inventories rechecked; census T625/T1224 routes identified, target schedules not yet inspected. Annual coverage 294/424, IN PROGRESS. Next April navigation and census ED identification. No outreach or historical entity changes.
 
 **MF-056, December 7, 2026 — NYPL secondary fallback.** Try the local Oregon City route first; use OHS or NYPL sequentially as needed, not simultaneously. NYPL [ReCAP 12-29922 box list](https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/pdf_finding_aid/grdusteldir.pdf#page=288), boxes 2325 and 2326, gives candidate 1953–1956 and 1958 Portland-group editions; exact issue date and Oregon City exchange coverage are unverified. [Fallback draft](registers/research-requests/oregon-city-1953-1956-telephone-directory-9179-lookup-request-2026-09-07.md#additional-fallback-only--nypl-december-7-2026-not-sent). No request sent or fee approved; advertiser and subscriber still unidentified.
+
+
+### December 6 — April recovery and source-class access check
+
+See `evidence/source-captures/2026-12-06-1920-april-navigation-retry.md`: five April issue roots and three representative page routes inaccessible; MF-084 retains all 36 missing slots. State inventory confirms six 1920 tax roll volumes and security microfilm (MF-019); census bulletin identifies four wards, ED mapping and schedules pending. No visual credit or historical claim changes; 294/424, IN PROGRESS. Next May navigation and census ED identification.
