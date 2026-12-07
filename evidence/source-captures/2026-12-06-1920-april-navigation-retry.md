@@ -1,0 +1,9 @@
+# 1920 April navigation retry — 6 December 2026
+
+IN PROGRESS. All five issue roots at `https://oregonnews.uoregon.edu/lccn/sn00063700/1920-04-DD/ed-1/` (DD=02,09,16,23,30) returned inaccessible in the web retrieval tool. Additional exact attempts: April 9 `seq-1.pdf`, April 16 `seq-8.pdf`, April 23 `seq-1/` under the respective roots also inaccessible. No original image rendered. This is a bounded retry, not proof of archive outage or exhaustion of all alternate derivatives. MF-084 remains open for all 36 missing slots; retain OCR-only leads. Coverage unchanged 294/424.
+
+## Other source classes
+- [Federal 1920 Oregon population bulletin, table 4](https://www2.census.gov/library/publications/decennial/1920/bulletins/demographics/population-or-number-of-inhabitants.pdf#page=13): extracted table identifies four Oregon City wards; not a visual inspection or an ED-to-address mapping. [NARA census catalog](https://www.archives.gov/research/census/publications-microfilm-catalogs-census/1920/part-01.html) confirms T1224 boundary descriptions. Next locate Oregon City ED descriptions and T625 schedules; census residential addresses do not establish business occupancy.
+- [Oregon historical county records guide](https://sos.oregon.gov/archives/county-records-guide/pages/clackamas-inventory.aspx) lists six volumes of 1920 assessment and tax rolls at Clackamas County Archives and 1920 among security microfilm holdings. Catalog text only, not underlying rolls. Confirms existing MF-019 access route; exact Block 4 Lots 3–4 entries remain uninspected.
+
+No new historical entity facts; no changes to timeline, building, business, people, evidence/source claim registers, open questions, leads, crosswalk or YAML warranted by this access-only batch. No outreach or fees. Absence of evidence is not evidence of absence. Next May issue navigation and census ED identification; annual reconciliation remains open.
