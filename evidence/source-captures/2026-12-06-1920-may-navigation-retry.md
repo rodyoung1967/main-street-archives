@@ -1,0 +1,7 @@
+# May navigation retry — 6 December 2026
+
+IN PROGRESS. Latest annual checklist and manifest reviewed. Attempted issue roots https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/ , https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-14/ed-1/ and https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-28/ed-1/ ; representative direct PDF https://oregonnews.uoregon.edu/lccn/sn00063700/1920-05-07/ed-1/seq-1.pdf . All returned inaccessible via web retrieval; no original image inspected. This is not proof of universal inaccessibility. MF-085 remains open: May 7 pp1,3–8; May 14 pp1–4,6–8; May 28 pp3–8 (20). Existing manual fallback unchanged.
+
+Census access reconciliation: Oregon State Archives finding aid https://sos.oregon.gov/archives/records/Pages/aids-census.aspx lists 1920 population Soundex M1583 and schedules T625, with FamilySearch searchable database. NARA catalog https://www.archives.gov/research/census/publications-microfilm-catalogs-census/1920/part-01.html explicitly includes Oregon City and Clackamas County. These are finding aids, not original schedules. ED numbers and target operators still unresolved; next locate roll and district descriptions, then inspect schedules. Census residence is not proof of business premises.
+
+No new entity facts; no propagation to historical timeline, people, businesses, buildings, crosswalk or YAML warranted. No OCR credited, no outreach or fees. Coverage unchanged 294/424; annual source-class reconciliation pending. Next June issue navigation and census roll identification.
