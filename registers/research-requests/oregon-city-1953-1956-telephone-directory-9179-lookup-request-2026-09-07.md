@@ -113,3 +113,19 @@ Primary CCFHS current-information route:
 
 CCFHS / family-history library context:
 `https://clackamashistory.org/family-history-research-library`
+
+## Additional fallback only — NYPL, December 7, 2026 (not sent)
+
+Use after the local and OHS routes are exhausted or refer the inquiry here, not as duplicate parallel outreach. Confirm remote access/assistance through the [NYPL telephone directory guide](https://libguides.nypl.org/telephone/unitedstates) or [General Research consultation route](https://libcal.nypl.org/appointments/schwarzman). See the [catalog capture](../../evidence/source-captures/1953-1961-oregon-city-pacific-telephone-directory-9179-route-2026-09-07.md#december-7-2026-nypl-offsite-holding-locator-mf-056-fallback).
+
+**To:** NYPL General Research Division, generalresearch@nypl.org  
+**Subject:** Oregon City exchange lookup in ReCAP 12-29922, boxes 2325–2326
+
+Hello,
+
+Could you check the exact cover date and exchange coverage of the 1955 and 1956 Portland-group telephone directories in ReCAP 12-29922, boxes 2325 and 2326? The collection description mentions Oregon City, but a September 1955 Portland edition checked elsewhere omits it. A November 1955 Oregon City sale ad gives telephone 9179 for 505 Main Street without naming the advertiser.
+
+If an edition includes Oregon City, could you check the published subscriber for 9179, listings at 505 Main, Well/Wells/Welle/Welsh, Carl R. Harr, and poolroom or tavern listings? If the 1955 and 1956 editions do not cover Oregon City, the 1953, 1954 and 1958 editions in the same boxes are fallback checks. Please quote any fees before doing paid work and let me know whether a dated cover, coverage page and relevant entry images would be available.
+
+Thank you,
+Rodney Young

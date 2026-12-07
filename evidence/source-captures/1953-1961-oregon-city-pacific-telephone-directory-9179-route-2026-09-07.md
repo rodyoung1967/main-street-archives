@@ -143,3 +143,9 @@ Related records:
 - `evidence/source-captures/1953-oregon-city-vicinity-directory-lead.md`
 - `evidence/source-captures/1955-1956-505-post-sale-liquor-search-july-procedure-control-2026-09-07.md`
 - `evidence/source-captures/1960-oregon-city-directory-505-main-lead.md`
+
+## December 7, 2026: NYPL offsite holding locator (MF-056 fallback)
+
+The New York Public Library General Research Division's [United States telephone directories, ReCAP 12-29922](https://archives.nypl.org/grd/22190) finding aid describes Oregon City among the exchanges represented in its broad [Portland group (printed p. 284)](https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/pdf_finding_aid/grdusteldir.pdf#page=286). The [container list (printed p. 286)](https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/pdf_finding_aid/grdusteldir.pdf#page=288) gives **box 2325: 1953, 1954, 1955** and **box 2326: 1956 and 1958**. The separately labeled Oregon City run begins in 1961. The group description does not certify each edition's exchange coverage or month. The already checked September 1955 Portland book's coverage list omits Oregon City. No NYPL volume, issue cover, or 9179 listing was inspected.
+
+If the local route and OHS cannot locate the relevant issue, confirm each NYPL copy's exact title, cover date and exchange list first. Only then search any Oregon City pages for 9179, 505 Main, Wells/Well/Welle/Welsh, Harr, and the related classified categories. Availability for remote lookup and reproduction is unconfirmed. This is a verified collection locator plus an edition-level retrieval gap, not evidence for an occupant, subscriber, seller, sale or building event. No source/evidence ID, entity record, chronology or annual research status changes. No inquiry or fee authorized.
