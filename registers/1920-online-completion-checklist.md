@@ -72,3 +72,8 @@ No new historical evidence, person, business, building, timeline or YAML change 
 ### December 6 — April recovery and source-class access check
 
 See `evidence/source-captures/2026-12-06-1920-april-navigation-retry.md`: five April issue roots and three representative page routes inaccessible; MF-084 retains all 36 missing slots. State inventory confirms six 1920 tax roll volumes and security microfilm (MF-019); census bulletin identifies four wards, ED mapping and schedules pending. No visual credit or historical claim changes; 294/424, IN PROGRESS. Next May navigation and census ED identification.
+
+
+### December 6 — May recovery
+
+See `evidence/source-captures/2026-12-06-1920-may-navigation-retry.md`: three May issue roots and May 7 p1 PDF inaccessible; MF-085 retains 20 slots. Oregon State Archives M1583/T625 and NARA Oregon City catalog routes identified; schedules uninspected. No visual credit or historical changes; 294/424, IN PROGRESS. Next June navigation and census roll identification.
