@@ -77,3 +77,8 @@ See `evidence/source-captures/2026-12-06-1920-april-navigation-retry.md`: five A
 ### December 6 — May recovery
 
 See `evidence/source-captures/2026-12-06-1920-may-navigation-retry.md`: three May issue roots and May 7 p1 PDF inaccessible; MF-085 retains 20 slots. Oregon State Archives M1583/T625 and NARA Oregon City catalog routes identified; schedules uninspected. No visual credit or historical changes; 294/424, IN PROGRESS. Next June navigation and census roll identification.
+
+
+### December 7 — June recovery and census rolls
+
+[Checkpoint](../evidence/source-captures/2026-12-07-1920-june-recovery-census-rolls.md): prior conversation-only June issue/PDF failures preserved; new representative LOC routes for June 11 p3, June 18 p3 and June 25 p1 and UO June 25 p1 PDF inaccessible. MF-086 retains 17 gaps, no visual credit. NARA T625 roll 1491 covers Clackamas EDs 20–33 and 481; roll 1492 covers EDs 34–60. Secondary ED 52 Fourth Street citation is a navigation lead only. OCPL lists census microfilm and proceedings index as well as newspaper holdings. Exact target district/schedules and annual reconciliation remain pending. 294/424, IN PROGRESS; no historical entity changes or outreach.
