@@ -1632,3 +1632,8 @@ See `evidence/source-captures/2026-12-06-1920-april-navigation-retry.md`: five A
 ### December 6 — May recovery
 
 See `evidence/source-captures/2026-12-06-1920-may-navigation-retry.md`: three May issue roots and May 7 p1 PDF inaccessible; MF-085 retains 20 slots. Oregon State Archives M1583/T625 and NARA Oregon City catalog routes identified; schedules uninspected. No visual credit or historical changes; 294/424, IN PROGRESS. Next June navigation and census roll identification.
+
+
+### 2026-12-07 — 1920 June recovery and census navigation
+
+Read both standards at main 20775dd1c5a8dca17b6f7c501fffb1edaac878d4; reconciled checklist, canonical year status and manifest. Preserved prior conversation-only June failures and tested three representative LOC routes plus June 25 p1 UO PDF, all inaccessible. Verified official NARA roll catalog and local library holdings text; ED 52 is a secondary navigation lead only. See [checkpoint](../evidence/source-captures/2026-12-07-1920-june-recovery-census-rolls.md). MF-086 retains 17 gaps; 294/424 inspected, IN PROGRESS. No entity, timeline, evidence claim or YAML change warranted; manifest page states unchanged. No fees or outreach. Next: exact ED boundaries/schedules and annual source-class reconciliation.
