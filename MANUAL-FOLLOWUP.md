@@ -778,3 +778,8 @@ See `evidence/source-captures/2026-12-06-1920-april-navigation-retry.md`: five A
 ### December 6 — May recovery
 
 See `evidence/source-captures/2026-12-06-1920-may-navigation-retry.md`: three May issue roots and May 7 p1 PDF inaccessible; MF-085 retains 20 slots. Oregon State Archives M1583/T625 and NARA Oregon City catalog routes identified; schedules uninspected. No visual credit or historical changes; 294/424, IN PROGRESS. Next June navigation and census roll identification.
+
+
+### 1920 June recovery / census access addendum — 2026-12-07
+
+MF-086 remains open for all 17 specified June pages; see [June checkpoint](evidence/source-captures/2026-12-07-1920-june-recovery-census-rolls.md) for exact failed representative routes. Oregon City Public Library lists weekly and daily Enterprise, Banner-Courier, census microfilm 1850–1930 and council proceedings index; confirm specific reel/issue holdings before visit (MF-030, MF-041, MF-081–087). Census roll navigation: T625-1491/1492, exact target ED unresolved; online reconciliation continues, no separate manual-only census disposition yet. No contact or fees.
