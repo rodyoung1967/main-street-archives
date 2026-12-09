@@ -783,3 +783,7 @@ See `evidence/source-captures/2026-12-06-1920-may-navigation-retry.md`: three Ma
 ### 1920 June recovery / census access addendum — 2026-12-07
 
 MF-086 remains open for all 17 specified June pages; see [June checkpoint](evidence/source-captures/2026-12-07-1920-june-recovery-census-rolls.md) for exact failed representative routes. Oregon City Public Library lists weekly and daily Enterprise, Banner-Courier, census microfilm 1850–1930 and council proceedings index; confirm specific reel/issue holdings before visit (MF-030, MF-041, MF-081–087). Census roll navigation: T625-1491/1492, exact target ED unresolved; online reconciliation continues, no separate manual-only census disposition yet. No contact or fees.
+
+### December 9 access supplement — MF-040, MF-083, MF-084 and MF-086
+
+The [Genealogical Forum of Oregon reading-room route](evidence/source-captures/2026-12-09-1920-gfo-reading-room-route.md) can test NewspaperArchive and FamilySearch Affiliate Library access in one Portland visit. Verify the October 1 weekly Enterprise control, then test the specified March, April and June recovery pages and the 1919–20 Polk Oregon City entries. This venue has not been shown to expose the requested images; Oregon City Public Library weekly microfilm remains the newspaper fallback. Existing callouts stay open. No visit, outreach, fee or new visual credit.
