@@ -82,3 +82,7 @@ See `evidence/source-captures/2026-12-06-1920-may-navigation-retry.md`: three Ma
 ### December 7 — June recovery and census rolls
 
 [Checkpoint](../evidence/source-captures/2026-12-07-1920-june-recovery-census-rolls.md): prior conversation-only June issue/PDF failures preserved; new representative LOC routes for June 11 p3, June 18 p3 and June 25 p1 and UO June 25 p1 PDF inaccessible. MF-086 retains 17 gaps, no visual credit. NARA T625 roll 1491 covers Clackamas EDs 20–33 and 481; roll 1492 covers EDs 34–60. Secondary ED 52 Fourth Street citation is a navigation lead only. OCPL lists census microfilm and proceedings index as well as newspaper holdings. Exact target district/schedules and annual reconciliation remain pending. 294/424, IN PROGRESS; no historical entity changes or outreach.
+
+## December 9 alternate reading-room route
+
+[Access note and exact test queue](../evidence/source-captures/2026-12-09-1920-gfo-reading-room-route.md): GFO in Portland lists NewspaperArchive and FamilySearch Affiliate Library access on its computers. Use the October 1 p. 3 control, then MF-083, MF-084 and MF-086 selected pages plus MF-040 directory images. Coverage and image access not established; fall back to Oregon City Public Library weekly microfilm. No new visual credit, no changes to counts or **IN PROGRESS** status.
