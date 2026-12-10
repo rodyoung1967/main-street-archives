@@ -71,6 +71,10 @@ Rodney Young
 **Known access:** Ancestry's U.S. City Directories collection exposes the 1960 edition as image-online; a FamilySearch Library catalog route also exists but did not expose target pages in the current research environment.  
 **Status:** **RESTRICTED-DIGITAL / MANUAL LOOKUP — provider to be selected before dispatch; no paid access authorized.**
 
+
+
+**Access update (2026-12-10):** The [GFO and Oregon City Public Library Ancestry routes](../../evidence/source-captures/2026-12-09-1920-gfo-reading-room-route.md#1960-oregon-city-directory-add-on-mf-058-checked-2026-12-10) are confirmed; the exact pages remain unchecked. Include Well's/Wells in the alphabetical and classified searches because the 1960 photograph (S-322 / E-295 / IMG-0771) shows WELLS. Inspect 1953 afterward as a comparison if time permits, not as a substitute for the 1955 phone book.
+
 ### Lookup specification
 
 Inspect the original 1960 volume for:
@@ -99,7 +103,7 @@ Use an already-authorized/user-accessible subscription or a library/FamilySearch
 
 ## Request C — Genealogical Forum of Oregon: 1964 Polk directory
 
-**Holding:** `TF0763 — Oregon City Directory 1964 — R. L. Polk & Co.`  
+**Locator:** `TF0763 — Oregon City Directory 1964 — R. L. Polk & Co.` appears in the [GFO sale inventory, p. 20](https://gfo.org/file_download/inline/fc3b79ad-cc0d-45eb-babb-5e294ec31089#page=20). Confirm a consultable copy before relying on this route; no purchase or paid lookup authorized.  
 **Provider:** Genealogical Forum of Oregon  
 **Current research-service fee:** $15 per half hour, $15 minimum, as posted by GFO.  
 **Status:** **DRAFT READY / FEE NOT AUTHORIZED**  
@@ -109,7 +113,7 @@ Use an already-authorized/user-accessible subscription or a library/FamilySearch
 
 Hello,
 
-I am researching the business history of **505 Main Street in Oregon City** and would like a focused lookup in GFO holding **TF0763 — Oregon City Directory 1964 — R. L. Polk & Co.**
+I am researching the business history of **505 Main Street in Oregon City** and would like a focused lookup in **TF0763 — Oregon City Directory 1964 — R. L. Polk & Co.**, listed in your sale inventory. Could you first confirm whether there is a copy available for consultation?
 
 Would you please capture the relevant full pages/entries for:
 
@@ -223,7 +227,7 @@ Do not launch a blind multi-year page-order request if a directory/OLCC/assumed-
 
 1. Clackamas County **1959–1964 assumed-business-name reels**.
 2. Actual **1960 Oregon City directory**.
-3. GFO **1964 Polk directory** if the $15 minimum is explicitly approved.
+3. **1964 Polk directory** if a consultable copy is confirmed; obtain explicit approval for any fee.
 4. Oregon State Archives **permanent OLCC Commission Meeting Records**.
 5. *Enterprise-Courier* microfilm, preferably narrowed by a date/name found in steps 1–4.
 
