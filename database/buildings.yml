@@ -235,6 +235,7 @@ buildings:
       - E-284
       - E-285
       - E-295
+      - E-407
     related_sources:
       - S-130
       - S-021
@@ -276,6 +277,7 @@ buildings:
       - S-311
       - S-312
       - S-322
+      - S-453
     related_maps:
       - SM-002
       - SM-003

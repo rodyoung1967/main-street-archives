@@ -23,6 +23,7 @@ people:
     - E-109
     - E-119
     - E-297
+    - E-407
     related_sources:
     - S-148
     - S-143
@@ -31,6 +32,7 @@ people:
     - S-121
     - S-133
     - S-324
+    - S-453
 
   - id: P-002
     name: Dr. Bailey

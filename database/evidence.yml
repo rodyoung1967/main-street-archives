@@ -6019,7 +6019,7 @@ evidence:
     claims:
       - "The January 8, 1914 Oregon City Courier reports that the council rejected, for the second time, a permit for a new roof on George A. Harding’s recently fire-damaged frame building on Main Street, under the ordinance barring frame buildings within the fire limits. Owner, timing, location and roof damage strongly link it to the Chicago Store fire at the site inferred as 505. The article gives no number and no subsequent demolition, construction or occupancy date."
     confidence: Direct for the denial and owner as reported; strong cross-source inference for address; later work unresolved.
-    related_sources: [S-434]
+    related_sources: [S-434, S-454]
     related_people: [P-001]
     related_buildings: [B-002]
     repository_file: evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md
@@ -6032,4 +6032,16 @@ evidence:
     confidence: Direct for the printed name and address.
     related_sources: [S-436]
     related_buildings: [B-001]
+    repository_file: evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md
+
+  - id: E-407
+    name: Harding repair permit revoked on December 31, 1913
+    type: Primary municipal minutes, visually verified
+    claims:
+      - "Printed page 401 records a recently granted repair permit for George A. Harding's recently burned building and revokes it."
+      - "No address, permit number, original grant date, completed work or reason is stated."
+    confidence: "Direct for the grant and revocation; strong cross-source inference for candidate 505 Main. No demolition or rebuilding date."
+    related_sources: [S-453]
+    related_people: [P-001]
+    related_buildings: [B-002]
     repository_file: evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md

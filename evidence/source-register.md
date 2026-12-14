@@ -3800,7 +3800,7 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 
 ## S-434 — Oregon City Courier, January 8, 1914, page 10
 
-**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063698/1914-01-08/ed-1/seq-10.pdf); repository PDF `newspapers/oregon-city-courier/1914-01-08-page-10-harding-roof-permit.pdf`; SHA-256 `463f5b1f59fcc45f13c7dd730316e1ca6aa21ed1a1a219278e01fb07918ab11e`. Related evidence: `E-393`. Council turned down a permit for a new roof for the second time under the fire-limits ordinance; George A. Harding named as owner.
+**VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063698/1914-01-08/ed-1/seq-10.pdf); repository PDF `newspapers/oregon-city-courier/1914-01-08-page-10-harding-roof-permit.pdf`; SHA-256 `463f5b1f59fcc45f13c7dd730316e1ca6aa21ed1a1a219278e01fb07918ab11e`. Related evidence: `E-393`. Council turned down a permit for a new roof for the second time under the fire-limits ordinance; George A. Harding named as owner. [Front-page opening](https://oregonnews.uoregon.edu/lccn/sn00063698/1914-01-08/ed-1/seq-1.pdf) visually verified for Wednesday-night chronology and the continuation to p. 10. Likely January 7 session; see the municipal date control `S-454` and separate December revocation `S-453`.
 
 ## S-435 — Medford Mail Tribune, July 18, 1922, page 1
 
@@ -3873,3 +3873,11 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-452 — Oregon City Enterprise, 1920-12-24, page 5
 
 **VISUALLY VERIFIED.** [Original page](https://oregonnews.uoregon.edu/lccn/sn00063700/1920-12-24/ed-1/seq-5.pdf). New Brunswick proprietor; E-406. No local PDF/hash newly retained. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## S-453 — Oregon City Council minutes, December 31, 1913
+
+**VISUALLY VERIFIED**, printed pp. 400–401 (PDF pp. 1–2). [Original city scan](https://portal.laserfiche.com/Portal/DocView.aspx?id=384911&repo=r-5a2dbf36); [repository PDF](../records/municipal/commission-minutes/1913-12-31-oregon-city-council-minutes.pdf); SHA-256 `3e5196904a0de77fb247a7824124a04aab20f5532588f9355b498ec88e0cfb23`. Laserfiche 384911, OCRD/16/5141 / OR_4866867. Direct prior repair-permit grant and December 31 revocation; unnumbered building. `E-407`.
+
+## S-454 — Oregon City Council minutes, January 7, 1914
+
+**VISUALLY VERIFIED** session header and December 29 reference, printed p. 404 (PDF p. 2); seven-page text layer screened, no Harding item located. [Original city scan](https://portal.laserfiche.com/Portal/DocView.aspx?id=386792&repo=r-5a2dbf36); [repository PDF](../records/municipal/commission-minutes/1914-01-07-oregon-city-council-minutes.pdf); SHA-256 `b0b6abeb5ecceb34e9bcc014f66a7332ca898cf8991628214c2c660e537a773b`. Laserfiche 386792, OCRD/16/2917 / OR_4795012. Meeting-date control for `E-393`, not official confirmation of that refusal.

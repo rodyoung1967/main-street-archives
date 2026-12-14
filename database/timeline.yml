@@ -1360,3 +1360,12 @@ timeline:
     confidence: Direct for the report. Existing quarters number and new project outcome remain open.
     related_evidence: [E-383]
     related_sources: [S-415]
+
+  - id: T-126
+    date: "1913-12-31"
+    title: Harding repair permit revoked
+    summary: "The Oregon City Council minutes record that a recently granted repair permit for George A. Harding's burned building was revoked."
+    confidence: "Direct municipal action, inferred 505 link, no demolition or rebuild proof."
+    related_evidence: [E-407]
+    related_sources: [S-453]
+    related_buildings: [B-002]

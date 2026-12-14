@@ -3996,6 +3996,8 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 
 **VISUALLY VERIFIED / DIRECT** for the municipality’s reported action; **STRONG CROSS-SOURCE INFERENCE** for the match to the 505 fire. `S-434`; compare `E-171`. The January 8, 1914 Oregon City Courier reports that the council rejected, for the second time, a permit for a new roof on George A. Harding’s recently fire-damaged frame building on Main Street, under the ordinance barring frame buildings within the fire limits. Owner, timing, location and roof damage strongly link it to the Chicago Store fire at the site inferred as 505. The article gives no number and no subsequent demolition, construction or occupancy date. [Capture](source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md).
 
+**December 14 follow-up:** The visually checked front page places the reported meeting on Wednesday night, likely January 7. `S-454` independently dates the matching session but does not independently confirm the Harding refusal. `E-407` / `S-453` separately documents an earlier granted permit revoked December 31.
+
 ## E-394 — H. P. Brightbill advertised at 503 Main in February 1906
 
 **DOCUMENTED / DIRECT; VISUALLY VERIFIED.** `S-436`; compare the later `E-042`. A visually verified maple-syrup advertisement prints H. P. Brightbill at 503 Main Street, moving the earliest currently recovered exact-address anchor for this storefront from 1908 back to February 1906. It does not date the surviving structure, establish ownership, or date establishment of the street-numbering program.
@@ -4045,3 +4047,7 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 ## E-406 — New Brunswick restaurant proprietor
 
 **VISUALLY VERIFIED / DIRECT** for reported wording. S-452. December 24 p5 reports Chas. Catta, proprietor of the New Brunswick restaurant, acquitted of a milk-quality charge. No restaurant street number or evidence of connection to target premises. Retain as name/operator comparison lead only. [Capture](source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## E-407 — Council revoked Harding’s already-granted repair permit, December 31, 1913
+
+**VISUALLY VERIFIED / DIRECT** for the prior grant and dated revocation on `S-453`, printed p. 401; **STRONG CROSS-SOURCE INFERENCE** for connection to the December Chicago Store fire at candidate 505 (`E-171`, `E-393`). No site number, permit number, initial grant date, reason, work completion, demolition or rebuild is stated. The January newspaper roof refusal remains separate. `P-001` / `B-002` / `T-126`. [Capture](source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md#december-14-official-repair-permit-revocation-recovered).

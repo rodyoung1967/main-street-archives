@@ -83,3 +83,5 @@ High-priority sources to locate:
 CCHS MOT:P-498 (`S-211` / `E-191` / `IMG-0740`) catalogs **Harding Drug Store - 505 Main Street** at **circa 1885**. The full frame visibly bears the George A. Harding storefront fascia but no readable street number. The catalog's JAH 11/2022 note saying Harding moved north and George Young moved into this location is retained as a retrospective annotation. It does not independently date a Harding→Young succession, establish title, or prove survival of the photographed structure.
 
 September 3, 1920 Enterprise p1 reports a defeated proposal for the Harding property/building for city hall at $12,000 (E-398/S-443). No numbered address or confirmed identification with this person or his later reported property group.
+
+The December 31, 1913 Oregon City Council minutes directly record that an earlier permit to Harding to repair a recently burned building was revoked (`E-407` / `S-453`). The address is not stated. The Chicago Store/505 connection is a strong cross-source inference, not a municipal title or demolition record.

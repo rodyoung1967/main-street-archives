@@ -3391,3 +3391,15 @@ sources:
     url: https://oregonnews.uoregon.edu/lccn/sn00063700/1906-02-09/ed-1/seq-4.pdf
     related_evidence: [E-394]
     notes: "Brightbill maple-syrup advertisement, visually verified; repository PDF newspapers/oregon-city-enterprise/1906-02-09-page-4-brightbill-503-main.pdf; SHA-256 c287b88d59c415f87c2256957f7f921f11fe91f909ade61a351f8fcaf2289998."
+
+  - id: S-453
+    name: "Oregon City Council minutes, December 31, 1913"
+    url: "https://portal.laserfiche.com/Portal/DocView.aspx?id=384911&repo=r-5a2dbf36"
+    related_evidence: [E-407]
+    notes: "Laserfiche 384911, OCRD/16/5141, OR_4866867. Visually verified printed pp. 400–401; permit revocation p. 401. PDF: records/municipal/commission-minutes/1913-12-31-oregon-city-council-minutes.pdf; SHA-256 3e5196904a0de77fb247a7824124a04aab20f5532588f9355b498ec88e0cfb23."
+
+  - id: S-454
+    name: "Oregon City Council minutes, January 7, 1914"
+    url: "https://portal.laserfiche.com/Portal/DocView.aspx?id=386792&repo=r-5a2dbf36"
+    related_evidence: [E-393]
+    notes: "Laserfiche 386792, OCRD/16/2917, OR_4795012. Visually verified printed p. 404; seven-page text screen found no Harding item. Meeting-date control only. PDF: records/municipal/commission-minutes/1914-01-07-oregon-city-council-minutes.pdf; SHA-256 b0b6abeb5ecceb34e9bcc014f66a7332ca898cf8991628214c2c660e537a773b."

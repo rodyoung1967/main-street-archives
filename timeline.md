@@ -909,3 +909,7 @@ The same unnamed beer-and-pool sale offering ran in Albany and Eugene with the c
 - E-406/S-452: December 24 p5 reports Chas. Catta, proprietor of the New Brunswick restaurant, acquitted of a milk-quality charge. No restaurant street number or evidence of connection to target premises. Retain as name/operator comparison lead only.
 
 [Review](evidence/source-captures/2026-12-05-1920-november-december-visual-review.md).
+
+## 31 December 1913 — Harding repair permit revoked
+
+Official Oregon City Council minutes, printed p. 401, record the revocation of a repair permit previously granted to George A. Harding for a recently burned building. The December Chicago Store fire at inferred 505 Main is the strong cross-source match, not an address printed in the minutes. The January 8 Courier separately reports a roof-permit refusal, likely at the January 7 session. Neither source dates actual demolition or replacement. `T-126` / `E-407` / `S-453`; compare `E-171`, `E-393`, `S-454`.

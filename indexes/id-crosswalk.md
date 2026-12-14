@@ -1179,3 +1179,5 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 - E-403/S-449: unnumbered pool hall; compare E-135/S-150 without merging premises.
 - E-404/S-450 → BUS-028; E-405/S-451 → P-422 and BUS-028 building context, exact store entrance number unresolved.
 - E-406/S-452 → P-423, New Brunswick restaurant proprietor; no target address.
+
+- `E-407` / `S-453` / `T-126` → `P-001` and candidate `B-002`: official December 31 Harding permit revocation; the building number is inferred. `S-454` controls the January council session date for `E-393`, not the reported refusal itself.
