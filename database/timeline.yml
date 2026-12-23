@@ -1369,3 +1369,13 @@ timeline:
     related_evidence: [E-407]
     related_sources: [S-453]
     related_buildings: [B-002]
+
+  - id: T-127
+    date: "2026-11-05"
+    title: "Cognitive Surplus announcement at 503 Main"
+    summary: "Cognitive Surplus publicly lists 503 Main St, Oregon City, as coming soon (retailer webpage accessed December 22, 2026 Pacific). Whatnow's November 5, 2026 report gives a tentative February 2027 opening and reports White Rabbit Book Cafe's final day as November 1, 2026. The article attributes the plans to OregonLive, not an independent second confirmation of the opening date. Actual opening, tenancy, lease, title and structural work remain unverified."
+    confidence: "Report date, not opening date; retailer listing checked December 22."
+    related_buildings: [B-001]
+    related_businesses: [BUS-018, BUS-121]
+    related_evidence: [E-408]
+    related_sources: [S-455, S-456]

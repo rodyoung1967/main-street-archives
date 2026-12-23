@@ -3403,3 +3403,15 @@ sources:
     url: "https://portal.laserfiche.com/Portal/DocView.aspx?id=386792&repo=r-5a2dbf36"
     related_evidence: [E-393]
     notes: "Laserfiche 386792, OCRD/16/2917, OR_4795012. Visually verified printed p. 404; seven-page text screen found no Harding item. Meeting-date control only. PDF: records/municipal/commission-minutes/1914-01-07-oregon-city-council-minutes.pdf; SHA-256 b0b6abeb5ecceb34e9bcc014f66a7332ca898cf8991628214c2c660e537a773b."
+
+  - id: S-455
+    name: "Cognitive Surplus retail locations page, accessed December 22, 2026 Pacific"
+    url: https://cognitive-surplus.com/pages/visit-us-shop-in-person
+    related_evidence: [E-408]
+    notes: "Direct published prospective address, no opening date. Web text, no local binary."
+
+  - id: S-456
+    name: "Whatnow, November 5, 2026, Cognitive Surplus to Open Science-Themed Gift Shop"
+    url: https://whatnow.com/portland/retail/cognitive-surplus-to-open-science-themed-gift-shop/
+    related_evidence: [E-408]
+    notes: "Secondary report; prior shop final day November 1, February 2027 tentative. Attributes plans to OregonLive."

@@ -3,11 +3,11 @@
 ## Archive IDs
 
 - Building ID: `B-001`
-- Related businesses: `BUS-001`, `BUS-002`, `BUS-003`, `BUS-004`, `BUS-018`, `BUS-019`, `BUS-020`, `BUS-078`
+- Related businesses: `BUS-001`, `BUS-002`, `BUS-003`, `BUS-004`, `BUS-018`, `BUS-019`, `BUS-020`, `BUS-078`, `BUS-121`
 - Related people: `P-003`, `P-004`, `P-006`, `P-007`, `P-008`, `P-014`, `P-015`, `P-016`, `P-017`, `P-021`, `P-022`, `P-023`, `P-024`, `P-025`, `P-034`, `P-035`, `P-036`, `P-394`
 - Related artifacts: `A-001`, `A-002`
-- Related evidence: `E-001`, `E-002`, `E-003`, `E-007`, `E-009`, `E-011`, `E-012`, `E-015`, `E-019`, `E-020`, `E-021`, `E-022`, `E-023`, `E-024`, `E-025`, `E-032`, `E-040`, `E-042`, `E-043`, `E-044`, `E-045`, `E-047`, `E-048`, `E-049`, `E-094`, `E-095`, `E-096`, `E-097`, `E-098`, `E-099`, `E-103`, `E-108`, `E-193`, `E-194`, `E-195`, `E-197`, `E-213`, `E-225`, `E-228`, `E-229`, `E-230`, `E-255`, `E-256`, `E-259`, `E-348`
-- Related sources: `S-001`, `S-002`, `S-003`, `S-010`, `S-021`, `S-023`, `S-024`, `S-025`, `S-026`, `S-027`, `S-028`, `S-048`, `S-107`, `S-108`, `S-109`, `S-110`, `S-111`, `S-112`, `S-113`, `S-114`, `S-115`, `S-117`, `S-213`, `S-214`, `S-215`, `S-217`, `S-239`, `S-251`, `S-254`, `S-255`, `S-256`, `S-282`, `S-283`, `S-285`, `S-372`, `S-373`
+- Related evidence: `E-001`, `E-002`, `E-003`, `E-007`, `E-009`, `E-011`, `E-012`, `E-015`, `E-019`, `E-020`, `E-021`, `E-022`, `E-023`, `E-024`, `E-025`, `E-032`, `E-040`, `E-042`, `E-043`, `E-044`, `E-045`, `E-047`, `E-048`, `E-049`, `E-094`, `E-095`, `E-096`, `E-097`, `E-098`, `E-099`, `E-103`, `E-108`, `E-193`, `E-194`, `E-195`, `E-197`, `E-213`, `E-225`, `E-228`, `E-229`, `E-230`, `E-255`, `E-256`, `E-259`, `E-348`, `E-408`
+- Related sources: `S-001`, `S-002`, `S-003`, `S-010`, `S-021`, `S-023`, `S-024`, `S-025`, `S-026`, `S-027`, `S-028`, `S-048`, `S-107`, `S-108`, `S-109`, `S-110`, `S-111`, `S-112`, `S-113`, `S-114`, `S-115`, `S-117`, `S-213`, `S-214`, `S-215`, `S-217`, `S-239`, `S-251`, `S-254`, `S-255`, `S-256`, `S-282`, `S-283`, `S-285`, `S-372`, `S-373`, `S-455`, `S-456`
 - Unified timeline: [503 Main Street](../timelines/503-main.md)
 
 ## Known / Working History
@@ -319,3 +319,7 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 The July 1922 local reports establish an origin structure with a shoe-store portion and vacant former tailoring portion, both in the fire-stricken row. The project’s later frontage reconstruction places this at 503 by strong cross-source inference, not by a numbered newspaper statement. The August 17–18 reports document Gates’s two-story hollow-tile corner replacement with two ground-floor storerooms, but do not place either room at 503. The November 1922 bluff photo shows an apparent separation at the 503 position on the steward’s interpretation; shadow, perspective and facade geometry preclude a firm vacancy conclusion. The May 1925 Sanborn directly maps a one-story restaurant at 503 and a separately labeled two-story tile store at 501. If the November gap is real, the replacement window is after that view and by May 1925; without it, the exact rebuilding date remains open. The City’s c.1919 survey date is a retrospective estimate, not a construction record. [Evidence comparison](../evidence/source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md).
 
 **February 9, 1906:** A visually verified maple-syrup advertisement prints H. P. Brightbill at 503 Main Street, moving the earliest currently recovered exact-address anchor for this storefront from 1908 back to February 1906. It does not date the surviving structure, establish ownership, or date establishment of the street-numbering program. See `E-394` / `S-436`.
+
+## November–December 2026 — announced retail transition at 503
+
+Cognitive Surplus publicly lists 503 Main St, Oregon City, as coming soon (retailer webpage accessed December 22, 2026 Pacific). Whatnow's November 5, 2026 report gives a tentative February 2027 opening and reports White Rabbit Book Cafe's final day as November 1, 2026. The article attributes the plans to OregonLive, not an independent second confirmation of the opening date. Actual opening, tenancy, lease, title and structural work remain unverified. `E-408` / `S-455` / `S-456` / `T-127`; [source capture](../evidence/source-captures/2026-12-22-503-main-cognitive-surplus-announcement.md).

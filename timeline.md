@@ -913,3 +913,7 @@ The same unnamed beer-and-pool sale offering ran in Albany and Eugene with the c
 ## 31 December 1913 — Harding repair permit revoked
 
 Official Oregon City Council minutes, printed p. 401, record the revocation of a repair permit previously granted to George A. Harding for a recently burned building. The December Chicago Store fire at inferred 505 Main is the strong cross-source match, not an address printed in the minutes. The January 8 Courier separately reports a roof-permit refusal, likely at the January 7 session. Neither source dates actual demolition or replacement. `T-126` / `E-407` / `S-453`; compare `E-171`, `E-393`, `S-454`.
+
+## November–December 2026 — announced retail transition at 503
+
+Cognitive Surplus publicly lists 503 Main St, Oregon City, as coming soon (retailer webpage accessed December 22, 2026 Pacific). Whatnow's November 5, 2026 report gives a tentative February 2027 opening and reports White Rabbit Book Cafe's final day as November 1, 2026. The article attributes the plans to OregonLive, not an independent second confirmation of the opening date. Actual opening, tenancy, lease, title and structural work remain unverified. `E-408` / `S-455` / `S-456` / `T-127`; [source capture](evidence/source-captures/2026-12-22-503-main-cognitive-surplus-announcement.md).

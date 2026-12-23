@@ -435,3 +435,7 @@ Which Harding property was proposed for city hall (E-398)? Was the October found
 ### Year-end 1920 identity and address controls
 
 Is John Rohrberg of 708 Center the January pool-hall lease prospect or October foundry proponent (E-402/E-392/E-399)? Probate, census and license evidence required. Is 620 Main the store's entrance or only Howland's leased office (E-404/E-405)? No 503/505 title, occupancy or construction change established.
+
+### 503 Main prospective retailer
+
+When did Cognitive Surplus actually open at 503 Main, if it did? The retailer's future-location listing and secondary February 2027 estimate do not establish an actual opening, lease or title. E-408.

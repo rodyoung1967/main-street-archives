@@ -4051,3 +4051,7 @@ February 6, 1920 Enterprise p5 reports J. D. Bell sold the Home Restaurant to J.
 ## E-407 — Council revoked Harding’s already-granted repair permit, December 31, 1913
 
 **VISUALLY VERIFIED / DIRECT** for the prior grant and dated revocation on `S-453`, printed p. 401; **STRONG CROSS-SOURCE INFERENCE** for connection to the December Chicago Store fire at candidate 505 (`E-171`, `E-393`). No site number, permit number, initial grant date, reason, work completion, demolition or rebuild is stated. The January newspaper roof refusal remains separate. `P-001` / `B-002` / `T-126`. [Capture](source-captures/2026-12-05-503-505-demolition-rebuild-evidence.md#december-14-official-repair-permit-revocation-recovered).
+
+## E-408 — 503 Main announced Cognitive Surplus location and reported White Rabbit closure
+
+**DOCUMENTED / DIRECT** for retailer's prospective address (S-455); **SECONDARY REPORT** for White Rabbit's reported last day and tentative opening month (S-456). Cognitive Surplus publicly lists 503 Main St, Oregon City, as coming soon (retailer webpage accessed December 22, 2026 Pacific). Whatnow's November 5, 2026 report gives a tentative February 2027 opening and reports White Rabbit Book Cafe's final day as November 1, 2026. The article attributes the plans to OregonLive, not an independent second confirmation of the opening date. Actual opening, tenancy, lease, title and structural work remain unverified. `B-001` / `BUS-018` / `BUS-121` / `T-127`. [Capture](source-captures/2026-12-22-503-main-cognitive-surplus-announcement.md).

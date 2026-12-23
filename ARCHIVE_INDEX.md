@@ -588,3 +588,7 @@ The June Enterprise audit (`S-281` / `E-254`) includes an 8 June 1917 council re
 ### 1915 Enterprise through October 29
 
 The [October audit](evidence/source-captures/1915-enterprise-pages-313-352.md) adds 40 original scans and brings contiguous 1915 Enterprise coverage to 352/428. The [Fashion Stable record](businesses/fashion-stable.md) now includes W. S. Eddy at Main between Fourth and Fifth by October 8, 1915.
+
+### December 2026 — 503 announced retail transition
+
+[Cognitive Surplus](businesses/cognitive-surplus.md) and [source capture](evidence/source-captures/2026-12-22-503-main-cognitive-surplus-announcement.md) record announced location only; actual opening unverified. E-408.

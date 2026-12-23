@@ -21,7 +21,7 @@
 | BUS-015 | [Well's Recreation](wells-recreation.md) | 505 Main | May 2000 individual survey scan visually verifies the survey's explicit 1953-directory wording/spelling (`E-257` / `S-284`); original directory page/proprietor still needed. |
 | BUS-016 | [The Dug Inn](dug-inn.md) | 505 Main | April 1988 Commission record: formerly The Brass Rail; Wiitanen-to-Cotterell transfer. Place within the later business sale/repo/transfer cycle after the original Dick/Sheila Brass Rail period and later 505 property purchase. |
 | BUS-017 | [Sports Keg](sports-keg.md) | 505 Main | Family recollection; dates/operator remain a research lead. |
-| BUS-018 | [White Rabbit / Black Ink](white-rabbit-black-ink.md) | 503 Main | 2016-2017 renovation and later use; 2017 article `E-001`; municipal permits `E-098` and `E-099`. |
+| BUS-018 | [White Rabbit / Black Ink](white-rabbit-black-ink.md) | 503 Main | 2016-2017 renovation and later use; 2017 article `E-001`; municipal permits `E-098` and `E-099`. Reported final day November 1, 2026 (E-408/S-456). |
 | BUS-019 | [H. H. Smith pool hall](h-h-smith-pool-hall.md) | 503 Main | H.N./H.H. initials conflict preserved; license grant unproved. |
 | BUS-020 | [L. Hylton cigar and tobacco](l-hylton.md) | 503 Main | February/April 1914 exact-address evidence. |
 | BUS-021 | [Dr. Freeze, Eye Specialist](dr-freeze.md) | 505 / 505 1/2 Main | 1921–1922 ads; later Masonic Building. |
@@ -315,6 +315,7 @@ The original three-page May 2000 SHPO form for 503 was recovered and visually re
 
 
 | BUS-120 | [Home Restaurant](home-restaurant.md) | 513 Main (1918 direct; 1920 conversion inferred) | E-390/S-425; E-391/S-426; P-416/P-417/P-418/P-419; intended billiard conversion, no 503/505 association. E-392; E-399 name comparison only. |
+| BUS-121 | [Cognitive Surplus](cognitive-surplus.md) | 503 Main (announced) | Retailer lists future location; tentative February 2027, actual opening unverified. E-408. |
 
 January 9, 1920 Enterprise p1 reports church trustees accepted Tourtellotte & Hummel's plan for Methodist quarters above a proposed new Price Brothers store at the same church location. No number, construction completion or property ownership given; do not equate with 527 Main. E-389/S-424.
 

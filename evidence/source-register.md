@@ -3881,3 +3881,11 @@ Evidence: E-385. Capture: evidence/source-captures/2026-12-03-1921-enterprise-no
 ## S-454 — Oregon City Council minutes, January 7, 1914
 
 **VISUALLY VERIFIED** session header and December 29 reference, printed p. 404 (PDF p. 2); seven-page text layer screened, no Harding item located. [Original city scan](https://portal.laserfiche.com/Portal/DocView.aspx?id=386792&repo=r-5a2dbf36); [repository PDF](../records/municipal/commission-minutes/1914-01-07-oregon-city-council-minutes.pdf); SHA-256 `b0b6abeb5ecceb34e9bcc014f66a7332ca898cf8991628214c2c660e537a773b`. Laserfiche 386792, OCRD/16/2917 / OR_4795012. Meeting-date control for `E-393`, not official confirmation of that refusal.
+
+## S-455 — Cognitive Surplus retail locations page
+
+**DIRECT / WEB TEXT** accessed December 22, 2026 Pacific. [Retailer page](https://cognitive-surplus.com/pages/visit-us-shop-in-person) lists 503 Main St, Oregon City, as coming soon; no opening date. E-408. [Capture](source-captures/2026-12-22-503-main-cognitive-surplus-announcement.md).
+
+## S-456 — Whatnow, November 5, 2026, Cognitive Surplus to Open Science-Themed Gift Shop
+
+**SECONDARY / WEB TEXT**. [Article](https://whatnow.com/portland/retail/cognitive-surplus-to-open-science-themed-gift-shop/) reports former White Rabbit location, November 1 final day and tentative February 2027 opening. Attributes plans to OregonLive. E-408. [Capture](source-captures/2026-12-22-503-main-cognitive-surplus-announcement.md).

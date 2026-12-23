@@ -1181,3 +1181,5 @@ S-406 ↔ E-369 ↔ B-001 / BUS-004 / P-007 / P-008. The owner field is a dated 
 - E-406/S-452 → P-423, New Brunswick restaurant proprietor; no target address.
 
 - `E-407` / `S-453` / `T-126` → `P-001` and candidate `B-002`: official December 31 Harding permit revocation; the building number is inferred. `S-454` controls the January council session date for `E-393`, not the reported refusal itself.
+
+- `E-408` / `S-455` / `S-456` / `T-127` → `B-001` / `BUS-018` / `BUS-121`: reported final day and announced future store, not proof of opening or construction.

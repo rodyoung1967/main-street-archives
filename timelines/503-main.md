@@ -71,3 +71,7 @@ For detailed post-1922 chronology, source IDs, photographs, permits, Kwality/Whe
 ### May 2000 503 Main historic-resource survey
 
 The original three-page May 2000 SHPO form for 503 was recovered and visually reviewed (S-406/E-369). The c.1919 estimate and Wolf chronology remain survey synthesis. The form supplies no exact 1926 newspaper citation. Its owner field names Richard and Sheila Wiitanen as of the survey, with no acquisition date. See `evidence/source-captures/2026-11-17-503-survey-form-and-1922-source-class-reconciliation.md`.
+
+## November–December 2026 — announced retail transition at 503
+
+Cognitive Surplus publicly lists 503 Main St, Oregon City, as coming soon (retailer webpage accessed December 22, 2026 Pacific). Whatnow's November 5, 2026 report gives a tentative February 2027 opening and reports White Rabbit Book Cafe's final day as November 1, 2026. The article attributes the plans to OregonLive, not an independent second confirmation of the opening date. Actual opening, tenancy, lease, title and structural work remain unverified. `E-408` / `S-455` / `S-456` / `T-127`; [source capture](../evidence/source-captures/2026-12-22-503-main-cognitive-surplus-announcement.md).

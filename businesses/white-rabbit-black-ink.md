@@ -9,3 +9,7 @@ Business ID: `BUS-018`. Address: 503 Main Street (`B-001`).
 - Permit **RWOBS-21-00029** authorized a one-day parklet at 503 Main on 17 September 2021 for **White Rabbit/Black Ink**, with partner Black Ink Coffee (`E-099`).
 
 These records establish permit-era address/use associations. They do not by themselves settle every trade-name, lease, business-ownership, or real-estate-ownership transition.
+
+## Reported final day
+
+Whatnow's November 5, 2026 report gives November 1, 2026 as the last day of White Rabbit Book Cafe at 503 Main. Secondary reporting only; legal transfer, exact lease termination and subsequent property title not established. Cognitive Surplus publicly advertises this address as a future location. E-408/S-455/S-456. [Source capture](../evidence/source-captures/2026-12-22-503-main-cognitive-surplus-announcement.md).

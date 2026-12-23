@@ -303,16 +303,18 @@ businesses:
   - id: BUS-018
     name: White Rabbit / Black Ink
     address: 503 Main
-    notes: 2016-2017 renovation and later use; municipal permits E-098 and E-099.
+    notes: 2016-2017 renovation and later use; municipal permits E-098 and E-099. Secondary report gives November 1, 2026 final day (E-408).
     related_buildings:
       - B-001
     related_evidence:
       - E-001
       - E-098
       - E-099
+      - E-408
     related_sources:
       - S-114
       - S-115
+      - S-456
     repository_file: businesses/white-rabbit-black-ink.md
 
   - id: BUS-019
@@ -1565,3 +1567,12 @@ businesses:
     related_people: [P-416, P-417, P-418, P-419]
     related_evidence: [E-390, E-391, E-392, E-399]
     related_sources: [S-034, S-425, S-426, S-429, S-430, S-444]
+
+  - id: BUS-121
+    name: Cognitive Surplus
+    address: "503 Main (announced future location)"
+    notes: "Retailer lists coming soon; February 2027 tentative, actual opening unverified."
+    related_buildings: [B-001]
+    related_evidence: [E-408]
+    related_sources: [S-455, S-456]
+    repository_file: businesses/cognitive-surplus.md
